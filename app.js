@@ -172,7 +172,7 @@ function renderHome() {
       <button class="action-btn" data-nav="search">🔍 搜索生词</button>
       <button class="action-btn" data-nav="settings">⚙️ 设置</button>
     </div>
-    <p class="footer-note">进度仅保存在当前浏览器, 请定期在设置里导出备份。</p>`;
+    <p class="footer-note">进度仅保存在当前浏览器, 请定期在设置里导出备份。<br />词表来自开源项目 qwerty-learner, 例句由 AI 生成, 发音为系统 TTS。</p>`;
 }
 
 function renderLearn() {
