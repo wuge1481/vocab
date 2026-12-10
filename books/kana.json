@@ -1,0 +1,3356 @@
+{
+ "id": "kana",
+ "name": "五十音",
+ "lang": "ja",
+ "count": 279,
+ "words": [
+  {
+   "w": "aiueo",
+   "notation": "あいうえお",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "あいうえおを大きな声で言ってください。",
+     "t": "请用洪亮的声音说“あいうえお”。",
+     "kana": "あいうえおをおおきなこえでいってください。"
+    }
+   ]
+  },
+  {
+   "w": "aeoui",
+   "notation": "あえおうい",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「あえおうい」と書いてみてください。",
+     "t": "请试着写“あえおうい”。",
+     "kana": "「あえおうい」とかいてみてください。"
+    }
+   ]
+  },
+  {
+   "w": "uieoa",
+   "notation": "ういえおあ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「ういえおあ」の順番は少し変ですね。",
+     "t": "“ういえおあ”的顺序有点奇怪呢。",
+     "kana": "「ういえおあ」のじゅんばんはすこしへんですね。"
+    }
+   ]
+  },
+  {
+   "w": "oaiue",
+   "notation": "おあいうえ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「おあいうえ」を三回読んでください。",
+     "t": "请把“おあいうえ”读三遍。",
+     "kana": "「おあいうえ」をさんかいよんでください。"
+    }
+   ]
+  },
+  {
+   "w": "euoai",
+   "notation": "えうおあい",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「えうおあい」は言いにくいですね。",
+     "t": "“えうおあい”很难说呢。",
+     "kana": "「えうおあい」はいいにくいですね。"
+    }
+   ]
+  },
+  {
+   "w": "ieaou",
+   "notation": "いえあおう",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「いえあおう」とノートに書きました。",
+     "t": "我在笔记本上写了“いえあおう”。",
+     "kana": "「いえあおう」とのーとにきました。"
+    }
+   ]
+  },
+  {
+   "w": "oueai",
+   "notation": "おうえあい",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「おうえあい」をゆっくり言ってみよう。",
+     "t": "我们慢慢说“おうえあい”吧。",
+     "kana": "「おうえあい」をゆっくりいってみよう。"
+    }
+   ]
+  },
+  {
+   "w": "auieo",
+   "notation": "あういえお",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「あういえお」の練習をしましょう。",
+     "t": "我们来练习“あういえお”吧。",
+     "kana": "「あういえお」のれんしゅうをしましょう。"
+    }
+   ]
+  },
+  {
+   "w": "eaoiu",
+   "notation": "えあおいう",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「えあおいう」を紙に書いてください。",
+     "t": "请在纸上写“えあおいう”。",
+     "kana": "「えあおいう」をかみにかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "iouea",
+   "notation": "いおうえあ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「いおうえあ」を声に出して読もう。",
+     "t": "我们出声读“いおうえあ”吧。",
+     "kana": "「いおうえあ」をこえにだしてよもう。"
+    }
+   ]
+  },
+  {
+   "w": "ueoia",
+   "notation": "うえおいあ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「うえおいあ」の並びを覚えました。",
+     "t": "我记住了“うえおいあ”的排列。",
+     "kana": "「うえおいあ」のならびをおぼえました。"
+    }
+   ]
+  },
+  {
+   "w": "aoieu",
+   "notation": "あおいえう",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「あおいえう」を黒板に書きます。",
+     "t": "我在黑板上写“あおいえう”。",
+     "kana": "「あおいえう」をこくばんにかきます。"
+    }
+   ]
+  },
+  {
+   "w": "eiuoa",
+   "notation": "えいうおあ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「えいうおあ」を繰り返して言ってください。",
+     "t": "请反复说“えいうおあ”。",
+     "kana": "「えいうおあ」をくりかえしていってください。"
+    }
+   ]
+  },
+  {
+   "w": "ouaei",
+   "notation": "おうあえい",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「おうあえい」を五回言ってみて。",
+     "t": "请试着说五遍“おうあえい”。",
+     "kana": "「おうあえい」をごかいいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "iaueo",
+   "notation": "いあうえお",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「いあうえお」を早く言うのは難しい。",
+     "t": "快速说“いあうえお”很难。",
+     "kana": "「いあうえお」をはやくいうのはむずかしい。"
+    }
+   ]
+  },
+  {
+   "w": "uoeia",
+   "notation": "うおえいあ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「うおえいあ」を先生の後に続いて言います。",
+     "t": "我跟着老师说“うおえいあ”。",
+     "kana": "「うおえいあ」をせんせいのあとにつづいていいます。"
+    }
+   ]
+  },
+  {
+   "w": "eioua",
+   "notation": "えいおうあ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「えいおうあ」を書いて見せてください。",
+     "t": "请写“えいおうあ”给我看。",
+     "kana": "「えいおうあ」をかいてみせてください。"
+    }
+   ]
+  },
+  {
+   "w": "aueio",
+   "notation": "あうえいお",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「あうえいお」を大きな声で言いました。",
+     "t": "我大声说了“あうえいお”。",
+     "kana": "「あうえいお」をおおきなこえでいいました。"
+    }
+   ]
+  },
+  {
+   "w": "oiaue",
+   "notation": "おいあうえ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「おいあうえ」を三回書いてください。",
+     "t": "请写三遍“おいあうえ”。",
+     "kana": "「おいあうえ」をさんかいかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "ueoai",
+   "notation": "うえおあい",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「うえおあい」をゆっくり読んでみましょう。",
+     "t": "我们慢慢读“うえおあい”吧。",
+     "kana": "「うえおあい」をゆっくりよんでみましょう。"
+    }
+   ]
+  },
+  {
+   "w": "kakikukeko",
+   "notation": "かきくけこ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "かきくけこを五十音で練習します。",
+     "t": "我们用五十音练习“かきくけこ”。",
+     "kana": "かきくけこをごじゅうおんでれんしゅうします。"
+    }
+   ]
+  },
+  {
+   "w": "kekokakiku",
+   "notation": "けこかきく",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「けこかきく」をノートに書きました。",
+     "t": "我在笔记本上写了“けこかきく”。",
+     "kana": "「けこかきく」とのーとにきました。"
+    }
+   ]
+  },
+  {
+   "w": "kikukekako",
+   "notation": "きくけかこ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「きくけかこ」を声に出して読もう。",
+     "t": "我们出声读“きくけかこ”吧。",
+     "kana": "「きくけかこ」をこえにだしてよもう。"
+    }
+   ]
+  },
+  {
+   "w": "kokakikuke",
+   "notation": "こかきくけ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「こかきくけ」を繰り返して言ってください。",
+     "t": "请反复说“こかきくけ”。",
+     "kana": "「こかきくけ」をくりかえしていってください。"
+    }
+   ]
+  },
+  {
+   "w": "kukekokaki",
+   "notation": "くけこかき",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「くけこかき」を五回言ってみて。",
+     "t": "请试着说五遍“くけこかき”。",
+     "kana": "「くけこかき」をごかいいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "kekakukoki",
+   "notation": "けかくこき",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「けかくこき」を黒板に書きます。",
+     "t": "我在黑板上写“けかくこき”。",
+     "kana": "「けかくこき」をこくばんにかきます。"
+    }
+   ]
+  },
+  {
+   "w": "kikokakuke",
+   "notation": "きこかくけ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「きこかくけ」を先生の後に続いて言います。",
+     "t": "我跟着老师说“きこかくけ”。",
+     "kana": "「きこかくけ」をせんせいのあとにつづいていいます。"
+    }
+   ]
+  },
+  {
+   "w": "kokukekika",
+   "notation": "こくけきか",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「こくけきか」を早く言うのは難しい。",
+     "t": "快速说“こくけきか”很难。",
+     "kana": "「こくけきか」をはやくいうのはむずかしい。"
+    }
+   ]
+  },
+  {
+   "w": "kukikekoka",
+   "notation": "くきけこか",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「くきけこか」を紙に書いてください。",
+     "t": "请在纸上写“くきけこか”。",
+     "kana": "「くきけこか」をかみにかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "kakekokiku",
+   "notation": "かけこきく",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「かけこきく」を三回読んでください。",
+     "t": "请把“かけこきく”读三遍。",
+     "kana": "「かけこきく」をさんかいよんでください。"
+    }
+   ]
+  },
+  {
+   "w": "kikakekuko",
+   "notation": "きかけくこ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「きかけくこ」を大きな声で言いました。",
+     "t": "我大声说了“きかけくこ”。",
+     "kana": "「きかけくこ」をおおきなこえでいいました。"
+    }
+   ]
+  },
+  {
+   "w": "kokikakuke",
+   "notation": "こきかくけ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「こきかくけ」の順番を覚えました。",
+     "t": "我记住了“こきかくけ”的顺序。",
+     "kana": "「こきかくけ」のじゅんばんをおぼえました。"
+    }
+   ]
+  },
+  {
+   "w": "kekukakiko",
+   "notation": "けくかきこ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「けくかきこ」をゆっくり言ってみよう。",
+     "t": "我们慢慢说“けくかきこ”吧。",
+     "kana": "「けくかきこ」をゆっくりいってみよう。"
+    }
+   ]
+  },
+  {
+   "w": "kukokekika",
+   "notation": "くこけきか",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「くこけきか」を練習しましょう。",
+     "t": "我们来练习“くこけきか”吧。",
+     "kana": "「くこけきか」をれんしゅうしましょう。"
+    }
+   ]
+  },
+  {
+   "w": "kakukekoki",
+   "notation": "かくけこき",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「かくけこき」を書いて見せてください。",
+     "t": "请写“かくけこき”给我看。",
+     "kana": "「かくけこき」をかいてみせてください。"
+    }
+   ]
+  },
+  {
+   "w": "kikekakuko",
+   "notation": "きけかくこ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「きけかくこ」を声に出して読もう。",
+     "t": "我们出声读“きけかくこ”吧。",
+     "kana": "「きけかくこ」をこえにだしてよもう。"
+    }
+   ]
+  },
+  {
+   "w": "kokekikuka",
+   "notation": "こけきくか",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「こけきくか」を五回言ってみて。",
+     "t": "请试着说五遍“こけきくか”。",
+     "kana": "「こけきくか」をごかいいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "kekikokuka",
+   "notation": "けきこくか",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「けきこくか」をノートに書きました。",
+     "t": "我在笔记本上写了“けきこくか”。",
+     "kana": "「けきこくか」とのーとにきました。"
+    }
+   ]
+  },
+  {
+   "w": "kukakikeko",
+   "notation": "くかきけこ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「くかきけこ」を繰り返して言ってください。",
+     "t": "请反复说“くかきけこ”。",
+     "kana": "「くかきけこ」をくりかえしていってください。"
+    }
+   ]
+  },
+  {
+   "w": "kakokukeki",
+   "notation": "かこくけき",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「かこくけき」を大きな声で言いました。",
+     "t": "我大声说了“かこくけき”。",
+     "kana": "「かこくけき」をおおきなこえでいいました。"
+    }
+   ]
+  },
+  {
+   "w": "sashisuseso",
+   "notation": "さしすせそ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "さしすせそを丁寧に発音してください。",
+     "t": "请认真地发音“さしすせそ”。",
+     "kana": "さしすせそをていねいにはつおんしてください。"
+    }
+   ]
+  },
+  {
+   "w": "sesosashisu",
+   "notation": "せそさしす",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「せそさしす」を紙に書いてください。",
+     "t": "请在纸上写“せそさしす”。",
+     "kana": "「せそさしす」をかみにかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "shisusesaso",
+   "notation": "しすせさそ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「しすせさそ」を三回読んでください。",
+     "t": "请把“しすせさそ”读三遍。",
+     "kana": "「しすせさそ」をさんかいよんでください。"
+    }
+   ]
+  },
+  {
+   "w": "sosashisuse",
+   "notation": "そさしすせ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「そさしすせ」をゆっくり言ってみよう。",
+     "t": "我们慢慢说“そさしすせ”吧。",
+     "kana": "「そさしすせ」をゆっくりいってみよう。"
+    }
+   ]
+  },
+  {
+   "w": "susesosashi",
+   "notation": "すせそさし",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「すせそさし」を黒板に書きます。",
+     "t": "我在黑板上写“すせそさし”。",
+     "kana": "「すせそさし」をこくばんにかきます。"
+    }
+   ]
+  },
+  {
+   "w": "sesasusoshi",
+   "notation": "せさすそし",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「せさすそし」を声に出して読もう。",
+     "t": "我们出声读“せさすそし”吧。",
+     "kana": "「せさすそし」をこえにだしてよもう。"
+    }
+   ]
+  },
+  {
+   "w": "shisosasuse",
+   "notation": "しそさすせ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「しそさすせ」を五回言ってみて。",
+     "t": "请试着说五遍“しそさすせ”。",
+     "kana": "「しそさすせ」をごかいいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "sosuseshisa",
+   "notation": "そすせしさ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「そすせしさ」を先生の後に続いて言います。",
+     "t": "我跟着老师说“そすせしさ”。",
+     "kana": "「そすせしさ」をせんせいのあとにつづいていいます。"
+    }
+   ]
+  },
+  {
+   "w": "sushisesosa",
+   "notation": "すしせそさ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「すしせそさ」を早く言うのは難しい。",
+     "t": "快速说“すしせそさ”很难。",
+     "kana": "「すしせそさ」をはやくいうのはむずかしい。"
+    }
+   ]
+  },
+  {
+   "w": "sasesoshisu",
+   "notation": "させそしす",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "「させそしす」を練習しましょう。",
+     "t": "我们来练习“させそしす”吧。",
+     "kana": "「させそしす」をれんしゅうしましょう。"
+    }
+   ]
+  },
+  {
+   "w": "shisasesuso",
+   "notation": "しさせすそ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "しさせすその順番で言ってください。",
+     "t": "请按しさせすそ的顺序说。",
+     "kana": "しさせすそのじゅんばんでいってください。"
+    }
+   ]
+  },
+  {
+   "w": "soshisasuse",
+   "notation": "そしさすせ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "そしさすせを声に出して読もう。",
+     "t": "把そしさすせ出声读一遍吧。",
+     "kana": "そしさすせをこえにだしてよもう。"
+    }
+   ]
+  },
+  {
+   "w": "sesusashiso",
+   "notation": "せすさしそ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "せすさしそを三回書いてください。",
+     "t": "请把せすさしそ写三遍。",
+     "kana": "せすさしそをさんかいかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "susoseshisa",
+   "notation": "すそせしさ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "すそせしさを順に並べてみよう。",
+     "t": "试着把すそせしさ按顺序排一排。",
+     "kana": "すそせしさをじゅんにならべてみよう。"
+    }
+   ]
+  },
+  {
+   "w": "sasusesoshi",
+   "notation": "さすせそし",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "さすせそしをゆっくり言ってみて。",
+     "t": "试着慢慢说さすせそし。",
+     "kana": "さすせそしをゆっくりいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "shisesasuso",
+   "notation": "しせさすそ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "しせさすそを覚えるまで練習しよう。",
+     "t": "练到记住しせさすそ为止吧。",
+     "kana": "しせさすそをおぼえるまでれんしゅうしよう。"
+    }
+   ]
+  },
+  {
+   "w": "soseshisusa",
+   "notation": "そせしすさ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "そせしすさを口に出して言おう。",
+     "t": "把そせしすさ说出口来吧。",
+     "kana": "そせしすさをくちにだしていおう。"
+    }
+   ]
+  },
+  {
+   "w": "seshisosusa",
+   "notation": "せしそすさ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "せしそすさを聞いて繰り返して。",
+     "t": "听せしそすさ然后重复。",
+     "kana": "せしそすさをきいてくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "susashiseso",
+   "notation": "すさしせそ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "すさしせそを正しく発音してね。",
+     "t": "すさしせそ要正确发音哦。",
+     "kana": "すさしせそをただしくはつおんしてね。"
+    }
+   ]
+  },
+  {
+   "w": "sasosushise",
+   "notation": "さそすしせ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "さそすしせを紙に書いてみよう。",
+     "t": "把さそすしせ写在纸上试试。",
+     "kana": "さそすしせをかみにかいてみよう。"
+    }
+   ]
+  },
+  {
+   "w": "tachitsuteto",
+   "notation": "たちつてと",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "たちつてとを大きな声で読もう。",
+     "t": "用大声读たちつてと吧。",
+     "kana": "たちつてとをおおきなこえでよもう。"
+    }
+   ]
+  },
+  {
+   "w": "tetotachitsu",
+   "notation": "てとたちつ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "てとたちつを続けて言ってください。",
+     "t": "请连着说てとたちつ。",
+     "kana": "てとたちつをつづけていってください。"
+    }
+   ]
+  },
+  {
+   "w": "chitsutetato",
+   "notation": "ちつてたと",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ちつてたとを五回言ってみよう。",
+     "t": "试着把ちつてたと说五遍。",
+     "kana": "ちつてたとをごかいいってみよう。"
+    }
+   ]
+  },
+  {
+   "w": "totachitsute",
+   "notation": "とたちつて",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "とたちつてをゆっくり読んで。",
+     "t": "慢慢读とたちつて。",
+     "kana": "とたちつてをゆっくりよんで。"
+    }
+   ]
+  },
+  {
+   "w": "tsutetotachi",
+   "notation": "つてとたち",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "つてとたちを順番に言おう。",
+     "t": "按顺序说つてとたち吧。",
+     "kana": "つてとたちをじゅんばんにいおう。"
+    }
+   ]
+  },
+  {
+   "w": "tetatsutochi",
+   "notation": "てたつとち",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "てたつとちを声に出して練習しよう。",
+     "t": "出声练习てたつとち吧。",
+     "kana": "てたつとちをこえにだしてれんしゅうしよう。"
+    }
+   ]
+  },
+  {
+   "w": "chitotatsute",
+   "notation": "ちとたつて",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ちとたつてを三回ずつ言って。",
+     "t": "ちとたつて各说三遍。",
+     "kana": "ちとたつてをさんかいずついって。"
+    }
+   ]
+  },
+  {
+   "w": "totsutechita",
+   "notation": "とつてちた",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "とつてちたを聞いて真似しよう。",
+     "t": "听とつてちた然后模仿吧。",
+     "kana": "とつてちたをきいてまねしよう。"
+    }
+   ]
+  },
+  {
+   "w": "tsuchitetota",
+   "notation": "つちてとた",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "つちてとたを区切って言ってください。",
+     "t": "请把つちてとた分开来说。",
+     "kana": "つちてとたをくぎっていってください。"
+    }
+   ]
+  },
+  {
+   "w": "tatetochitsu",
+   "notation": "たてとちつ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "たてとちつを並べて読んでみて。",
+     "t": "把たてとちつ排起来读读看。",
+     "kana": "たてとちつをならべてよんでみて。"
+    }
+   ]
+  },
+  {
+   "w": "chitatsuteto",
+   "notation": "ちたつてと",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ちたつてとをはっきり発音して。",
+     "t": "ちたつてと要清楚地发音。",
+     "kana": "ちたつてとをはっきりはつおんして。"
+    }
+   ]
+  },
+  {
+   "w": "tochitatsute",
+   "notation": "とちたつて",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "とちたつてを繰り返して言おう。",
+     "t": "反复说とちたつて吧。",
+     "kana": "とちたつてをくりかえしていおう。"
+    }
+   ]
+  },
+  {
+   "w": "tetsutachito",
+   "notation": "てつたちと",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "てつたちとを書いて覚えよう。",
+     "t": "写下てつたちと来记住吧。",
+     "kana": "てつたちとをかいておぼえよう。"
+    }
+   ]
+  },
+  {
+   "w": "tsutotechita",
+   "notation": "つとてちた",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "つとてちたを早口で言ってみて。",
+     "t": "试着快速说つとてちた。",
+     "kana": "つとてちたをはやくちでいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "tatsutetochi",
+   "notation": "たつてとち",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "たつてとちを一つずつ言おう。",
+     "t": "たつてとち一个一个说吧。",
+     "kana": "たつてとちをひとつずついおう。"
+    }
+   ]
+  },
+  {
+   "w": "chitetsutato",
+   "notation": "ちてつたと",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ちてつたとを正しく読んでください。",
+     "t": "请正确读ちてつたと。",
+     "kana": "ちてつたとをただしくよんでください。"
+    }
+   ]
+  },
+  {
+   "w": "totetsuchita",
+   "notation": "とてつちた",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "とてつちたを声に出して言おう。",
+     "t": "把とてつちた说出口吧。",
+     "kana": "とてつちたをこえにだしていおう。"
+    }
+   ]
+  },
+  {
+   "w": "techitotsuta",
+   "notation": "てちとつた",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "てちとつたをゆっくり繰り返して。",
+     "t": "慢慢重复てちとつた。",
+     "kana": "てちとつたをゆっくりくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "tsutachiteto",
+   "notation": "つたちてと",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "つたちてとを順に読んでみよう。",
+     "t": "按顺序读つたちてと吧。",
+     "kana": "つたちてとをじゅんによんでみよう。"
+    }
+   ]
+  },
+  {
+   "w": "tatotsuchite",
+   "notation": "たとつちて",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "たとつちてを三回練習しよう。",
+     "t": "练习たとつちて三遍吧。",
+     "kana": "たとつちてをさんかいれんしゅうしよう。"
+    }
+   ]
+  },
+  {
+   "w": "naninuneno",
+   "notation": "なにぬねの",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "なにぬねのを大きな声で言おう。",
+     "t": "用大声说なにぬねの吧。",
+     "kana": "なにぬねのをおおきなこえでいおう。"
+    }
+   ]
+  },
+  {
+   "w": "nenonaninu",
+   "notation": "ねのなにぬ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ねのなにぬを続けて読んでください。",
+     "t": "请连着读ねのなにぬ。",
+     "kana": "ねのなにぬをつづけてよんでください。"
+    }
+   ]
+  },
+  {
+   "w": "ninunenano",
+   "notation": "にぬねなの",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "にぬねなのをゆっくり言ってみて。",
+     "t": "试着慢慢说にぬねなの。",
+     "kana": "にぬねなのをゆっくりいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "nonaninune",
+   "notation": "のなにぬね",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "のなにぬねを五回言おう。",
+     "t": "のなにぬね说五遍吧。",
+     "kana": "のなにぬねをごかいいおう。"
+    }
+   ]
+  },
+  {
+   "w": "nunenonani",
+   "notation": "ぬねのなに",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぬねのなにを声に出して読もう。",
+     "t": "出声读ぬねのなに吧。",
+     "kana": "ぬねのなにをこえにだしてよもう。"
+    }
+   ]
+  },
+  {
+   "w": "nenanunoni",
+   "notation": "ねなぬのに",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ねなぬのにを順番に言ってね。",
+     "t": "按顺序说ねなぬのに哦。",
+     "kana": "ねなぬのにをじゅんばんにいってね。"
+    }
+   ]
+  },
+  {
+   "w": "ninonanune",
+   "notation": "にのなぬね",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "にのなぬねを聞いて繰り返して。",
+     "t": "听にのなぬね然后重复。",
+     "kana": "にのなぬねをきいてくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "nonunenina",
+   "notation": "のぬねにな",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "のぬねになを紙に書いてみよう。",
+     "t": "把のぬねにな写在纸上试试。",
+     "kana": "のぬねになをかみにかいてみよう。"
+    }
+   ]
+  },
+  {
+   "w": "nuninenona",
+   "notation": "ぬにねのな",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぬにねのなを一つずつ読もう。",
+     "t": "ぬにねのな一个一个读吧。",
+     "kana": "ぬにねのなをひとつずつよもう。"
+    }
+   ]
+  },
+  {
+   "w": "nanenoninu",
+   "notation": "なねのにぬ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "なねのにぬを正しく発音して。",
+     "t": "なねのにぬ要正确发音。",
+     "kana": "なねのにぬをただしくはつおんして。"
+    }
+   ]
+  },
+  {
+   "w": "ninanuneno",
+   "notation": "になぬねの",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "になぬねのを声に出して言おう。",
+     "t": "把になぬねの说出口吧。",
+     "kana": "になぬねのをこえにだしていおう。"
+    }
+   ]
+  },
+  {
+   "w": "noninanune",
+   "notation": "のになぬね",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "のになぬねをゆっくり読んでください。",
+     "t": "请慢慢读のになぬね。",
+     "kana": "のになぬねをゆっくりよんでください。"
+    }
+   ]
+  },
+  {
+   "w": "nenunanino",
+   "notation": "ねぬなにの",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ねぬなにのを三回言ってみよう。",
+     "t": "试着把ねぬなにの说三遍。",
+     "kana": "ねぬなにのをさんかいいってみよう。"
+    }
+   ]
+  },
+  {
+   "w": "nunonenina",
+   "notation": "ぬのねにな",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぬのねになを順に読んでみて。",
+     "t": "按顺序读ぬのねにな看看。",
+     "kana": "ぬのねになをじゅんによんでみて。"
+    }
+   ]
+  },
+  {
+   "w": "nanunenoni",
+   "notation": "なぬねのに",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "なぬねのにを繰り返して練習しよう。",
+     "t": "反复练习なぬねのに吧。",
+     "kana": "なぬねのにをくりかえしてれんしゅうしよう。"
+    }
+   ]
+  },
+  {
+   "w": "ninenanuno",
+   "notation": "にねなぬの",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "にねなぬのを聞いて真似してね。",
+     "t": "听にねなぬの然后模仿哦。",
+     "kana": "にねなぬのをきいてまねしてね。"
+    }
+   ]
+  },
+  {
+   "w": "noneninanu",
+   "notation": "のねになぬ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "のねになぬを声に出して読もう。",
+     "t": "出声读のねになぬ吧。",
+     "kana": "のねになぬをこえにだしてよもう。"
+    }
+   ]
+  },
+  {
+   "w": "neninunona",
+   "notation": "ねにぬのな",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ねにぬのなを区切って言ってください。",
+     "t": "请把ねにぬのな分开来说。",
+     "kana": "ねにぬのなをくぎっていってください。"
+    }
+   ]
+  },
+  {
+   "w": "nunanineno",
+   "notation": "ぬなにねの",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぬなにねのを並べて読んでみよう。",
+     "t": "把ぬなにねの排起来读读吧。",
+     "kana": "ぬなにねのをならべてよんでみよう。"
+    }
+   ]
+  },
+  {
+   "w": "nanonunine",
+   "notation": "なのぬにね",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "なのぬにねをはっきり言ってね。",
+     "t": "なのぬにね要说清楚哦。",
+     "kana": "なのぬにねをはっきりいってね。"
+    }
+   ]
+  },
+  {
+   "w": "hahifuheho",
+   "notation": "はひふへほ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "はひふへほを順番に言ってください。",
+     "t": "请按顺序说ha hi fu he ho。",
+     "kana": "はひふへほをじゅんばんにいってください。"
+    }
+   ]
+  },
+  {
+   "w": "hehohahifu",
+   "notation": "へほはひふ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "へほはひふの順で発音します。",
+     "t": "按he ho ha hi fu的顺序发音。",
+     "kana": "へほはひふのじゅんではつおんします。"
+    }
+   ]
+  },
+  {
+   "w": "hifuhehaho",
+   "notation": "ひふへはほ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ひふへはほをゆっくり読んで。",
+     "t": "慢慢读hi fu he ha ho。",
+     "kana": "ひふへはほをゆっくりよんで。"
+    }
+   ]
+  },
+  {
+   "w": "hohahifuhe",
+   "notation": "ほはひふへ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ほはひふへを繰り返し練習します。",
+     "t": "反复练习ho ha hi fu he。",
+     "kana": "ほはひふへをくりかえしれんしゅうします。"
+    }
+   ]
+  },
+  {
+   "w": "fuhehohahi",
+   "notation": "ふへほはひ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ふへほはひを三回言って。",
+     "t": "说三遍fu he ho ha hi。",
+     "kana": "ふへほはひをさんかいいって。"
+    }
+   ]
+  },
+  {
+   "w": "hehafuhohi",
+   "notation": "へはふほひ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "へはふほひを声に出して。",
+     "t": "大声说出he ha fu ho hi。",
+     "kana": "へはふほひをこえにだして。"
+    }
+   ]
+  },
+  {
+   "w": "hihohafuhe",
+   "notation": "ひほはふへ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ひほはふへを書いてみよう。",
+     "t": "试着写hi ho ha fu he。",
+     "kana": "ひほはふへをかいてみよう。"
+    }
+   ]
+  },
+  {
+   "w": "hofuhehiha",
+   "notation": "ほふへひは",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ほふへひはを聞き取れますか。",
+     "t": "能听出ho fu he hi ha吗？",
+     "kana": "ほふへひはをききとれますか。"
+    }
+   ]
+  },
+  {
+   "w": "fuhihehoha",
+   "notation": "ふひへほは",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ふひへほはを早口で言って。",
+     "t": "用绕口令的速度说fu hi he ho ha。",
+     "kana": "ふひへほはをはやくちでいって。"
+    }
+   ]
+  },
+  {
+   "w": "hahehohifu",
+   "notation": "はへほひふ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "はへほひふを正確に発音して。",
+     "t": "准确发音ha he ho hi fu。",
+     "kana": "はへほひふをせいかくにはつおんして。"
+    }
+   ]
+  },
+  {
+   "w": "hihafuheho",
+   "notation": "ひはふへほ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ひはふへほをメモしてください。",
+     "t": "请记下hi ha fu he ho。",
+     "kana": "ひはふへほをメモしてください。"
+    }
+   ]
+  },
+  {
+   "w": "hohihafuhe",
+   "notation": "ほひはふへ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ほひはふへを繰り返して。",
+     "t": "重复ho hi ha fu he。",
+     "kana": "ほひはふへをくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "hefuhahiho",
+   "notation": "へふはひほ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "へふはひほを大きな声で。",
+     "t": "用大声说he fu ha hi ho。",
+     "kana": "へふはひほをおおきなこえで。"
+    }
+   ]
+  },
+  {
+   "w": "fuhohehiha",
+   "notation": "ふほへひは",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ふほへひはを区切って言って。",
+     "t": "分开说fu ho he hi ha。",
+     "kana": "ふほへひはをくぎっていって。"
+    }
+   ]
+  },
+  {
+   "w": "hafuhehohi",
+   "notation": "はふへほひ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "はふへほひをゆっくり三回。",
+     "t": "慢慢说三遍ha fu he ho hi。",
+     "kana": "はふへほひをゆっくりさんかい。"
+    }
+   ]
+  },
+  {
+   "w": "hihehafuho",
+   "notation": "ひへはふほ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ひへはふほを書いてください。",
+     "t": "请写hi he ha fu ho。",
+     "kana": "ひへはふほをかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "hohefuhiha",
+   "notation": "ほへふひは",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ほへふひはを聞いてください。",
+     "t": "请听ho he fu hi ha。",
+     "kana": "ほへふひはをきいてください。"
+    }
+   ]
+  },
+  {
+   "w": "hehihofuha",
+   "notation": "へひほふは",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "へひほふはを発音してみて。",
+     "t": "试着发音he hi ho fu ha。",
+     "kana": "へひほふはをはつおんしてみて。"
+    }
+   ]
+  },
+  {
+   "w": "fuhahiheho",
+   "notation": "ふはひへほ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ふはひへほを順に読みます。",
+     "t": "按顺序读fu ha hi he ho。",
+     "kana": "ふはひへほをじゅんによみます。"
+    }
+   ]
+  },
+  {
+   "w": "hahofuhihe",
+   "notation": "はほふひへ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "はほふひへを復唱してください。",
+     "t": "请复述ha ho fu hi he。",
+     "kana": "はほふひへをふくしょうしてください。"
+    }
+   ]
+  },
+  {
+   "w": "mamimumemo",
+   "notation": "まみむめも",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "まみむめもを正しく言えますか。",
+     "t": "能正确说ma mi mu me mo吗？",
+     "kana": "まみむめもをただしくいえますか。"
+    }
+   ]
+  },
+  {
+   "w": "memomamimu",
+   "notation": "めもまみむ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "めもまみむを繰り返して。",
+     "t": "重复me mo ma mi mu。",
+     "kana": "めもまみむをくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "mimumemamo",
+   "notation": "みむめまも",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "みむめまもをゆっくり発音して。",
+     "t": "慢慢发音mi mu me ma mo。",
+     "kana": "みむめまもをゆっくりはつおんして。"
+    }
+   ]
+  },
+  {
+   "w": "momamimume",
+   "notation": "もまみむめ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "もまみむめをメモに書きます。",
+     "t": "把mo ma mi mu me写在备忘录上。",
+     "kana": "もまみむめをメモにかきます。"
+    }
+   ]
+  },
+  {
+   "w": "mumemomami",
+   "notation": "むめもまみ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "むめもまみを声に出して読んで。",
+     "t": "大声读mu me mo ma mi。",
+     "kana": "むめもまみをこえにだしてよんで。"
+    }
+   ]
+  },
+  {
+   "w": "memamumomi",
+   "notation": "めまむもみ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "めまむもみを三回言って。",
+     "t": "说三遍me ma mu mo mi。",
+     "kana": "めまむもみをさんかいいって。"
+    }
+   ]
+  },
+  {
+   "w": "mimomamume",
+   "notation": "みもまむめ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "みもまむめを区切って発音して。",
+     "t": "分开发音mi mo ma mu me。",
+     "kana": "みもまむめをくぎってはつおんして。"
+    }
+   ]
+  },
+  {
+   "w": "momumemima",
+   "notation": "もむめみま",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "もむめみまを早く言ってみて。",
+     "t": "试着快说mo mu me mi ma。",
+     "kana": "もむめみまをはやくいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "mumimemoma",
+   "notation": "むみめもま",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "むみめもまを正確に読みます。",
+     "t": "准确读mu mi me mo ma。",
+     "kana": "むみめもまをせいかくによみます。"
+    }
+   ]
+  },
+  {
+   "w": "mamemomimu",
+   "notation": "まめもみむ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "まめもみむを聞き取ってください。",
+     "t": "请听出ma me mo mi mu。",
+     "kana": "まめもみむをききとってください。"
+    }
+   ]
+  },
+  {
+   "w": "mimamumome",
+   "notation": "みまむもめ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "みまむもめを繰り返し練習します。",
+     "t": "反复练习mi ma mu mo me。",
+     "kana": "みまむもめをくりかえしれんしゅうします。"
+    }
+   ]
+  },
+  {
+   "w": "momimamume",
+   "notation": "もみまむめ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "もみまむめを大きな声で。",
+     "t": "用大声说mo mi ma mu me。",
+     "kana": "もみまむめをおおきなこえで。"
+    }
+   ]
+  },
+  {
+   "w": "memumamimo",
+   "notation": "めむまみも",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "めむまみもを書いてみよう。",
+     "t": "试着写me mu ma mi mo。",
+     "kana": "めむまみもをかいてみよう。"
+    }
+   ]
+  },
+  {
+   "w": "mumomemima",
+   "notation": "むもめみま",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "むもめみまを順番に言って。",
+     "t": "按顺序说mu mo me mi ma。",
+     "kana": "むもめみまをじゅんばんにいって。"
+    }
+   ]
+  },
+  {
+   "w": "mamumemomi",
+   "notation": "まむめもみ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "まむめもみをゆっくり三回。",
+     "t": "慢慢说三遍ma mu me mo mi。",
+     "kana": "まむめもみをゆっくりさんかい。"
+    }
+   ]
+  },
+  {
+   "w": "mimemamumo",
+   "notation": "みめまむも",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "みめまむもを復唱して。",
+     "t": "复述mi me ma mu mo。",
+     "kana": "みめまむもをふくしょうして。"
+    }
+   ]
+  },
+  {
+   "w": "momemimuma",
+   "notation": "もめみむま",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "もめみむまを正しく発音して。",
+     "t": "正确发音mo me mi mu ma。",
+     "kana": "もめみむまをただしくはつおんして。"
+    }
+   ]
+  },
+  {
+   "w": "memimomuma",
+   "notation": "めみもむま",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "めみもむまを聞いてください。",
+     "t": "请听me mi mo mu ma。",
+     "kana": "めみもむまをきいてください。"
+    }
+   ]
+  },
+  {
+   "w": "mumamimemo",
+   "notation": "むまみめも",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "むまみめもを声に出して。",
+     "t": "大声说mu ma mi me mo。",
+     "kana": "むまみめもをこえにだして。"
+    }
+   ]
+  },
+  {
+   "w": "mamomumime",
+   "notation": "まもむみめ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "まもむみめをメモしてください。",
+     "t": "请记下ma mo mu mi me。",
+     "kana": "まもむみめをメモしてください。"
+    }
+   ]
+  },
+  {
+   "w": "yayuyowawon",
+   "notation": "やゆよわをん",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "やゆよわをんを順番に言って。",
+     "t": "按顺序说ya yu yo wa wo n。",
+     "kana": "やゆよわをんをじゅんばんにいって。"
+    }
+   ]
+  },
+  {
+   "w": "yuwonyayowa",
+   "notation": "ゆをんやよわ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ゆをんやよわを繰り返して。",
+     "t": "重复yu wo n ya yo wa。",
+     "kana": "ゆをんやよわをくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "yoyawayuwon",
+   "notation": "よやわゆをん",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "よやわゆをんをゆっくり読んで。",
+     "t": "慢慢读yo ya wa yu wo n。",
+     "kana": "よやわゆをんをゆっくりよんで。"
+    }
+   ]
+  },
+  {
+   "w": "wonyayuyowa",
+   "notation": "をんやゆよわ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "をんやゆよわを発音してみて。",
+     "t": "试着发音wo n ya yu yo wa。",
+     "kana": "をんやゆよわをはつおんしてみて。"
+    }
+   ]
+  },
+  {
+   "w": "woyuyayowan",
+   "notation": "をゆやよわん",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "をゆやよわんを三回言って。",
+     "t": "说三遍wo yu ya yo wa n。",
+     "kana": "をゆやよわんをさんかいいって。"
+    }
+   ]
+  },
+  {
+   "w": "wayunyowoya",
+   "notation": "わゆんよをや",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "わゆんよをやを正確に。",
+     "t": "准确说wa yu n yo wo ya。",
+     "kana": "わゆんよをやをせいかくに。"
+    }
+   ]
+  },
+  {
+   "w": "nyayuwoyowa",
+   "notation": "んやゆをよわ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "んやゆをよわを書いてください。",
+     "t": "请写n ya yu wo yo wa。",
+     "kana": "んやゆをよわをかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "yowonyuwaya",
+   "notation": "よをんゆわや",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "よをんゆわやを聞き取れますか。",
+     "t": "能听出yo wo n yu wa ya吗？",
+     "kana": "よをんゆわやをききとれますか。"
+    }
+   ]
+  },
+  {
+   "w": "wonyawayuyo",
+   "notation": "をんやわゆよ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "をんやわゆよを復唱して。",
+     "t": "复述wo n ya wa yu yo。",
+     "kana": "をんやわゆよをふくしょうして。"
+    }
+   ]
+  },
+  {
+   "w": "yawoyoyuwan",
+   "notation": "やをよゆわん",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "やをよゆわんを大きな声で。",
+     "t": "用大声说ya wo yo yu wa n。",
+     "kana": "やをよゆわんをおおきなこえで。"
+    }
+   ]
+  },
+  {
+   "w": "yuyowanyawo",
+   "notation": "ゆよわんやを",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ゆよわんやを言ってみて。",
+     "t": "你试着说一下“yuyowanyawo”。",
+     "kana": "ゆよわんやをいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "woyayuyowan",
+   "notation": "をやゆよわん",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "をやゆよわんと書いてある。",
+     "t": "上面写着“woyayuyowan”。",
+     "kana": "をやゆよわんとかいてある。"
+    }
+   ]
+  },
+  {
+   "w": "nyuyayowawo",
+   "notation": "んゆやよわを",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "んゆやよわをは発音しにくい。",
+     "t": "“nyuyayowawo”很难发音。",
+     "kana": "んゆやよわをははつおんしにくい。"
+    }
+   ]
+  },
+  {
+   "w": "yuwanyoyawo",
+   "notation": "ゆわんよやを",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ゆわんよやをを三回言って。",
+     "t": "请把“yuwanyoyawo”说三遍。",
+     "kana": "ゆわんよやををさんかいいって。"
+    }
+   ]
+  },
+  {
+   "w": "wayoyuwonya",
+   "notation": "わよゆをんや",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "わよゆをんやをメモした。",
+     "t": "我把“wayoyuwonya”记下来了。",
+     "kana": "わよゆをんやをめもした。"
+    }
+   ]
+  },
+  {
+   "w": "nyayuwawoyo",
+   "notation": "んやゆわをよ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "んやゆわをよを声に出そう。",
+     "t": "把“nyayuwawoyo”念出声吧。",
+     "kana": "んやゆわをよをこえにだそう。"
+    }
+   ]
+  },
+  {
+   "w": "yowayayuwon",
+   "notation": "よわやゆをん",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "よわやゆをんは早口言葉みたい。",
+     "t": "“yowayayuwon”像绕口令一样。",
+     "kana": "よわやゆをんははやくちことばみたい。"
+    }
+   ]
+  },
+  {
+   "w": "yuwoyanwayo",
+   "notation": "ゆをやんわよ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ゆをやんわよを黒板に書いた。",
+     "t": "我把“yuwoyanwayo”写在黑板上了。",
+     "kana": "ゆをやんわよをこくばんにかいた。"
+    }
+   ]
+  },
+  {
+   "w": "wayoyuyawon",
+   "notation": "わよゆやをん",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "わよゆやをんをゆっくり読んで。",
+     "t": "请慢慢读“wayoyuyawon”。",
+     "kana": "わよゆやをんをゆっくりよんで。"
+    }
+   ]
+  },
+  {
+   "w": "rarirurero",
+   "notation": "らりるれろ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "らりるれろを大きな声で言う。",
+     "t": "大声说“らりるれろ”。",
+     "kana": "らりるれろをおおきなこえでいう。"
+    }
+   ]
+  },
+  {
+   "w": "rerorariru",
+   "notation": "れろらりる",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "れろらりるは舌が回りにくい。",
+     "t": "“rerorariru”舌头不容易转过来。",
+     "kana": "れろらりるはしたがまわりにくい。"
+    }
+   ]
+  },
+  {
+   "w": "rirureraro",
+   "notation": "りるれらろ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "りるれらろを練習している。",
+     "t": "我正在练习“rirureraro”。",
+     "kana": "りるれらろをれんしゅうしている。"
+    }
+   ]
+  },
+  {
+   "w": "rorarirure",
+   "notation": "ろらりるれ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ろらりるれを聞いてみて。",
+     "t": "你听听“rorarirure”。",
+     "kana": "ろらりるれをきいてみて。"
+    }
+   ]
+  },
+  {
+   "w": "rurerorari",
+   "notation": "るれろらり",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "るれろらりを早く言ってみた。",
+     "t": "我试着快速说了“rurerorari”。",
+     "kana": "るれろらりをはやくいってみた。"
+    }
+   ]
+  },
+  {
+   "w": "rerarurori",
+   "notation": "れらるろり",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "れらるろりは発音が難しい。",
+     "t": "“rerarurori”的发音很难。",
+     "kana": "れらるろりははつおんがむずかしい。"
+    }
+   ]
+  },
+  {
+   "w": "rirorarure",
+   "notation": "りろらるれ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "りろらるれを繰り返して言う。",
+     "t": "反复说“rirorarure”。",
+     "kana": "りろらるれをくりかえしていう。"
+    }
+   ]
+  },
+  {
+   "w": "rorurerira",
+   "notation": "ろるれりら",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ろるれりらを録音してみよう。",
+     "t": "把“rorurerira”录下来试试吧。",
+     "kana": "ろるれりらをろくおんしてみよう。"
+    }
+   ]
+  },
+  {
+   "w": "rurirerora",
+   "notation": "るりれろら",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "るりれろらをゆっくり言って。",
+     "t": "请慢慢说“rurirerora”。",
+     "kana": "るりれろらをゆっくりいって。"
+    }
+   ]
+  },
+  {
+   "w": "rareroriru",
+   "notation": "られろりる",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "られろりるを三回繰り返す。",
+     "t": "把“rareroriru”重复三遍。",
+     "kana": "られろりるをさんかいくりかえす。"
+    }
+   ]
+  },
+  {
+   "w": "rirarurero",
+   "notation": "りらるれろ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "りらるれろを口に出して読む。",
+     "t": "把“rirarurero”念出声来读。",
+     "kana": "りらるれろをくちにだしてよむ。"
+    }
+   ]
+  },
+  {
+   "w": "rorirarure",
+   "notation": "ろりらるれ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ろりらるれを聞き取れない。",
+     "t": "我听不清“rorirarure”。",
+     "kana": "ろりらるれをききとれない。"
+    }
+   ]
+  },
+  {
+   "w": "rerurariro",
+   "notation": "れるらりろ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "れるらりろを一緒に言おう。",
+     "t": "一起说“rerurariro”吧。",
+     "kana": "れるらりろをいっしょにいおう。"
+    }
+   ]
+  },
+  {
+   "w": "rurorerira",
+   "notation": "るろれりら",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "るろれりらを正しく言える？",
+     "t": "你能正确说“rurorerira”吗？",
+     "kana": "るろれりらをただしくいえる？"
+    }
+   ]
+  },
+  {
+   "w": "rarurerori",
+   "notation": "らるれろり",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "らるれろりを何度も練習した。",
+     "t": "我练习了好多次“rarurerori”。",
+     "kana": "らるれろりをなんどもれんしゅうした。"
+    }
+   ]
+  },
+  {
+   "w": "rireraruro",
+   "notation": "りれらるろ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "りれらるろを聞いてもらった。",
+     "t": "我请人听了“rireraruro”。",
+     "kana": "りれらるろをきいてもらった。"
+    }
+   ]
+  },
+  {
+   "w": "rorerirura",
+   "notation": "ろれりるら",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ろれりるらをゆっくり区切って言う。",
+     "t": "把“rorerirura”慢慢分开来说。",
+     "kana": "ろれりるらをゆっくりくぎっていう。"
+    }
+   ]
+  },
+  {
+   "w": "rerirorura",
+   "notation": "れりろるら",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "れりろるらを鏡の前で言う。",
+     "t": "在镜子前说“rerirorura”。",
+     "kana": "れりろるらをかがみのまえでいう。"
+    }
+   ]
+  },
+  {
+   "w": "rurarirero",
+   "notation": "るらりれろ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "るらりれろを練習の最初に言う。",
+     "t": "练习一开始先说“rurarirero”。",
+     "kana": "るらりれろをれんしゅうのさいしょにいう。"
+    }
+   ]
+  },
+  {
+   "w": "rarorurire",
+   "notation": "らろるりれ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "らろるりれを聞いて発音を直す。",
+     "t": "听“rarorurire”来纠正发音。",
+     "kana": "らろるりれをきいてはつおんをなおす。"
+    }
+   ]
+  },
+  {
+   "w": "gagigugego",
+   "notation": "がぎぐげご",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "がぎぐげごを大きな声で練習する。",
+     "t": "大声练习“がぎぐげご”。",
+     "kana": "がぎぐげごをおおきなこえでれんしゅうする。"
+    }
+   ]
+  },
+  {
+   "w": "gegogagigu",
+   "notation": "げごがぎぐ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "げごがぎぐは言いにくいね。",
+     "t": "“gegogagigu”真难说啊。",
+     "kana": "げごがぎぐはいいにくいね。"
+    }
+   ]
+  },
+  {
+   "w": "gigugegago",
+   "notation": "ぎぐげがご",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぎぐげがごを三回言ってみて。",
+     "t": "你试着说三遍“gigugegago”。",
+     "kana": "ぎぐげがごをさんかいいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "gogagiguge",
+   "notation": "ごがぎぐげ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ごがぎぐげを黒板に書く。",
+     "t": "把“gogagiguge”写在黑板上。",
+     "kana": "ごがぎぐげをこくばんにかく。"
+    }
+   ]
+  },
+  {
+   "w": "gugegogagi",
+   "notation": "ぐげごがぎ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぐげごがぎを一緒に読もう。",
+     "t": "一起读“gugegogagi”吧。",
+     "kana": "ぐげごがぎをいっしょによもう。"
+    }
+   ]
+  },
+  {
+   "w": "gegagugogi",
+   "notation": "げがぐごぎ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "げがぐごぎを聞いてください。",
+     "t": "请听“gegagugogi”。",
+     "kana": "げがぐごぎをきいてください。"
+    }
+   ]
+  },
+  {
+   "w": "gigogaguge",
+   "notation": "ぎごがぐげ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぎごがぐげをゆっくり言う。",
+     "t": "慢慢说“gigogaguge”。",
+     "kana": "ぎごがぐげをゆっくりいう。"
+    }
+   ]
+  },
+  {
+   "w": "gogugegiga",
+   "notation": "ごぐげぎが",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ごぐげぎがを繰り返して練習する。",
+     "t": "反复练习“gogugegiga”。",
+     "kana": "ごぐげぎがをくりかえしてれんしゅうする。"
+    }
+   ]
+  },
+  {
+   "w": "gugigegoga",
+   "notation": "ぐぎげごが",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぐぎげごがを口に出して言う。",
+     "t": "把“gugigegoga”念出声来说。",
+     "kana": "ぐぎげごがをくちにだしていう。"
+    }
+   ]
+  },
+  {
+   "w": "gagegogigu",
+   "notation": "がげごぎぐ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "がげごぎぐを録音して聞く。",
+     "t": "录下“gagegogigu”来听。",
+     "kana": "がげごぎぐをろくおんしてきく。"
+    }
+   ]
+  },
+  {
+   "w": "gigagegugo",
+   "notation": "ぎがげぐご",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぎがげぐごを早口で言ってみる。",
+     "t": "试着快速说“gigagegugo”。",
+     "kana": "ぎがげぐごをはやくちでいってみる。"
+    }
+   ]
+  },
+  {
+   "w": "gogigaguge",
+   "notation": "ごぎがぐげ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ごぎがぐげを正しく発音しよう。",
+     "t": "正确发音“gogigaguge”吧。",
+     "kana": "ごぎがぐげをただしくはつおんしよう。"
+    }
+   ]
+  },
+  {
+   "w": "gegugagigo",
+   "notation": "げぐがぎご",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "げぐがぎごを何度も言う。",
+     "t": "反复说“gegugagigo”。",
+     "kana": "げぐがぎごをなんどもいう。"
+    }
+   ]
+  },
+  {
+   "w": "gugogegiga",
+   "notation": "ぐごげぎが",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぐごげぎがを友達と練習した。",
+     "t": "和朋友一起练习了“gugogegiga”。",
+     "kana": "ぐごげぎがをともだちとれんしゅうした。"
+    }
+   ]
+  },
+  {
+   "w": "gagugegogi",
+   "notation": "がぐげごぎ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "がぐげごぎを声に出して読む。",
+     "t": "把“gagugegogi”念出声来读。",
+     "kana": "がぐげごぎをこえにだしてよむ。"
+    }
+   ]
+  },
+  {
+   "w": "gigegagugo",
+   "notation": "ぎげがぐご",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぎげがぐごを聞き取ってみて。",
+     "t": "你试着听出“gigegagugo”。",
+     "kana": "ぎげがぐごをききとってみて。"
+    }
+   ]
+  },
+  {
+   "w": "gogegigagu",
+   "notation": "ごげぎがぐ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ごげぎがぐをゆっくり区切る。",
+     "t": "把“gogegigagu”慢慢分开。",
+     "kana": "ごげぎがぐをゆっくりくぎる。"
+    }
+   ]
+  },
+  {
+   "w": "gegigoguga",
+   "notation": "げぎごぐが",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "げぎごぐがを鏡の前で言う。",
+     "t": "在镜子前说“gegigoguga”。",
+     "kana": "げぎごぐがをかがみのまえでいう。"
+    }
+   ]
+  },
+  {
+   "w": "gugagigego",
+   "notation": "ぐがぎげご",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぐがぎげごを練習の最後に言う。",
+     "t": "练习最后说“gugagigego”。",
+     "kana": "ぐがぎげごをれんしゅうのさいごにいう。"
+    }
+   ]
+  },
+  {
+   "w": "gagogugige",
+   "notation": "がごぐぎげ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "がごぐぎげを聞いてもらった。",
+     "t": "我请人听了“gagogugige”。",
+     "kana": "がごぐぎげをきいてもらった。"
+    }
+   ]
+  },
+  {
+   "w": "zajizuzezo",
+   "notation": "ざじずぜぞ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ざじずぜぞを大きな声で言う。",
+     "t": "大声说“ざじずぜぞ”。",
+     "kana": "ざじずぜぞをおおきなこえでいう。"
+    }
+   ]
+  },
+  {
+   "w": "zezozajizu",
+   "notation": "ぜぞざじず",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぜぞざじずと唱えてみて。",
+     "t": "试着念一下“ぜぞざじず”。",
+     "kana": "ぜぞざじずととなえてみて。"
+    }
+   ]
+  },
+  {
+   "w": "jizuzezazo",
+   "notation": "じずぜざぞ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "じずぜざぞの順に言って。",
+     "t": "请按“じずぜざぞ”的顺序说。",
+     "kana": "じずぜざぞのじゅんにいって。"
+    }
+   ]
+  },
+  {
+   "w": "zozajizuze",
+   "notation": "ぞざじずぜ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぞざじずぜを三回読んで。",
+     "t": "请把“ぞざじずぜ”读三遍。",
+     "kana": "ぞざじずぜをさんかいよんで。"
+    }
+   ]
+  },
+  {
+   "w": "zuzezozaji",
+   "notation": "ずぜぞざじ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ずぜぞざじをゆっくり書いて。",
+     "t": "请慢慢写“ずぜぞざじ”。",
+     "kana": "ずぜぞざじをゆっくりかいて。"
+    }
+   ]
+  },
+  {
+   "w": "zezazuzoji",
+   "notation": "ぜざずぞじ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぜざずぞじを声に出して。",
+     "t": "请把“ぜざずぞじ”念出声来。",
+     "kana": "ぜざずぞじをこえにだして。"
+    }
+   ]
+  },
+  {
+   "w": "jizozazuze",
+   "notation": "じぞざずぜ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "じぞざずぜを聞いてみて。",
+     "t": "请听一下“じぞざずぜ”。",
+     "kana": "じぞざずぜをきいてみて。"
+    }
+   ]
+  },
+  {
+   "w": "zozuzejiza",
+   "notation": "ぞずぜじざ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぞずぜじざを練習しよう。",
+     "t": "来练习“ぞずぜじざ”吧。",
+     "kana": "ぞずぜじざをれんしゅうしよう。"
+    }
+   ]
+  },
+  {
+   "w": "zujizezoza",
+   "notation": "ずじぜぞざ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ずじぜぞざを忘れないで。",
+     "t": "别忘了“ずじぜぞざ”。",
+     "kana": "ずじぜぞざをわすれないで。"
+    }
+   ]
+  },
+  {
+   "w": "zazezojizu",
+   "notation": "ざぜぞじず",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ざぜぞじずを早く言って。",
+     "t": "请快点说“ざぜぞじず”。",
+     "kana": "ざぜぞじずをはやくいって。"
+    }
+   ]
+  },
+  {
+   "w": "jizazuzezo",
+   "notation": "じざずぜぞ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "じざずぜぞを黒板に書いた。",
+     "t": "我把“じざずぜぞ”写在了黑板上。",
+     "kana": "じざずぜぞをこくばんにかいた。"
+    }
+   ]
+  },
+  {
+   "w": "zojizazuze",
+   "notation": "ぞじざずぜ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぞじざずぜを復習しよう。",
+     "t": "来复习“ぞじざずぜ”吧。",
+     "kana": "ぞじざずぜをふくしゅうしよう。"
+    }
+   ]
+  },
+  {
+   "w": "zezujizazo",
+   "notation": "ぜずじざぞ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぜずじざぞを正確に読んで。",
+     "t": "请准确地读“ぜずじざぞ”。",
+     "kana": "ぜずじざぞをせいかくによんで。"
+    }
+   ]
+  },
+  {
+   "w": "zuzozejiza",
+   "notation": "ずぞぜじざ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ずぞぜじざをもう一度言って。",
+     "t": "请再说一遍“ずぞぜじざ”。",
+     "kana": "ずぞぜじざをもういちどいって。"
+    }
+   ]
+  },
+  {
+   "w": "zazuzezoji",
+   "notation": "ざずぜぞじ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ざずぜぞじを指でなぞって。",
+     "t": "请用手指描一下“ざずぜぞじ”。",
+     "kana": "ざずぜぞじをゆびでなぞって。"
+    }
+   ]
+  },
+  {
+   "w": "jizezazuzo",
+   "notation": "じぜざずぞ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "じぜざずぞを一緒に言おう。",
+     "t": "一起说“じぜざずぞ”吧。",
+     "kana": "じぜざずぞをいっしょにいおう。"
+    }
+   ]
+  },
+  {
+   "w": "zozejizuza",
+   "notation": "ぞぜじずざ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぞぜじずざを聞き取れた？",
+     "t": "你听清“ぞぜじずざ”了吗？",
+     "kana": "ぞぜじずざをききとれた？"
+    }
+   ]
+  },
+  {
+   "w": "zejizuzoza",
+   "notation": "ぜじずぞざ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぜじずぞざを正しく発音して。",
+     "t": "请正确发音“ぜじずぞざ”。",
+     "kana": "ぜじずぞざをただしくはつおんして。"
+    }
+   ]
+  },
+  {
+   "w": "zuzajizezo",
+   "notation": "ずざじぜぞ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ずざじぜぞを書いてみて。",
+     "t": "请试着写“ずざじぜぞ”。",
+     "kana": "ずざじぜぞをかいてみて。"
+    }
+   ]
+  },
+  {
+   "w": "zazozujize",
+   "notation": "ざぞずじぜ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ざぞずじぜを繰り返して。",
+     "t": "请重复“ざぞずじぜ”。",
+     "kana": "ざぞずじぜをくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "dajizudedo",
+   "notation": "だぢづでど",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "だぢづでどを大きな声で。",
+     "t": "请用大声说“だぢづでど”。",
+     "kana": "だぢづでどをおおきなこえで。"
+    }
+   ]
+  },
+  {
+   "w": "dedodajizu",
+   "notation": "でどだぢづ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "でどだぢづを順番に読んで。",
+     "t": "请按顺序读“でどだぢづ”。",
+     "kana": "でどだぢづをじゅんばんによんで。"
+    }
+   ]
+  },
+  {
+   "w": "jizudedado",
+   "notation": "ぢづでだど",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぢづでだどをノートに書いた。",
+     "t": "我把“ぢづでだど”写在了笔记本上。",
+     "kana": "ぢづでだどをのーとに書いた。"
+    }
+   ]
+  },
+  {
+   "w": "dodajizude",
+   "notation": "どだぢづで",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "どだぢづでをゆっくり言って。",
+     "t": "请慢慢说“どだぢづで”。",
+     "kana": "どだぢづでをゆっくりいって。"
+    }
+   ]
+  },
+  {
+   "w": "zudedodaji",
+   "notation": "づでどだぢ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "づでどだぢをもう一度。",
+     "t": "请再说一遍“づでどだぢ”。",
+     "kana": "づでどだぢをもういちど。"
+    }
+   ]
+  },
+  {
+   "w": "dedazudoji",
+   "notation": "でだづどぢ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "でだづどぢを練習中です。",
+     "t": "我正在练习“でだづどぢ”。",
+     "kana": "でだづどぢをれんしゅうちゅうです。"
+    }
+   ]
+  },
+  {
+   "w": "jidodazude",
+   "notation": "ぢどだづで",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぢどだづでを聞いてください。",
+     "t": "请听一下“ぢどだづで”。",
+     "kana": "ぢどだづでをきいてください。"
+    }
+   ]
+  },
+  {
+   "w": "dozudejida",
+   "notation": "どづでぢだ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "どづでぢだを覚えたい。",
+     "t": "我想记住“どづでぢだ”。",
+     "kana": "どづでぢだをおぼえたい。"
+    }
+   ]
+  },
+  {
+   "w": "zujidedoda",
+   "notation": "づぢでどだ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "づぢでどだを一緒に読もう。",
+     "t": "一起读“づぢでどだ”吧。",
+     "kana": "づぢでどだをいっしょによもう。"
+    }
+   ]
+  },
+  {
+   "w": "dadedojizu",
+   "notation": "だでどぢづ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "だでどぢづを三回言って。",
+     "t": "请把“だでどぢづ”说三遍。",
+     "kana": "だでどぢづをさんかいいって。"
+    }
+   ]
+  },
+  {
+   "w": "jidazudedo",
+   "notation": "ぢだづでど",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぢだづでどを確認して。",
+     "t": "请确认一下“ぢだづでど”。",
+     "kana": "ぢだづでどをかくにんして。"
+    }
+   ]
+  },
+  {
+   "w": "dojidazude",
+   "notation": "どぢだづで",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "どぢだづでを黒板で見た。",
+     "t": "我在黑板上看到了“どぢだづで”。",
+     "kana": "どぢだづでをこくばんでみた。"
+    }
+   ]
+  },
+  {
+   "w": "dezudajido",
+   "notation": "でづだぢど",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "でづだぢどを書いてください。",
+     "t": "请写一下“でづだぢど”。",
+     "kana": "でづだぢどをかいてください。"
+    }
+   ]
+  },
+  {
+   "w": "zudodejida",
+   "notation": "づどでぢだ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "づどでぢだを音読しよう。",
+     "t": "来朗读“づどでぢだ”吧。",
+     "kana": "づどでぢだをおんどくしよう。"
+    }
+   ]
+  },
+  {
+   "w": "dazudedoji",
+   "notation": "だづでどぢ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "だづでどぢを聞かせて。",
+     "t": "让我听听“だづでどぢ”。",
+     "kana": "だづでどぢをきかせて。"
+    }
+   ]
+  },
+  {
+   "w": "jidedazudo",
+   "notation": "ぢでだづど",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぢでだづどを復唱して。",
+     "t": "请复述“ぢでだづど”。",
+     "kana": "ぢでだづどをふくしょうして。"
+    }
+   ]
+  },
+  {
+   "w": "dodejizuda",
+   "notation": "どでぢづだ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "どでぢづだをゆっくりどうぞ。",
+     "t": "请慢慢说“どでぢづだ”。",
+     "kana": "どでぢづだをゆっくりどうぞ。"
+    }
+   ]
+  },
+  {
+   "w": "dejizudoda",
+   "notation": "でぢづどだ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "でぢづどだを発音してみて。",
+     "t": "请试着发音“でぢづどだ”。",
+     "kana": "でぢづどだをはつおんしてみて。"
+    }
+   ]
+  },
+  {
+   "w": "zudajidedo",
+   "notation": "づだぢでど",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "づだぢでどを繰り返そう。",
+     "t": "来重复“づだぢでど”吧。",
+     "kana": "づだぢでどをくりかえそう。"
+    }
+   ]
+  },
+  {
+   "w": "dadozujide",
+   "notation": "だどづぢで",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "だどづぢでを静かに言って。",
+     "t": "请安静地说“だどづぢで”。",
+     "kana": "だどづぢでをしずかにいって。"
+    }
+   ]
+  },
+  {
+   "w": "babibubebo",
+   "notation": "ばびぶべぼ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ばびぶべぼを大きな声で。",
+     "t": "请用大声说“ばびぶべぼ”。",
+     "kana": "ばびぶべぼをおおきなこえで。"
+    }
+   ]
+  },
+  {
+   "w": "bebobabibu",
+   "notation": "べぼばびぶ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "べぼばびぶを順番に読もう。",
+     "t": "按顺序读“べぼばびぶ”吧。",
+     "kana": "べぼばびぶをじゅんばんによもう。"
+    }
+   ]
+  },
+  {
+   "w": "bibubebabo",
+   "notation": "びぶべばぼ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "びぶべばぼをノートに書いた。",
+     "t": "我把“びぶべばぼ”写在了笔记本上。",
+     "kana": "びぶべばぼをのーとに書いた。"
+    }
+   ]
+  },
+  {
+   "w": "bobabibube",
+   "notation": "ぼばびぶべ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぼばびぶべをゆっくり言って。",
+     "t": "请慢慢说“ぼばびぶべ”。",
+     "kana": "ぼばびぶべをゆっくりいって。"
+    }
+   ]
+  },
+  {
+   "w": "bubebobabi",
+   "notation": "ぶべぼばび",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぶべぼばびをもう一度。",
+     "t": "请再说一遍“ぶべぼばび”。",
+     "kana": "ぶべぼばびをもういちど。"
+    }
+   ]
+  },
+  {
+   "w": "bebabubobi",
+   "notation": "べばぶぼび",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "べばぶぼびを練習中です。",
+     "t": "我正在练习“べばぶぼび”。",
+     "kana": "べばぶぼびをれんしゅうちゅうです。"
+    }
+   ]
+  },
+  {
+   "w": "bibobabube",
+   "notation": "びぼばぶべ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "びぼばぶべを聞いてください。",
+     "t": "请听一下“びぼばぶべ”。",
+     "kana": "びぼばぶべをきいてください。"
+    }
+   ]
+  },
+  {
+   "w": "bobubebiba",
+   "notation": "ぼぶべびば",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぼぶべびばを覚えたい。",
+     "t": "我想记住“ぼぶべびば”。",
+     "kana": "ぼぶべびばをおぼえたい。"
+    }
+   ]
+  },
+  {
+   "w": "bubibeboba",
+   "notation": "ぶびべぼば",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぶびべぼばを一緒に読もう。",
+     "t": "一起读“ぶびべぼば”吧。",
+     "kana": "ぶびべぼばをいっしょによもう。"
+    }
+   ]
+  },
+  {
+   "w": "babebobibu",
+   "notation": "ばべぼびぶ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ばべぼびぶを三回言って。",
+     "t": "请把“ばべぼびぶ”说三遍。",
+     "kana": "ばべぼびぶをさんかいいって。"
+    }
+   ]
+  },
+  {
+   "w": "bibabubebo",
+   "notation": "びばぶべぼ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "びばぶべぼを確認して。",
+     "t": "请确认一下“びばぶべぼ”。",
+     "kana": "びばぶべぼをかくにんして。"
+    }
+   ]
+  },
+  {
+   "w": "bobibabube",
+   "notation": "ぼびばぶべ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぼびばぶべを三回言ってみて。",
+     "t": "试着说三遍“bobibabube”。",
+     "kana": "ぼびばぶべをさんかいいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "bebubabibo",
+   "notation": "べぶばびぼ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "べぶばびぼは早口言葉みたいだね。",
+     "t": "“bebubabibo”听起来像绕口令呢。",
+     "kana": "べぶばびぼははやくちことばみたいだね。"
+    }
+   ]
+  },
+  {
+   "w": "bubobebiba",
+   "notation": "ぶぼべびば",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぶぼべびばって書いてあるよ。",
+     "t": "上面写着“bubobebiba”哦。",
+     "kana": "ぶぼべびばってかいてあるよ。"
+    }
+   ]
+  },
+  {
+   "w": "babubebobi",
+   "notation": "ばぶべぼび",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ばぶべぼびを声に出して読んで。",
+     "t": "请把“babubebobi”大声读出来。",
+     "kana": "ばぶべぼびをこえにだしてよんで。"
+    }
+   ]
+  },
+  {
+   "w": "bibebabubo",
+   "notation": "びべばぶぼ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "びべばぶぼは発音しにくいね。",
+     "t": "“bibebabubo”很难发音呢。",
+     "kana": "びべばぶぼははつおんしにくいね。"
+    }
+   ]
+  },
+  {
+   "w": "bobebibuba",
+   "notation": "ぼべびぶば",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぼべびぶばをメモに書いておいた。",
+     "t": "我把“bobebibuba”记在备忘录上了。",
+     "kana": "ぼべびぶばをメモにかいておいた。"
+    }
+   ]
+  },
+  {
+   "w": "bebibuboba",
+   "notation": "べびぶぼば",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "べびぶぼばをゆっくり言ってください。",
+     "t": "请慢慢地说“bebibuboba”。",
+     "kana": "べびぶぼばをゆっくりいってください。"
+    }
+   ]
+  },
+  {
+   "w": "bubabibebo",
+   "notation": "ぶばびべぼ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぶばびべぼを五回繰り返して。",
+     "t": "把“bubabibebo”重复五遍。",
+     "kana": "ぶばびべぼをごかいくりかえして。"
+    }
+   ]
+  },
+  {
+   "w": "babobubibe",
+   "notation": "ばぼぶびべ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ばぼぶびべを黒板に書きました。",
+     "t": "我把“babobubibe”写在了黑板上。",
+     "kana": "ばぼぶびべをこくばんにかきました。"
+    }
+   ]
+  },
+  {
+   "w": "papipupepo",
+   "notation": "ぱぴぷぺぽ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぱぴぷぺぽを大きな声で言って。",
+     "t": "请大声说“papipupepo”。",
+     "kana": "ぱぴぷぺぽをおおきなこえでいって。"
+    }
+   ]
+  },
+  {
+   "w": "pepopapipu",
+   "notation": "ぺぽぱぴぷ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぺぽぱぴぷは呪文みたいだね。",
+     "t": "“pepopapipu”像咒语一样呢。",
+     "kana": "ぺぽぱぴぷはじゅもんみたいだね。"
+    }
+   ]
+  },
+  {
+   "w": "pipupepapo",
+   "notation": "ぴぷぺぱぽ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぴぷぺぱぽを三回練習しよう。",
+     "t": "练习三遍“pipupepapo”吧。",
+     "kana": "ぴぷぺぱぽをさんかいれんしゅうしよう。"
+    }
+   ]
+  },
+  {
+   "w": "popapipupe",
+   "notation": "ぽぱぴぷぺ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぽぱぴぷぺは口が疲れるよ。",
+     "t": "“popapipupe”说得嘴都累了。",
+     "kana": "ぽぱぴぷぺはくちがつかれるよ。"
+    }
+   ]
+  },
+  {
+   "w": "pupepopapi",
+   "notation": "ぷぺぽぱぴ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぷぺぽぱぴを聞いてみて。",
+     "t": "你听听“pupepopapi”。",
+     "kana": "ぷぺぽぱぴをきいてみて。"
+    }
+   ]
+  },
+  {
+   "w": "pepapupopi",
+   "notation": "ぺぱぷぽぴ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぺぱぷぽぴを早く言ってみて。",
+     "t": "试着快速说“pepapupopi”。",
+     "kana": "ぺぱぷぽぴをはやくいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "pipopapupe",
+   "notation": "ぴぽぱぷぺ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぴぽぱぷぺを先生の前で言った。",
+     "t": "我在老师面前说了“pipopapupe”。",
+     "kana": "ぴぽぱぷぺをせんせいのまえでいった。"
+    }
+   ]
+  },
+  {
+   "w": "popupepipa",
+   "notation": "ぽぷぺぴぱ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぽぷぺぴぱをカードに書いて。",
+     "t": "把“popupepipa”写在卡片上。",
+     "kana": "ぽぷぺぴぱをカードにかいて。"
+    }
+   ]
+  },
+  {
+   "w": "pupipepopa",
+   "notation": "ぷぴぺぽぱ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぷぴぺぽぱは舌が回らないよ。",
+     "t": "“pupipepopa”说得舌头都打结了。",
+     "kana": "ぷぴぺぽぱはしたがまわらないよ。"
+    }
+   ]
+  },
+  {
+   "w": "papepopipu",
+   "notation": "ぱぺぽぴぷ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぱぺぽぴぷを一緒に言おう。",
+     "t": "一起说“papepopipu”吧。",
+     "kana": "ぱぺぽぴぷをいっしょにいおう。"
+    }
+   ]
+  },
+  {
+   "w": "pipapupepo",
+   "notation": "ぴぱぷぺぽ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぴぱぷぺぽを録音してもいい？",
+     "t": "可以录下“pipapupepo”吗？",
+     "kana": "ぴぱぷぺぽをろくおんしてもいい？"
+    }
+   ]
+  },
+  {
+   "w": "popipapupe",
+   "notation": "ぽぴぱぷぺ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぽぴぱぷぺを十回言ってみて。",
+     "t": "试着说十遍“popipapupe”。",
+     "kana": "ぽぴぱぷぺをじゅっかいいってみて。"
+    }
+   ]
+  },
+  {
+   "w": "pepupapipo",
+   "notation": "ぺぷぱぴぽ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぺぷぱぴぽを忘れないでね。",
+     "t": "别忘了“pepupapipo”哦。",
+     "kana": "ぺぷぱぴぽをわすれないでね。"
+    }
+   ]
+  },
+  {
+   "w": "pupopepipa",
+   "notation": "ぷぽぺぴぱ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぷぽぺぴぱをノートに写した。",
+     "t": "我把“pupopepipa”抄在笔记本上了。",
+     "kana": "ぷぽぺぴぱをノートにうつした。"
+    }
+   ]
+  },
+  {
+   "w": "papupepopi",
+   "notation": "ぱぷぺぽぴ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぱぷぺぽぴをゆっくり三回言って。",
+     "t": "请慢慢说三遍“papupepopi”。",
+     "kana": "ぱぷぺぽぴをゆっくりさんかいいって。"
+    }
+   ]
+  },
+  {
+   "w": "pipepapupo",
+   "notation": "ぴぺぱぷぽ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぴぺぱぷぽは難しい発音だね。",
+     "t": "“pipepapupo”是个难发的音呢。",
+     "kana": "ぴぺぱぷぽはむずかしいはつおんだね。"
+    }
+   ]
+  },
+  {
+   "w": "popepipupa",
+   "notation": "ぽぺぴぷぱ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぽぺぴぷぱをみんなで言ってみよう。",
+     "t": "大家一起说说“popepipupa”吧。",
+     "kana": "ぽぺぴぷぱをみんなでいってみよう。"
+    }
+   ]
+  },
+  {
+   "w": "pepipupopa",
+   "notation": "ぺぴぷぽぱ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぺぴぷぽぱを聞いて笑っちゃった。",
+     "t": "听到“pepipupopa”我笑了。",
+     "kana": "ぺぴぷぽぱをきいてわらっちゃった。"
+    }
+   ]
+  },
+  {
+   "w": "pupapipepo",
+   "notation": "ぷぱぴぺぽ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぷぱぴぺぽを今日は覚えたい。",
+     "t": "今天想记住“pupapipepo”。",
+     "kana": "ぷぱぴぺぽをきょうはおぼえたい。"
+    }
+   ]
+  },
+  {
+   "w": "papopupipe",
+   "notation": "ぱぽぷぴぺ",
+   "meanings": [],
+   "sentences": [
+    {
+     "s": "ぱぽぷぴぺを最後にもう一回言って。",
+     "t": "最后再说一遍“papopupipe”。",
+     "kana": "ぱぽぷぴぺをさいごにもういっかいいって。"
+    }
+   ]
+  }
+ ]
+}
