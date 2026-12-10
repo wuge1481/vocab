@@ -53,6 +53,10 @@ button { font-family: inherit; }
 .sen-zh { font-size: 14px; color: var(--text-faint); margin-top: 10px; }
 .play-btn { margin: 18px auto 0; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--grad); color: #06251f; border: none; border-radius: 999px; font-size: 17px; font-weight: 800; padding: 15px 30px; cursor: pointer; }
 .play-btn:active { transform: scale(.96); }
+.mini-play { background: none; border: none; font-size: 18px; cursor: pointer; vertical-align: middle; padding: 0 4px; }
+.mic-btn { margin: 10px auto 0; display: block; background: var(--bg-soft); border: 1px dashed var(--border); color: var(--text-soft); border-radius: 999px; font-size: 13.5px; padding: 10px 22px; cursor: pointer; }
+.mic-btn.rec { border: 1px solid #f87171; color: #f87171; animation: pulse 1.2s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .55; } }
 .mastery-line { display: flex; align-items: center; gap: 10px; margin: 16px 4px 0; font-size: 12.5px; color: var(--text-faint); }
 .mastery-line .bar { flex: 1; height: 6px; background: var(--bg-soft); border-radius: 4px; overflow: hidden; }
 .mastery-line .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--pink)); border-radius: 4px; }
