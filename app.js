@@ -323,8 +323,8 @@ function renderSearch() {
       .sort((a, b) => a[0].length - b[0].length)
       .slice(0, 25);
     box.innerHTML = hits.length
-      ? hits.map(([w, v]) => `<div class="result-item" data-lookup="${esc(w)}" data-books="${esc((v.b || []).join(","))}">
-          <b>${esc(w)}</b><div class="m">${esc(v.m || "")}</div><div class="tags">${esc((v.b || []).join(" · "))}</div>
+      ? hits.map(([w, v]) => `<div class="result-item" data-lookup="${esc(v.k || w)}" data-books="${esc((v.b || []).join(","))}">
+          <b>${esc(v.d || w)}</b><div class="m">${esc(v.m || "")}</div><div class="tags">${esc((v.b || []).join(" · "))}</div>
         </div>`).join("")
       : '<div class="result-item" style="color:var(--text-faint)">词库中没有, 试试 🤖 AI 查词或手动添加。</div>';
   });
