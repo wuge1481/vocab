@@ -1,0 +1,13 @@
+{
+  "name": "语感单词 · 听句跟读",
+  "short_name": "语感单词",
+  "description": "听例句、跟读、熟练度驱动的背单词工具(英语+日语)",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c111d",
+  "theme_color": "#0c111d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
