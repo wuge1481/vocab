@@ -19,13 +19,24 @@
 
 - 词表:开源项目 [qwerty-learner](https://github.com/Kaiyiwing/qwerty-learner) 的公开词典文件
 - 例句:DeepSeek 批量生成(`enrich.mjs`)
-- 发音:浏览器系统 TTS(英语/日语),零成本
+- 发音:浏览器系统 TTS(免费);可选升级为微软神经网络音色(见下)
+
+## 自然语音(可选, 推荐)
+
+系统 TTS 音色较机械。想要和原站同款的真人级神经语音:
+
+1. 注册免费 Cloudflare 账号 → Workers 与 Pages → 创建 Worker
+2. 粘贴 `worker/tts-worker.js` 全部内容 → 部署(无需任何 key, 免费额度足够个人使用)
+3. 把 Worker 地址(如 `https://tts-xxx.workers.dev`)填进网站「设置 → 自然语音代理地址」
+4. 之后所有单词/例句发音自动走微软真人音色(ja-JP-NanamiNeural / en-US-AriaNeural), 失败自动回落系统音色
 
 ## 目录
 
 - `fetch-books.mjs` 下载开源词表并归一化 → `raw/`
 - `enrich.mjs` DeepSeek 批量生成例句(断点续跑)→ `books/`
 - `build.mjs` 复制词书到 `site/books/` + 生成索引与搜索表
+- `deploy.mjs` 全量部署到 GitHub Pages 仓库
+- `worker/tts-worker.js` 自然语音 Worker(Cloudflare)
 - `site/` 站点(纯静态, 无构建)
 
 ## 本地运行
