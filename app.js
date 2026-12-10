@@ -264,7 +264,7 @@ function renderLearn() {
         <div class="sen-card">
           <div class="sen-lang">${esc(senText)}</div>
           ${sen?.kana ? `<div class="sen-kana">${esc(sen.kana)}</div>` : ""}
-          <div class="sen-zh">${esc(sen?.t || "")}</div>
+          <details class="sen-trans"><summary>查看翻译</summary><div class="sen-zh">${esc(sen?.t || "")}</div></details>
           <button class="play-btn" data-act="play">🔊 听例句</button>
           <button class="mic-btn" data-act="record" id="micBtn">🎙️ 跟读录音(自查)</button>
         </div>
