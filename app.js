@@ -12,7 +12,7 @@ const addDays = (n) => {
 };
 
 const LS_KEY = "yugan-v1";
-const DEF = { settings: { dailyNew: 20, increment: 25, threshold: 100, intervals: "1,3,7,15,30" }, words: {}, custom: [], days: {} };
+const DEF = { settings: { dailyNew: 20, increment: 25, threshold: 100, intervals: "1,3,7,15,30", autoPlay: true }, words: {}, custom: [], days: {} };
 function loadP() {
   try {
     const raw = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
@@ -78,13 +78,16 @@ function findEntry(book, w) {
   return (book.words || []).find((x) => x.w === w) || null;
 }
 function bookStats(id) {
-  let started = 0, mastered = 0;
+  let started = 0, mastered = 0, due = 0;
   for (const [k, v] of Object.entries(P.words)) {
     if (!k.startsWith(id + ":")) continue;
     started++;
-    if (v.m >= P.settings.threshold) mastered++;
+    if (v.m >= P.settings.threshold) {
+      mastered++;
+      if (v.due && v.due <= todayStr()) due++;
+    }
   }
-  return { started, mastered };
+  return { started, mastered, due };
 }
 function streak() {
   let n = 0;
@@ -117,7 +120,7 @@ function buildQueue() {
   const known = new Set([...reviews.map((r) => r.w), ...inProg.map((r) => r.w)]);
   let budget = Math.max(1, P.settings.dailyNew - inProg.length);
   for (const x of all) {
-    if (known.has(x.w) || P.words[id + ":" + x.w]) continue;
+    if (known.has(x.w)) continue;
     fresh.push({ k: id + ":" + x.w, w: x.w, entry: x });
     if (fresh.length >= budget) break;
   }
@@ -142,14 +145,14 @@ function renderHome() {
     ...state.books.map((b) => ({ id: b.id, name: b.name, lang: b.lang, count: b.count, icon: b.lang === "ja" ? "🎌" : "🇬🇧" })),
   ];
   const cards = books.map((b) => {
-    const st = b.id === "custom" ? { started: P.custom.length, mastered: 0 } : bookStats(b.id);
+    const st = b.id === "custom" ? { started: P.custom.length, mastered: 0, due: 0 } : bookStats(b.id);
     const pct = b.count ? Math.min(100, Math.round((st.mastered / b.count) * 100)) : 0;
     return `<div class="book-card" data-book="${b.id}">
       <div class="book-ico">${b.icon}</div>
       <div class="book-info">
         <b>${esc(b.name)}</b>
         <div class="bar"><i style="width:${pct}%"></i></div>
-        <div class="meta">${esc(b.count)} 词 · 掌握 ${st.mastered}</div>
+        <div class="meta">${esc(b.count)} 词 · 掌握 ${st.mastered}${st.due ? ` · <span style="color:var(--gold)">待复习 ${st.due}</span>` : ""}</div>
       </div>
     </div>`;
   }).join("");
@@ -220,6 +223,7 @@ function renderLearn() {
         <button class="btn-main" data-act="next">跟读完成 +${P.settings.increment}%</button>
       </div>
     </div>`;
+  if (P.settings.autoPlay) setTimeout(() => playCurrent(), 350);
 }
 
 function renderSearch() {
@@ -279,6 +283,7 @@ function renderSettings() {
       <label>每次跟读熟练度增量(%) <input type="number" id="stIncrement" min="1" max="100" value="${s.increment}" /></label>
       <label>掌握阈值(%) <input type="number" id="stThreshold" min="50" max="100" value="${s.threshold}" /></label>
       <label>复习间隔(天, 逗号分隔) <input type="text" id="stIntervals" value="${esc(s.intervals)}" style="width:130px" /></label>
+      <label>进入新词自动播放例句 <input type="checkbox" id="stAutoPlay" ${s.autoPlay !== false ? "checked" : ""} /></label>
       <p class="hint">跟读后熟练度按增量累加, 达到阈值视为掌握, 按间隔进入复习;复习时「没记住」会降级重来。例句固定, 每次听到的都是同一句。</p>
       <button class="btn-main" data-act="saveSettings" style="width:100%;padding:13px;margin-top:6px">保存设置</button>
     </div>
@@ -456,6 +461,7 @@ function saveSettings() {
   P.settings.increment = Math.max(1, Math.min(100, parseInt($("#stIncrement").value, 10) || 25));
   P.settings.threshold = Math.max(50, Math.min(100, parseInt($("#stThreshold").value, 10) || 100));
   P.settings.intervals = $("#stIntervals").value.trim() || "1,3,7,15,30";
+  P.settings.autoPlay = !!$("#stAutoPlay").checked;
   save();
   alert("已保存 ✓");
 }
