@@ -100,6 +100,22 @@ function streak() {
 }
 const totalMastered = () => Object.values(P.words).filter((v) => v.m >= P.settings.threshold).length;
 
+function weekStrip() {
+  const days = [];
+  let max = 1;
+  for (let i = 6; i >= 0; i--) {
+    const d = addDays(-i);
+    const n = P.days[d] || 0;
+    if (n > max) max = n;
+    days.push({ d, n });
+  }
+  return `<div class="week-strip">${days.map(({ d, n }) => `
+    <div class="wday">
+      <div class="wbar"><i style="height:${Math.max(5, Math.round((n / max) * 100))}%" class="${n ? "on" : ""}"></i></div>
+      <span>${d.slice(5)}</span>
+    </div>`).join("")}</div>`;
+}
+
 /* ---------- 学习队列 ---------- */
 function buildQueue() {
   const id = state.bookId;
@@ -166,6 +182,7 @@ function renderHome() {
       <div class="stat"><b>${streak()}</b><span>连续天数</span></div>
       <div class="stat"><b>${totalMastered()}</b><span>已掌握</span></div>
     </div>
+    ${weekStrip()}
     <div class="section-title">词书</div>
     ${cards}
     <div class="action-row">
