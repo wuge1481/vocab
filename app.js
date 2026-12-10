@@ -202,7 +202,7 @@ function renderLearn() {
         </div>
         <div class="learn-progress" style="margin-top:-8px"><div class="bar" style="flex:1"><i style="width:${Math.round((state.qi / total) * 100)}%"></i></div></div>
         <div class="word-card">
-          <div class="word-big">${esc(entry?.w || "")}</div>
+          <div class="word-big">${esc(entry?.w || "")} <button class="mini-play" data-act="playWord" title="单词发音">🔊</button></div>
           <div class="word-sub">${esc(lang === "ja" ? entry?.notation || "" : entry?.phonetic || "")}</div>
           <div class="word-mean">${esc((entry?.meanings || []).join(" "))}</div>
         </div>
@@ -211,6 +211,7 @@ function renderLearn() {
           ${sen?.kana ? `<div class="sen-kana">${esc(sen.kana)}</div>` : ""}
           <div class="sen-zh">${esc(sen?.t || "")}</div>
           <button class="play-btn" data-act="play">🔊 听例句</button>
+          <button class="mic-btn" data-act="record" id="micBtn">🎙️ 跟读录音(自查)</button>
         </div>
         <div class="mastery-line">
           <span>熟练度</span>
@@ -345,6 +346,17 @@ main.addEventListener("click", async (e) => {
       await playCurrent();
       break;
     }
+    case "playWord": {
+      const item = state.queue[state.qi];
+      const entry = item.entry || findEntry(state.book, item.w);
+      const lang = state.book.lang === "mixed" ? entry?.lang || "en" : state.book.lang;
+      await speak(entry?.w || "", lang);
+      break;
+    }
+    case "record": {
+      await toggleRecord();
+      break;
+    }
     case "next": nextWord(true); break;
     case "forget": nextWord(false); break;
     case "addWord": addCustom(); break;
@@ -375,6 +387,7 @@ function nextWord(remembered) {
   if (nextWord.busy) return;
   nextWord.busy = true;
   setTimeout(() => { nextWord.busy = false; }, 250);
+  if (rec) { try { rec.mr.stop(); } catch { /* 忽略 */ } rec = null; }
   const item = state.queue[state.qi];
   const rec = P.words[item.k] || { m: 0, stage: 0, due: "", started: todayStr(), count: 0 };
   rec.count = (rec.count || 0) + 1;
@@ -505,6 +518,39 @@ function openDetail(w, entry, bookId, lang) {
 }
 $("#detailClose").addEventListener("click", () => detailModal.classList.add("hidden"));
 detailModal.addEventListener("click", (e) => { if (e.target === detailModal) detailModal.classList.add("hidden"); });
+
+let rec = null;
+async function toggleRecord() {
+  const btn = $("#micBtn");
+  if (!btn) return;
+  if (rec) {
+    try { rec.mr.stop(); } catch { /* 忽略 */ }
+    rec = null;
+    btn.textContent = "🎙️ 跟读录音(自查)";
+    btn.classList.remove("rec");
+    return;
+  }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const mr = new MediaRecorder(stream);
+    const chunks = [];
+    mr.ondataavailable = (e) => chunks.push(e.data);
+    mr.onstop = () => {
+      stream.getTracks().forEach((t) => t.stop());
+      const blob = new Blob(chunks, { type: mr.mimeType || "audio/webm" });
+      const a = new Audio(URL.createObjectURL(blob));
+      a.play().catch(() => {});
+      btn.textContent = "🎙️ 跟读录音(自查)";
+      btn.classList.remove("rec");
+    };
+    mr.start();
+    rec = { mr };
+    btn.textContent = "⏹ 停止并回放";
+    btn.classList.add("rec");
+  } catch {
+    alert("无法使用麦克风(权限被拒绝或当前环境不支持)。");
+  }
+}
 
 async function playCurrent() {
   const item = state.queue[state.qi];
