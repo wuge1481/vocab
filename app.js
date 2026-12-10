@@ -164,7 +164,7 @@ function buildQueue() {
     if (!k.startsWith(id + ":")) continue;
     const w = k.slice(id.length + 1);
     if (v.m >= P.settings.threshold) {
-      if (v.due && v.due <= todayStr()) reviews.push({ k, w, entry: byW.get(w) });
+      if (v.due && v.due <= todayStr()) reviews.push({ k, w, entry: byW.get(w), rec: v });
     } else if (v.m > 0) {
       inProg.push({ k, w, entry: byW.get(w), rec: v });
     }
@@ -457,22 +457,22 @@ function nextWord(remembered) {
   setTimeout(() => { nextWord.busy = false; }, 250);
   if (rec) { try { rec.mr.stop(); } catch { /* 忽略 */ } rec = null; }
   const item = state.queue[state.qi];
-  const rec = P.words[item.k] || { m: 0, stage: 0, due: "", started: todayStr(), count: 0 };
-  rec.count = (rec.count || 0) + 1;
+  const wrec = P.words[item.k] || { m: 0, stage: 0, due: "", started: todayStr(), count: 0 };
+  wrec.count = (wrec.count || 0) + 1;
   const ivs = intervals();
   if (!remembered) {
-    rec.m = Math.max(0, rec.m - P.settings.increment);
-    if (rec.m >= P.settings.threshold) { rec.stage = 0; rec.due = addDays(1); }
-    else rec.due = "";
+    wrec.m = Math.max(0, wrec.m - P.settings.increment);
+    if (wrec.m >= P.settings.threshold) { wrec.stage = 0; wrec.due = addDays(1); }
+    else wrec.due = "";
   } else {
-    rec.m = Math.min(100, rec.m + P.settings.increment);
-    if (rec.m >= P.settings.threshold) {
-      const stage = Math.min(rec.stage || 0, ivs.length - 1);
-      rec.due = addDays(ivs[stage]);
-      rec.stage = stage + 1;
-    } else rec.due = "";
+    wrec.m = Math.min(100, wrec.m + P.settings.increment);
+    if (wrec.m >= P.settings.threshold) {
+      const stage = Math.min(wrec.stage || 0, ivs.length - 1);
+      wrec.due = addDays(ivs[stage]);
+      wrec.stage = stage + 1;
+    } else wrec.due = "";
   }
-  P.words[item.k] = rec;
+  P.words[item.k] = wrec;
   P.days[todayStr()] = (P.days[todayStr()] || 0) + 1;
   save();
   state.qi++;
