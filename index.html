@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c111d" />
+  <title>语感单词 · 听句跟读</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar">
+      <button id="backBtn" class="icon-btn hidden" title="返回">←</button>
+      <div class="top-title">语感单词</div>
+      <button id="settingsBtn" class="icon-btn" title="设置">⚙️</button>
+    </header>
+    <main id="main"></main>
+  </div>
+
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-box">
+      <div class="modal-head"><b id="detailTitle"></b><button id="detailClose" class="qa-head-btn">✕</button></div>
+      <div id="detailBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
