@@ -12,12 +12,12 @@ const addDays = (n) => {
 };
 
 const LS_KEY = "yugan-v1";
-const DEF = { settings: { dailyNew: 20, increment: 25, threshold: 100, intervals: "1,3,7,15,30", autoPlay: true }, words: {}, custom: [], days: {} };
+const DEF = { settings: { dailyNew: 20, increment: 25, threshold: 100, intervals: "1,3,7,15,30", autoPlay: true, voice: {} }, words: {}, custom: [], days: {} };
 function loadP() {
   try {
     const raw = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
     return {
-      settings: Object.assign({}, DEF.settings, raw.settings || {}),
+      settings: Object.assign({}, DEF.settings, raw.settings || {}, { voice: Object.assign({}, DEF.settings.voice, (raw.settings || {}).voice || {}) }),
       words: raw.words || {},
       custom: raw.custom || [],
       days: raw.days || {},
@@ -33,9 +33,30 @@ const state = { view: "home", bookId: "", book: null, queue: [], qi: 0, books: [
 /* ---------- TTS 与提示音 ---------- */
 function loadVoices() { state.voices = speechSynthesis.getVoices(); }
 if ("speechSynthesis" in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+function rankVoices(lang) {
+  const want = lang === "ja" ? "ja" : "en";
+  const list = state.voices.filter((v) => (v.lang || "").toLowerCase().startsWith(want));
+  const score = (v) => {
+    let s = 0;
+    const n = (v.name || "").toLowerCase();
+    if (/natural|online|neural/.test(n)) s += 100;
+    if (/microsoft|google|apple/.test(n)) s += 30;
+    if (lang === "ja") {
+      if (/nanami|keita|kyoko|haruka|ayumi|ichiro|日本語|日語/.test(n)) s += 50;
+      if (/kyoko|nanami/.test(n)) s += 20;
+    } else {
+      if (/aria|jenny|samantha|guy|neural|natural/.test(n)) s += 50;
+      if (/aria|jenny/.test(n)) s += 20;
+    }
+    if (v.default) s += 5;
+    return s;
+  };
+  return list.sort((a, b) => score(b) - score(a));
+}
 function pickVoice(lang) {
-  const want = lang === "ja" ? "ja-JP" : "en-US";
-  return state.voices.find((v) => v.lang === want) || state.voices.find((v) => v.lang.startsWith(lang)) || null;
+  const saved = (P.settings.voice || {})[lang];
+  if (saved && state.voices.some((v) => v.name === saved)) return state.voices.find((v) => v.name === saved);
+  return rankVoices(lang)[0] || null;
 }
 function speak(text, lang) {
   return new Promise((resolve) => {
@@ -219,8 +240,8 @@ function renderLearn() {
         </div>
         <div class="learn-progress" style="margin-top:-8px"><div class="bar" style="flex:1"><i style="width:${Math.round((state.qi / total) * 100)}%"></i></div></div>
         <div class="word-card">
-          <div class="word-big">${esc(entry?.w || "")} <button class="mini-play" data-act="playWord" title="单词发音">🔊</button></div>
-          <div class="word-sub">${esc(lang === "ja" ? entry?.notation || "" : entry?.phonetic || "")}</div>
+          <div class="word-big">${esc(lang === "ja" ? entry?.notation || entry?.w : entry?.w)} <button class="mini-play" data-act="playWord" title="单词发音">🔊</button></div>
+          <div class="word-sub">${esc(lang === "ja" ? entry?.w : entry?.phonetic || "")}</div>
           <div class="word-mean">${esc((entry?.meanings || []).join(" "))}</div>
         </div>
         <div class="sen-card">
@@ -302,6 +323,9 @@ function renderSettings() {
       <label>掌握阈值(%) <input type="number" id="stThreshold" min="50" max="100" value="${s.threshold}" /></label>
       <label>复习间隔(天, 逗号分隔) <input type="text" id="stIntervals" value="${esc(s.intervals)}" style="width:130px" /></label>
       <label>进入新词自动播放例句 <input type="checkbox" id="stAutoPlay" ${s.autoPlay !== false ? "checked" : ""} /></label>
+      <label style="display:block">英语音色 <select id="stVoiceEn" style="flex:1;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:8px;max-width:60%"></select></label>
+      <label style="display:block">日语音色 <select id="stVoiceJa" style="flex:1;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:8px;max-width:60%"></select></label>
+      <p class="hint">提示: Windows/Edge 上带「Natural/Online」的音色、安卓「Google 日本語」、iOS「Kyoko」都是真人级;若列表为空, 返回再进一次设置即可。</p>
       <p class="hint">跟读后熟练度按增量累加, 达到阈值视为掌握, 按间隔进入复习;复习时「没记住」会降级重来。例句固定, 每次听到的都是同一句。</p>
       <button class="btn-main" data-act="saveSettings" style="width:100%;padding:13px;margin-top:6px">保存设置</button>
     </div>
@@ -315,6 +339,14 @@ function renderSettings() {
     <button class="play-btn" data-nav="home" style="margin:10px auto 0">返回</button>`;
   const imp = $("#importFile");
   if (imp) imp.addEventListener("change", onImport);
+  const voiceOpts = (lang, cur) => {
+    const voices = rankVoices(lang);
+    if (!voices.length) return `<option value="">音色载入中…</option>`;
+    return voices.map((v) => `<option value="${esc(v.name)}" ${v.name === cur ? "selected" : ""}>${esc(v.name)}</option>`).join("");
+  };
+  const vEn = $("#stVoiceEn"), vJa = $("#stVoiceJa");
+  if (vEn) vEn.innerHTML = voiceOpts("en", (P.settings.voice || {}).en || "");
+  if (vJa) vJa.innerHTML = voiceOpts("ja", (P.settings.voice || {}).ja || "");
 }
 
 function onImport(e) {
@@ -492,6 +524,9 @@ function saveSettings() {
   P.settings.threshold = Math.max(50, Math.min(100, parseInt($("#stThreshold").value, 10) || 100));
   P.settings.intervals = $("#stIntervals").value.trim() || "1,3,7,15,30";
   P.settings.autoPlay = !!$("#stAutoPlay").checked;
+  P.settings.voice = P.settings.voice || {};
+  P.settings.voice.en = $("#stVoiceEn")?.value || "";
+  P.settings.voice.ja = $("#stVoiceJa")?.value || "";
   save();
   alert("已保存 ✓");
 }
