@@ -12,7 +12,7 @@ const addDays = (n) => {
 };
 
 const LS_KEY = "yugan-v1";
-const DEF = { settings: { dailyNew: 20, increment: 25, threshold: 100, intervals: "1,3,7,15,30", autoPlay: true, voice: {} }, words: {}, custom: [], days: {} };
+const DEF = { settings: { dailyNew: 20, increment: 25, threshold: 100, intervals: "1,3,7,15,30", autoPlay: true, voice: {}, ttsUrl: "" }, words: {}, custom: [], days: {} };
 function loadP() {
   try {
     const raw = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
@@ -60,17 +60,34 @@ function pickVoice(lang) {
 }
 function speak(text, lang) {
   return new Promise((resolve) => {
-    if (!("speechSynthesis" in window)) { beep(); resolve(); return; }
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    const v = pickVoice(lang);
-    if (v) u.voice = v;
-    u.lang = v ? v.lang : lang === "ja" ? "ja-JP" : "en-US";
-    u.rate = lang === "ja" ? 0.92 : 1;
-    u.onend = () => { beep(); resolve(); };
-    u.onerror = () => { beep(); resolve(); };
-    speechSynthesis.speak(u);
+    const ttsUrl = (P.settings.ttsUrl || "").replace(/\/$/, "");
+    if (ttsUrl) {
+      fetch(`${ttsUrl}/tts?text=${encodeURIComponent(text)}&lang=${lang === "ja" ? "ja" : "en"}`, { cache: "no-store" })
+        .then(async (r) => {
+          if (!r.ok) throw new Error("http " + r.status);
+          const blob = await r.blob();
+          const a = new Audio(URL.createObjectURL(blob));
+          a.onended = () => { beep(); resolve(); };
+          a.onerror = () => { beep(); resolve(); };
+          a.play().catch(() => { beep(); resolve(); });
+        })
+        .catch(() => speakLocal(text, lang, resolve));
+      return;
+    }
+    speakLocal(text, lang, resolve);
   });
+}
+function speakLocal(text, lang, resolve) {
+  if (!("speechSynthesis" in window)) { beep(); resolve(); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  const v = pickVoice(lang);
+  if (v) u.voice = v;
+  u.lang = v ? v.lang : lang === "ja" ? "ja-JP" : "en-US";
+  u.rate = lang === "ja" ? 0.92 : 1;
+  u.onend = () => { beep(); resolve(); };
+  u.onerror = () => { beep(); resolve(); };
+  speechSynthesis.speak(u);
 }
 function beep() {
   try {
@@ -323,6 +340,7 @@ function renderSettings() {
       <label>掌握阈值(%) <input type="number" id="stThreshold" min="50" max="100" value="${s.threshold}" /></label>
       <label>复习间隔(天, 逗号分隔) <input type="text" id="stIntervals" value="${esc(s.intervals)}" style="width:130px" /></label>
       <label>进入新词自动播放例句 <input type="checkbox" id="stAutoPlay" ${s.autoPlay !== false ? "checked" : ""} /></label>
+      <label style="display:block">自然语音代理地址(微软神经网络音色, 可选) <input type="text" id="stTtsUrl" value="${esc(s.ttsUrl || "")}" placeholder="https://xxx.workers.dev" style="width:60%;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:8px" /></label>
       <label style="display:block">英语音色 <select id="stVoiceEn" style="flex:1;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:8px;max-width:60%"></select></label>
       <label style="display:block">日语音色 <select id="stVoiceJa" style="flex:1;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:8px;max-width:60%"></select></label>
       <p class="hint">提示: Windows/Edge 上带「Natural/Online」的音色、安卓「Google 日本語」、iOS「Kyoko」都是真人级;若列表为空, 返回再进一次设置即可。</p>
@@ -524,6 +542,7 @@ function saveSettings() {
   P.settings.threshold = Math.max(50, Math.min(100, parseInt($("#stThreshold").value, 10) || 100));
   P.settings.intervals = $("#stIntervals").value.trim() || "1,3,7,15,30";
   P.settings.autoPlay = !!$("#stAutoPlay").checked;
+  P.settings.ttsUrl = ($("#stTtsUrl")?.value || "").trim();
   P.settings.voice = P.settings.voice || {};
   P.settings.voice.en = $("#stVoiceEn")?.value || "";
   P.settings.voice.ja = $("#stVoiceJa")?.value || "";
