@@ -337,11 +337,7 @@ main.addEventListener("click", async (e) => {
   if (!act) return;
   switch (act.dataset.act) {
     case "play": {
-      const item = state.queue[state.qi];
-      const entry = item.entry || findEntry(state.book, item.w);
-      const lang = state.book.lang === "mixed" ? entry?.lang || "en" : state.book.lang;
-      const sen = entry?.sentences?.[0];
-      await speak(sen?.s || entry?.w || "", lang);
+      await playCurrent();
       break;
     }
     case "next": nextWord(true); break;
@@ -371,6 +367,9 @@ main.addEventListener("click", async (e) => {
 });
 
 function nextWord(remembered) {
+  if (nextWord.busy) return;
+  nextWord.busy = true;
+  setTimeout(() => { nextWord.busy = false; }, 250);
   const item = state.queue[state.qi];
   const rec = P.words[item.k] || { m: 0, stage: 0, due: "", started: todayStr(), count: 0 };
   rec.count = (rec.count || 0) + 1;
@@ -500,6 +499,24 @@ function openDetail(w, entry, bookId, lang) {
 }
 $("#detailClose").addEventListener("click", () => detailModal.classList.add("hidden"));
 detailModal.addEventListener("click", (e) => { if (e.target === detailModal) detailModal.classList.add("hidden"); });
+
+async function playCurrent() {
+  const item = state.queue[state.qi];
+  if (!item) return;
+  const entry = item.entry || findEntry(state.book, item.w);
+  const lang = state.book.lang === "mixed" ? entry?.lang || "en" : state.book.lang;
+  const sen = entry?.sentences?.[0];
+  await speak(sen?.s || entry?.w || "", lang);
+}
+
+/* 键盘快捷键(学习页): 空格/回车=跟读完成, F=没记住, R=重听 */
+document.addEventListener("keydown", (e) => {
+  if (state.view !== "learn") return;
+  if (["INPUT", "TEXTAREA"].includes(e.target.tagName)) return;
+  if (e.code === "Space" || e.code === "Enter") { e.preventDefault(); nextWord(true); }
+  else if (e.code === "KeyF") nextWord(false);
+  else if (e.code === "KeyR" || e.code === "KeyP") playCurrent();
+});
 
 /* ---------- 启动 ---------- */
 (async () => {
