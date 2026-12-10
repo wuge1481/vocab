@@ -357,6 +357,7 @@ function renderSettings() {
     <button class="play-btn" data-nav="home" style="margin:10px auto 0">返回</button>`;
   const imp = $("#importFile");
   if (imp) imp.addEventListener("change", onImport);
+  if ("speechSynthesis" in window) loadVoices();
   const voiceOpts = (lang, cur) => {
     const voices = rankVoices(lang);
     if (!voices.length) return `<option value="">音色载入中…</option>`;
