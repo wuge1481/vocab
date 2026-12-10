@@ -347,6 +347,14 @@ function renderSettings() {
       <p class="hint">跟读后熟练度按增量累加, 达到阈值视为掌握, 按间隔进入复习;复习时「没记住」会降级重来。例句固定, 每次听到的都是同一句。</p>
       <button class="btn-main" data-act="saveSettings" style="width:100%;padding:13px;margin-top:6px">保存设置</button>
     </div>
+    <div class="section-title">词书进度</div>
+    <div class="settings-card">
+      ${[{ id: "custom", name: "我的生词本" }, ...state.books].map((b) => {
+        const st = bookStats(b.id);
+        return `<label>${esc(b.name)} <span style="color:var(--text-faint);font-size:11.5px">学习中 ${st.started} · 待复习 ${st.due}</span> <button class="btn-ghost" data-act="resetBook" data-bid="${esc(b.id)}" style="padding:8px 12px">重置</button></label>`;
+      }).join("")}
+      <p class="hint" style="margin-top:8px">重置只清除该词书的学习进度(词书内容不变)。</p>
+    </div>
     <div class="section-title">数据</div>
     <div class="settings-card">
       <button class="btn-ghost" data-act="export" style="width:100%;margin-bottom:8px">⬇️ 导出进度备份</button>
@@ -434,6 +442,16 @@ main.addEventListener("click", async (e) => {
     case "export": exportData(); break;
     case "import": $("#importFile").click(); break;
     case "reset": { if (confirm("确定清空全部学习进度?此操作不可撤销。")) { P = JSON.parse(JSON.stringify(DEF)); save(); render(); } break; }
+    case "resetBook": {
+      const bid = act.dataset.bid;
+      if (bid && confirm(`确定重置「${bid === "custom" ? "我的生词本" : bid}」的学习进度?`)) {
+        for (const k of Object.keys(P.words)) if (k.startsWith(bid + ":")) delete P.words[k];
+        if (bid === "custom") { P.custom = []; P.words = {}; }
+        save();
+        render();
+      }
+      break;
+    }
   }
 });
 
