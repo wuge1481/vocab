@@ -15272,7 +15272,12 @@
    "meanings": [
     "(用于否定句或短语后)也"
    ],
-   "sentences": []
+   "sentences": [
+    {
+     "s": "I don't like coffee, and my sister doesn't ad.",
+     "t": "我不喜欢咖啡，我妹妹也不喜欢。"
+    }
+   ]
   },
   {
    "w": "elder",
@@ -20845,7 +20850,12 @@
    "meanings": [
     "v.悬挂，吊着；把……吊起 【一般现在 过去式 过去分词】"
    ],
-   "sentences": []
+   "sentences": [
+    {
+     "s": "Please hang your coat on the hook.",
+     "t": "请把你的外套挂在钩子上。"
+    }
+   ]
   },
   {
    "w": "happen",
@@ -21087,7 +21097,12 @@
    "meanings": [
     "vt.有；吃；喝；进行；经受【一般现在 第三人称单数 过去式 过去分词】"
    ],
-   "sentences": []
+   "sentences": [
+    {
+     "s": "I have a new bicycle.",
+     "t": "我有一辆新自行车。"
+    }
+   ]
   },
   {
    "w": "hawk",
@@ -21251,7 +21266,12 @@
    "meanings": [
     "v. 听见；听说,得知【一般现在 过去式 过去分词】"
    ],
-   "sentences": []
+   "sentences": [
+    {
+     "s": "Can you hear me clearly?",
+     "t": "你能清楚地听见我说话吗？"
+    }
+   ]
   },
   {
    "w": "hearing",
@@ -42891,6 +42911,12 @@
    "phonetic": "suːˈpɜːb",
    "meanings": [
     "a. 卓越的,质量极高的"
+   ],
+   "sentences": [
+    {
+     "s": "The food at that restaurant was superb.",
+     "t": "那家餐厅的食物非常棒。"
+    }
    ]
   },
   {
@@ -42898,6 +42924,12 @@
    "phonetic": "suːˈpɪərɪə(r)",
    "meanings": [
     "a. 更胜一筹的 n. 上级，上司"
+   ],
+   "sentences": [
+    {
+     "s": "This phone is superior to my old one.",
+     "t": "这部手机比我的旧手机更好。"
+    }
    ]
   },
   {
@@ -42905,6 +42937,12 @@
    "phonetic": "ˈsuːpəman",
    "meanings": [
     "n. 超人"
+   ],
+   "sentences": [
+    {
+     "s": "Superman is a famous superhero.",
+     "t": "超人是一位著名的超级英雄。"
+    }
    ]
   },
   {
@@ -42912,6 +42950,12 @@
    "phonetic": "ˈsuːpəmɑːkɪt",
    "meanings": [
     "n. 超级市场"
+   ],
+   "sentences": [
+    {
+     "s": "I need to buy milk at the supermarket.",
+     "t": "我需要在超市买牛奶。"
+    }
    ]
   },
   {
@@ -42919,6 +42963,12 @@
    "phonetic": "ˈsʌpə(r)",
    "meanings": [
     "n. 晚餐，晚饭"
+   ],
+   "sentences": [
+    {
+     "s": "We had supper at seven o'clock.",
+     "t": "我们七点吃了晚饭。"
+    }
    ]
   },
   {
@@ -42926,6 +42976,12 @@
    "phonetic": "səˈplaɪ",
    "meanings": [
     "vt.& n. 供给，供应"
+   ],
+   "sentences": [
+    {
+     "s": "The company supplies fresh water to the village.",
+     "t": "这家公司向村庄供应淡水。"
+    }
    ]
   },
   {
@@ -42933,6 +42989,12 @@
    "phonetic": "səˈpɔːt",
    "meanings": [
     "vt.& n. 支持，赞助"
+   ],
+   "sentences": [
+    {
+     "s": "My family always supports my decisions.",
+     "t": "我的家人总是支持我的决定。"
+    }
    ]
   },
   {
@@ -42940,6 +43002,12 @@
    "phonetic": "səˈpəʊz",
    "meanings": [
     "vt. 猜想,假定,料想"
+   ],
+   "sentences": [
+    {
+     "s": "I suppose you are right.",
+     "t": "我想你是对的。"
+    }
    ]
   },
   {
@@ -42947,6 +43015,12 @@
    "phonetic": "suːˈpriːm",
    "meanings": [
     "a.至高无上的,最高的"
+   ],
+   "sentences": [
+    {
+     "s": "The supreme court made the final decision.",
+     "t": "最高法院做出了最终决定。"
+    }
    ]
   },
   {
@@ -42954,6 +43028,12 @@
    "phonetic": "ʃʊə(r), ʃɔː(r)",
    "meanings": [
     "a. 确信，肯定 ad. (口语)的确，一定，当然"
+   ],
+   "sentences": [
+    {
+     "s": "Are you sure you locked the door?",
+     "t": "你确定你锁门了吗？"
+    }
    ]
   },
   {
@@ -42961,6 +43041,12 @@
    "phonetic": "ˈsɜːfɪs",
    "meanings": [
     "n. 表面"
+   ],
+   "sentences": [
+    {
+     "s": "The surface of the lake is calm.",
+     "t": "湖面很平静。"
+    }
    ]
   },
   {
@@ -42968,6 +43054,12 @@
    "phonetic": "ˈsɜːdʒ(ə)n",
    "meanings": [
     "n. 外科医生"
+   ],
+   "sentences": [
+    {
+     "s": "The surgeon performed a successful operation.",
+     "t": "外科医生成功完成了手术。"
+    }
    ]
   },
   {
@@ -42975,6 +43067,12 @@
    "phonetic": "ˈsɜːpləs",
    "meanings": [
     "n. 过剩，剩余"
+   ],
+   "sentences": [
+    {
+     "s": "We have a surplus of apples this year.",
+     "t": "今年我们的苹果过剩了。"
+    }
    ]
   },
   {
@@ -42982,6 +43080,12 @@
    "phonetic": "səˈpraɪz",
    "meanings": [
     "vt. 使惊奇,使诧异 n. 惊奇,诧异"
+   ],
+   "sentences": [
+    {
+     "s": "The party was a big surprise for her.",
+     "t": "这个派对对她来说是个大惊喜。"
+    }
    ]
   },
   {
@@ -42989,6 +43093,12 @@
    "phonetic": "səˈraʊnd",
    "meanings": [
     "vt. 围绕；包围"
+   ],
+   "sentences": [
+    {
+     "s": "The police surrounded the building.",
+     "t": "警察包围了那栋建筑。"
+    }
    ]
   },
   {
@@ -42996,6 +43106,12 @@
    "phonetic": "səˈraʊndɪŋ",
    "meanings": [
     "a. 周围的"
+   ],
+   "sentences": [
+    {
+     "s": "The surrounding area is very quiet.",
+     "t": "周围地区非常安静。"
+    }
    ]
   },
   {
@@ -43003,6 +43119,12 @@
    "phonetic": "səˈvaɪv(ə)l",
    "meanings": [
     "n. 存活，幸存"
+   ],
+   "sentences": [
+    {
+     "s": "Water is essential for survival.",
+     "t": "水对生存至关重要。"
+    }
    ]
   },
   {
@@ -43010,6 +43132,12 @@
    "phonetic": "səˈvaɪv",
    "meanings": [
     "v.生存，存活，幸免于难"
+   ],
+   "sentences": [
+    {
+     "s": "Only one person survived the crash.",
+     "t": "只有一人在车祸中幸存。"
+    }
    ]
   },
   {
@@ -43017,6 +43145,12 @@
    "phonetic": "səˈspekt",
    "meanings": [
     "n. 犯罪嫌疑人"
+   ],
+   "sentences": [
+    {
+     "s": "The suspect was arrested last night.",
+     "t": "嫌疑人昨晚被捕了。"
+    }
    ]
   },
   {
@@ -43024,6 +43158,12 @@
    "phonetic": "səˈspenʃ(ə)n",
    "meanings": [
     "n.暂令停职,推迟,延期"
+   ],
+   "sentences": [
+    {
+     "s": "The player received a two-game suspension.",
+     "t": "这名球员被禁赛两场。"
+    }
    ]
   },
   {
@@ -43031,6 +43171,12 @@
    "phonetic": "ˈswɔləʊ",
    "meanings": [
     "vt. 吞下；咽下"
+   ],
+   "sentences": [
+    {
+     "s": "Swallow the pill with a glass of water.",
+     "t": "用水吞下药片。"
+    }
    ]
   },
   {
@@ -43038,6 +43184,12 @@
    "phonetic": "swɔp",
    "meanings": [
     "v. 交换（东西）"
+   ],
+   "sentences": [
+    {
+     "s": "Can we swap seats?",
+     "t": "我们能换座位吗？"
+    }
    ]
   },
   {
@@ -43045,6 +43197,12 @@
    "phonetic": "sweə(r)",
    "meanings": [
     "v.咒骂.,诅咒 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "He swore loudly when he dropped the hammer.",
+     "t": "他掉锤子时大声咒骂。"
+    }
    ]
   },
   {
@@ -43052,6 +43210,12 @@
    "phonetic": "swet",
    "meanings": [
     "n. 汗，汗水"
+   ],
+   "sentences": [
+    {
+     "s": "His shirt was wet with sweat.",
+     "t": "他的衬衫被汗水浸湿了。"
+    }
    ]
   },
   {
@@ -43059,6 +43223,12 @@
    "phonetic": "ˈswetə(r)",
    "meanings": [
     "n. 厚运动衫，毛衣 "
+   ],
+   "sentences": [
+    {
+     "s": "She wore a warm sweater today.",
+     "t": "她今天穿了一件暖和的毛衣。"
+    }
    ]
   },
   {
@@ -43066,6 +43236,12 @@
    "phonetic": "swiːp",
    "meanings": [
     "v. 扫除，扫 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "Please sweep the floor after dinner.",
+     "t": "晚饭后请扫地。"
+    }
    ]
   },
   {
@@ -43073,6 +43249,12 @@
    "phonetic": "swiːt",
    "meanings": [
     "n.甜食;蜜饯;甜点;糖果;芳香a.甜的;新鲜的;可爱的;亲切的"
+   ],
+   "sentences": [
+    {
+     "s": "This candy is too sweet for me.",
+     "t": "这颗糖对我来说太甜了。"
+    }
    ]
   },
   {
@@ -43080,6 +43262,12 @@
    "phonetic": "swel",
    "meanings": [
     "v. 肿胀 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "My ankle started to swell after the fall.",
+     "t": "摔倒后我的脚踝开始肿胀。"
+    }
    ]
   },
   {
@@ -43087,6 +43275,12 @@
    "phonetic": "swɪft",
    "meanings": [
     "a. 快的，迅速的"
+   ],
+   "sentences": [
+    {
+     "s": "The runner made a swift turn.",
+     "t": "跑步者迅速转了个弯。"
+    }
    ]
   },
   {
@@ -43094,6 +43288,12 @@
    "phonetic": "swɪm",
    "meanings": [
     "n. 游泳，游"
+   ],
+   "sentences": [
+    {
+     "s": "I swim every morning before breakfast.",
+     "t": "我每天早餐前游泳。"
+    }
    ]
   },
   {
@@ -43101,6 +43301,12 @@
    "phonetic": "swɪm",
    "meanings": [
     "vi. 游泳,游 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "I like to swim in the lake.",
+     "t": "我喜欢在湖里游泳。"
+    }
    ]
   },
   {
@@ -43108,6 +43314,12 @@
    "phonetic": "ˈswɪmɪŋ",
    "meanings": [
     "n. 游泳"
+   ],
+   "sentences": [
+    {
+     "s": "Swimming is good exercise.",
+     "t": "游泳是很好的运动。"
+    }
    ]
   },
   {
@@ -43115,6 +43327,12 @@
    "phonetic": "ˈswɪmɪŋ puːl",
    "meanings": [
     "n. 游泳池"
+   ],
+   "sentences": [
+    {
+     "s": "The hotel has a large swimming pool.",
+     "t": "这家酒店有一个大游泳池。"
+    }
    ]
   },
   {
@@ -43122,6 +43340,12 @@
    "phonetic": "swɪŋ",
    "meanings": [
     "vt. 挥舞，摆动 n. 秋千"
+   ],
+   "sentences": [
+    {
+     "s": "The children love to swing in the park.",
+     "t": "孩子们喜欢在公园里荡秋千。"
+    }
    ]
   },
   {
@@ -43129,6 +43353,12 @@
    "phonetic": "swɪŋ",
    "meanings": [
     "a. 瑞士人的 n. 瑞士人"
+   ],
+   "sentences": [
+    {
+     "s": "The Swiss are known for their watches.",
+     "t": "瑞士人以手表闻名。"
+    }
    ]
   },
   {
@@ -43136,6 +43366,12 @@
    "phonetic": "ˈswɪtsələnd",
    "meanings": [
     "* n. 瑞士"
+   ],
+   "sentences": [
+    {
+     "s": "Switzerland is famous for its mountains.",
+     "t": "瑞士以山闻名。"
+    }
    ]
   },
   {
@@ -43143,6 +43379,12 @@
    "phonetic": "swɪtʃ",
    "meanings": [
     "v./ n. 开关,转换,改变"
+   ],
+   "sentences": [
+    {
+     "s": "Please switch off the lights when you leave.",
+     "t": "离开时请关灯。"
+    }
    ]
   },
   {
@@ -43150,6 +43392,12 @@
    "phonetic": "sɔːd",
    "meanings": [
     "n. 剑，刀"
+   ],
+   "sentences": [
+    {
+     "s": "The knight carried a sharp sword.",
+     "t": "骑士带着一把锋利的剑。"
+    }
    ]
   },
   {
@@ -43157,6 +43405,12 @@
    "phonetic": "ˈsɪmb(ə)l",
    "meanings": [
     "n. 象征"
+   ],
+   "sentences": [
+    {
+     "s": "The dove is a symbol of peace.",
+     "t": "鸽子是和平的象征。"
+    }
    ]
   },
   {
@@ -43164,6 +43418,12 @@
    "phonetic": "ˈsɪmpəθɪ",
    "meanings": [
     "n. 同情"
+   ],
+   "sentences": [
+    {
+     "s": "I have great sympathy for her loss.",
+     "t": "我对她的损失深表同情。"
+    }
    ]
   },
   {
@@ -43171,6 +43431,12 @@
    "phonetic": "ˈsɪmfənɪ",
    "meanings": [
     "n. 交响乐"
+   ],
+   "sentences": [
+    {
+     "s": "The orchestra played a beautiful symphony.",
+     "t": "管弦乐队演奏了一首美妙的交响乐。"
+    }
    ]
   },
   {
@@ -43178,6 +43444,12 @@
    "phonetic": "ˈsɪmfənɪ",
    "meanings": [
     "n. 症状"
+   ],
+   "sentences": [
+    {
+     "s": "A fever is a common symptom of flu.",
+     "t": "发烧是流感的常见症状。"
+    }
    ]
   },
   {
@@ -43185,6 +43457,12 @@
    "phonetic": "ˈsɪstəm",
    "meanings": [
     "n. 体系；系统"
+   ],
+   "sentences": [
+    {
+     "s": "The school has a new grading system.",
+     "t": "学校有一个新的评分系统。"
+    }
    ]
   },
   {
@@ -43192,6 +43470,12 @@
    "phonetic": "sɪstəˈmætɪk",
    "meanings": [
     "a.系统的,有条理的"
+   ],
+   "sentences": [
+    {
+     "s": "She took a systematic approach to solving the problem.",
+     "t": "她采取系统的方法解决问题。"
+    }
    ]
   },
   {
@@ -43199,6 +43483,12 @@
    "phonetic": "ˈteɪb(ə)l",
    "meanings": [
     "n. 桌子，表格"
+   ],
+   "sentences": [
+    {
+     "s": "We sat around the table for dinner.",
+     "t": "我们围坐在桌子旁吃晚饭。"
+    }
    ]
   },
   {
@@ -43206,6 +43496,12 @@
    "phonetic": "ˈteɪb(ə)l ˈtenɪs",
    "meanings": [
     "n. 乒乓球"
+   ],
+   "sentences": [
+    {
+     "s": "They play table tennis every afternoon.",
+     "t": "他们每天下午打乒乓球。"
+    }
    ]
   },
   {
@@ -43213,6 +43509,12 @@
    "phonetic": "'tæblət",
    "meanings": [
     "n. 药片"
+   ],
+   "sentences": [
+    {
+     "s": "Take one tablet after each meal.",
+     "t": "每餐后服一片药。"
+    }
    ]
   },
   {
@@ -43220,6 +43522,12 @@
    "phonetic": "teɪl",
    "meanings": [
     "n. (动物的)尾巴"
+   ],
+   "sentences": [
+    {
+     "s": "The dog wagged its tail happily.",
+     "t": "狗高兴地摇尾巴。"
+    }
    ]
   },
   {
@@ -43227,6 +43535,12 @@
    "phonetic": "ˈteɪlə(r)",
    "meanings": [
     "n. 裁缝"
+   ],
+   "sentences": [
+    {
+     "s": "The tailor made a suit for me.",
+     "t": "裁缝为我做了一套西装。"
+    }
    ]
   },
   {
@@ -43234,6 +43548,12 @@
    "phonetic": "teɪk",
    "meanings": [
     "vt. 拿；拿走；做；服用；乘坐；花费 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "Please take this book with you.",
+     "t": "请把这本书带走。"
+    }
    ]
   },
   {
@@ -43241,6 +43561,12 @@
    "phonetic": "teɪl",
    "meanings": [
     "n. 故事, 传说"
+   ],
+   "sentences": [
+    {
+     "s": "Grandma told us a tale about a brave knight.",
+     "t": "奶奶给我们讲了一个关于勇敢骑士的故事。"
+    }
    ]
   },
   {
@@ -43248,6 +43574,12 @@
    "phonetic": "ˈtælənt",
    "meanings": [
     "n. 天才，天赋"
+   ],
+   "sentences": [
+    {
+     "s": "She has a talent for playing the piano.",
+     "t": "她有弹钢琴的天赋。"
+    }
    ]
   },
   {
@@ -43255,6 +43587,12 @@
    "phonetic": "tɔːk",
    "meanings": [
     "n.& v.谈话,讲话,演讲,交谈"
+   ],
+   "sentences": [
+    {
+     "s": "Let's talk about your plans for the weekend.",
+     "t": "我们谈谈你的周末计划吧。"
+    }
    ]
   },
   {
@@ -43262,6 +43600,12 @@
    "phonetic": "tɔːl",
    "meanings": [
     "a. 高的"
+   ],
+   "sentences": [
+    {
+     "s": "My brother is very tall and plays basketball.",
+     "t": "我哥哥很高，打篮球。"
+    }
    ]
   },
   {
@@ -43269,6 +43613,12 @@
    "phonetic": "tæŋk",
    "meanings": [
     "n. 储水容量；坦克"
+   ],
+   "sentences": [
+    {
+     "s": "The fish tank needs to be cleaned today.",
+     "t": "鱼缸今天需要清洗。"
+    }
    ]
   },
   {
@@ -43276,6 +43626,12 @@
    "phonetic": "ˈtæŋkə(r)",
    "meanings": [
     "n. 油船"
+   ],
+   "sentences": [
+    {
+     "s": "The oil tanker sailed across the ocean.",
+     "t": "油轮横渡海洋。"
+    }
    ]
   },
   {
@@ -43283,6 +43639,12 @@
    "phonetic": "tæp",
    "meanings": [
     "n. (自来水煤气等的)龙头"
+   ],
+   "sentences": [
+    {
+     "s": "Please turn off the tap after washing your hands.",
+     "t": "洗完手后请关掉水龙头。"
+    }
    ]
   },
   {
@@ -43290,6 +43652,12 @@
    "phonetic": "teɪp",
    "meanings": [
     "n. 磁带；录音带"
+   ],
+   "sentences": [
+    {
+     "s": "I recorded the song on a cassette tape.",
+     "t": "我把这首歌录在盒式磁带上。"
+    }
    ]
   },
   {
@@ -43297,6 +43665,12 @@
    "phonetic": "teɪp rɪˈkɔːdə(r)",
    "meanings": [
     "n. 磁带录音机"
+   ],
+   "sentences": [
+    {
+     "s": "He used a tape recorder to record the interview.",
+     "t": "他用磁带录音机录了采访。"
+    }
    ]
   },
   {
@@ -43304,6 +43678,12 @@
    "phonetic": "ˈtɑːɡɪt",
    "meanings": [
     "n./ v. 目标，把…作为攻击目标"
+   ],
+   "sentences": [
+    {
+     "s": "The arrow hit the target right in the center.",
+     "t": "箭正中靶心。"
+    }
    ]
   },
   {
@@ -43311,6 +43691,12 @@
    "phonetic": "tɑːsk; (US) tæsk",
    "meanings": [
     "n. 任务, 工作"
+   ],
+   "sentences": [
+    {
+     "s": "Cleaning the kitchen is a boring task.",
+     "t": "打扫厨房是件无聊的任务。"
+    }
    ]
   },
   {
@@ -43318,6 +43704,12 @@
    "phonetic": "teɪst",
    "meanings": [
     "n. 品尝, 尝味；味道 vt. 品尝, 尝味"
+   ],
+   "sentences": [
+    {
+     "s": "Would you like to taste the soup?",
+     "t": "你想尝尝这汤吗？"
+    }
    ]
   },
   {
@@ -43325,6 +43717,12 @@
    "phonetic": "ˈteɪstlɪs",
    "meanings": [
     "a. 无滋味的"
+   ],
+   "sentences": [
+    {
+     "s": "The soup is tasteless without any salt.",
+     "t": "这汤没放盐，淡而无味。"
+    }
    ]
   },
   {
@@ -43332,6 +43730,12 @@
    "phonetic": "ˈteɪstɪ",
    "meanings": [
     "a. 味道好的"
+   ],
+   "sentences": [
+    {
+     "s": "This pizza is really tasty!",
+     "t": "这个披萨真好吃！"
+    }
    ]
   },
   {
@@ -43339,6 +43743,12 @@
    "phonetic": "tæks",
    "meanings": [
     "n. 税，税款"
+   ],
+   "sentences": [
+    {
+     "s": "We have to pay tax on our income.",
+     "t": "我们必须为收入缴税。"
+    }
    ]
   },
   {
@@ -43346,6 +43756,12 @@
    "phonetic": "tæks friː",
    "meanings": [
     "免税的"
+   ],
+   "sentences": [
+    {
+     "s": "You can buy tax-free goods at the airport.",
+     "t": "你可以在机场购买免税商品。"
+    }
    ]
   },
   {
@@ -43353,6 +43769,12 @@
    "phonetic": "ˈtæksɪ",
    "meanings": [
     "n. 出租汽车"
+   ],
+   "sentences": [
+    {
+     "s": "Let's take a taxi to the station.",
+     "t": "我们打车去车站吧。"
+    }
    ]
   },
   {
@@ -43360,6 +43782,12 @@
    "phonetic": "",
    "meanings": [
     "n. 纳税人"
+   ],
+   "sentences": [
+    {
+     "s": "Every taxpayer has the right to know how money is spent.",
+     "t": "每个纳税人都有权知道钱是怎么花的。"
+    }
    ]
   },
   {
@@ -43367,6 +43795,12 @@
    "phonetic": "tiː",
    "meanings": [
     "n. 茶；茶叶 "
+   ],
+   "sentences": [
+    {
+     "s": "Would you like a cup of tea?",
+     "t": "你想喝杯茶吗？"
+    }
    ]
   },
   {
@@ -43374,6 +43808,12 @@
    "phonetic": "tiː",
    "meanings": [
     "v. 教书,教"
+   ],
+   "sentences": [
+    {
+     "s": "She teaches English at a high school.",
+     "t": "她在高中教英语。"
+    }
    ]
   },
   {
@@ -43381,6 +43821,12 @@
    "phonetic": "ˈtiːtʃə(r)",
    "meanings": [
     "n. 教师，教员"
+   ],
+   "sentences": [
+    {
+     "s": "Our teacher is very kind and patient.",
+     "t": "我们的老师非常和蔼耐心。"
+    }
    ]
   },
   {
@@ -43388,6 +43834,12 @@
    "phonetic": "tiːm",
    "meanings": [
     "n. 队，组"
+   ],
+   "sentences": [
+    {
+     "s": "Our team won the game yesterday.",
+     "t": "我们队昨天赢了比赛。"
+    }
    ]
   },
   {
@@ -43395,6 +43847,12 @@
    "phonetic": "ˈtiːmwɜːk",
    "meanings": [
     "n. 合作，协同工作"
+   ],
+   "sentences": [
+    {
+     "s": "Good teamwork is essential for success.",
+     "t": "良好的团队合作对成功至关重要。"
+    }
    ]
   },
   {
@@ -43402,6 +43860,12 @@
    "phonetic": "ˈtiːpɔt",
    "meanings": [
     "n. 茶壶"
+   ],
+   "sentences": [
+    {
+     "s": "She poured the tea from the teapot.",
+     "t": "她从茶壶里倒茶。"
+    }
    ]
   },
   {
@@ -43409,6 +43873,12 @@
    "phonetic": "teə(r)",
    "meanings": [
     "n. 眼泪 v. 扯破, 撕开"
+   ],
+   "sentences": [
+    {
+     "s": "A tear rolled down her cheek.",
+     "t": "一滴眼泪从她脸颊滑落。"
+    }
    ]
   },
   {
@@ -43416,6 +43886,12 @@
    "phonetic": "tiːz",
    "meanings": [
     "v. 取笑，戏弄，寻开心"
+   ],
+   "sentences": [
+    {
+     "s": "Don't tease your little sister.",
+     "t": "别取笑你妹妹。"
+    }
    ]
   },
   {
@@ -43423,6 +43899,12 @@
    "phonetic": "ˈteknɪk(ə)l",
    "meanings": [
     "a. 技术的，工艺的"
+   ],
+   "sentences": [
+    {
+     "s": "We had a technical problem with the computer.",
+     "t": "我们的电脑出了技术问题。"
+    }
    ]
   },
   {
@@ -43430,6 +43912,12 @@
    "phonetic": "ˈteknɪk(ə)l",
    "meanings": [
     "n. 技术;技巧,方法"
+   ],
+   "sentences": [
+    {
+     "s": "He learned a new technique for painting.",
+     "t": "他学会了一种新的绘画技巧。"
+    }
    ]
   },
   {
@@ -43437,6 +43925,12 @@
    "phonetic": "tekˈnɔlədʒɪ",
    "meanings": [
     "n. 技术"
+   ],
+   "sentences": [
+    {
+     "s": "Modern technology makes our lives easier.",
+     "t": "现代技术使我们的生活更轻松。"
+    }
    ]
   },
   {
@@ -43444,6 +43938,12 @@
    "phonetic": "ˈtiːneɪdʒə(r)",
    "meanings": [
     "n.（13～19岁的）青少年，十几岁的少年"
+   ],
+   "sentences": [
+    {
+     "s": "As a teenager, he loved playing video games.",
+     "t": "作为青少年，他喜欢玩电子游戏。"
+    }
    ]
   },
   {
@@ -43451,6 +43951,12 @@
    "phonetic": "ˈtelɪɡræm",
    "meanings": [
     "n. 电报"
+   ],
+   "sentences": [
+    {
+     "s": "She sent a telegram to announce the good news.",
+     "t": "她发了一封电报宣布好消息。"
+    }
    ]
   },
   {
@@ -43458,6 +43964,12 @@
    "phonetic": "ˈtelɪɡrɑːf; (US) -ɡræf",
    "meanings": [
     "v. (拍) 电报"
+   ],
+   "sentences": [
+    {
+     "s": "In the past, people used to telegraph important messages.",
+     "t": "过去，人们用电报发送重要信息。"
+    }
    ]
   },
   {
@@ -43465,6 +43977,12 @@
    "phonetic": "ˈtelɪɡrɑːf; (US) -ɡræf",
    "meanings": [
     "v. 打电话 n. 电话"
+   ],
+   "sentences": [
+    {
+     "s": "I'll telephone you when I arrive.",
+     "t": "我到了就给你打电话。"
+    }
    ]
   },
   {
@@ -43472,6 +43990,12 @@
    "phonetic": "",
    "meanings": [
     "n. 公用电话间（也可写作 / telephone-box）【连字符】"
+   ],
+   "sentences": [
+    {
+     "s": "He called his wife from a telephone-booth.",
+     "t": "他从公用电话亭给妻子打电话。"
+    }
    ]
   },
   {
@@ -43479,6 +44003,12 @@
    "phonetic": "ˈtelɪɡrɑːf; (US) -ɡræf",
    "meanings": [
     "n. 望远镜"
+   ],
+   "sentences": [
+    {
+     "s": "We looked at the stars through a telescope.",
+     "t": "我们用望远镜看星星。"
+    }
    ]
   },
   {
@@ -43486,6 +44016,12 @@
    "phonetic": "ˈtelɪɡrɑːf; (US) -ɡræf",
    "meanings": [
     "n. 电视"
+   ],
+   "sentences": [
+    {
+     "s": "The children are watching television.",
+     "t": "孩子们正在看电视。"
+    }
    ]
   },
   {
@@ -43493,6 +44029,12 @@
    "phonetic": "tel",
    "meanings": [
     "vt.告诉,讲述,吩咐 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "Please tell me the truth.",
+     "t": "请告诉我真相。"
+    }
    ]
   },
   {
@@ -43500,6 +44042,12 @@
    "phonetic": "ˈtemprɪtʃə(r)",
    "meanings": [
     "n. 温度"
+   ],
+   "sentences": [
+    {
+     "s": "The temperature is dropping quickly.",
+     "t": "温度正在迅速下降。"
+    }
    ]
   },
   {
@@ -43507,6 +44055,12 @@
    "phonetic": "ˈtemp(ə)l",
    "meanings": [
     "n. 庙宇，寺院"
+   ],
+   "sentences": [
+    {
+     "s": "We visited an ancient temple in Kyoto.",
+     "t": "我们参观了京都的一座古庙。"
+    }
    ]
   },
   {
@@ -43514,6 +44068,12 @@
    "phonetic": "ˈtempərərɪ",
    "meanings": [
     "a. 短暂的，暂时的"
+   ],
+   "sentences": [
+    {
+     "s": "He found a temporary job for the summer.",
+     "t": "他找到了一份暑期临时工作。"
+    }
    ]
   },
   {
@@ -43521,6 +44081,12 @@
    "phonetic": "tempˈteɪʃ(ə)n",
    "meanings": [
     "n. 引诱；诱惑"
+   ],
+   "sentences": [
+    {
+     "s": "I couldn't resist the temptation to eat the cake.",
+     "t": "我抵挡不住吃蛋糕的诱惑。"
+    }
    ]
   },
   {
@@ -43528,6 +44094,12 @@
    "phonetic": "tend",
    "meanings": [
     "v. 往往会，常常就，倾向，趋于"
+   ],
+   "sentences": [
+    {
+     "s": "People tend to eat more in winter.",
+     "t": "人们在冬天往往吃得更多。"
+    }
    ]
   },
   {
@@ -43535,6 +44107,12 @@
    "phonetic": "ˈtendənsɪ",
    "meanings": [
     "n. 倾向，偏好，性情"
+   ],
+   "sentences": [
+    {
+     "s": "She has a tendency to talk too much.",
+     "t": "她有说话太多的倾向。"
+    }
    ]
   },
   {
@@ -43542,6 +44120,12 @@
    "phonetic": "ˈtenɪs",
    "meanings": [
     "n. 网球"
+   ],
+   "sentences": [
+    {
+     "s": "They play tennis every Saturday morning.",
+     "t": "他们每周六早上打网球。"
+    }
    ]
   },
   {
@@ -43549,6 +44133,12 @@
    "phonetic": "ten",
    "meanings": [
     "num. 十"
+   ],
+   "sentences": [
+    {
+     "s": "There are ten apples in the basket.",
+     "t": "篮子里有十个苹果。"
+    }
    ]
   },
   {
@@ -43556,6 +44146,12 @@
    "phonetic": "tens",
    "meanings": [
     "a. 心烦意乱的，紧张的"
+   ],
+   "sentences": [
+    {
+     "s": "She felt tense before the exam.",
+     "t": "考试前她感到紧张。"
+    }
    ]
   },
   {
@@ -43563,6 +44159,12 @@
    "phonetic": "ˈtenʃ(ə)n",
    "meanings": [
     "n. 紧张局势，矛盾"
+   ],
+   "sentences": [
+    {
+     "s": "There was tension between the two countries.",
+     "t": "两国之间关系紧张。"
+    }
    ]
   },
   {
@@ -43570,6 +44172,12 @@
    "phonetic": "tent",
    "meanings": [
     "n. 帐篷"
+   ],
+   "sentences": [
+    {
+     "s": "We set up a tent by the lake.",
+     "t": "我们在湖边搭了一个帐篷。"
+    }
    ]
   },
   {
@@ -43577,6 +44185,12 @@
    "phonetic": "tent",
    "meanings": [
     "a. 不确定的，踌躇的"
+   ],
+   "sentences": [
+    {
+     "s": "We made a tentative plan for the trip.",
+     "t": "我们为旅行制定了一个暂定的计划。"
+    }
    ]
   },
   {
@@ -43584,6 +44198,12 @@
    "phonetic": "tɜːm",
    "meanings": [
     "n. 学期;术语;条款;项"
+   ],
+   "sentences": [
+    {
+     "s": "The new term starts in September.",
+     "t": "新学期九月份开始。"
+    }
    ]
   },
   {
@@ -43591,6 +44211,12 @@
    "phonetic": "tɜːm",
    "meanings": [
     "a.(火车汽车飞机)终点站"
+   ],
+   "sentences": [
+    {
+     "s": "We waited at the bus terminal for our ride.",
+     "t": "我们在公交终点站等车。"
+    }
    ]
   },
   {
@@ -43598,6 +44224,12 @@
    "phonetic": "ˈterɪb(ə)l",
    "meanings": [
     "a. 可怕的；糟糕的"
+   ],
+   "sentences": [
+    {
+     "s": "The weather was terrible, so we stayed inside.",
+     "t": "天气糟透了，所以我们待在室内。"
+    }
    ]
   },
   {
@@ -43605,6 +44237,12 @@
    "phonetic": "ˈterɪfaɪ",
    "meanings": [
     "vt. 使人感到恐怖"
+   ],
+   "sentences": [
+    {
+     "s": "The horror movie terrified my little sister.",
+     "t": "那部恐怖电影把我妹妹吓坏了。"
+    }
    ]
   },
   {
@@ -43612,6 +44250,12 @@
    "phonetic": "ˈterə(r)",
    "meanings": [
     "n. 恐惧，惊恐"
+   ],
+   "sentences": [
+    {
+     "s": "She screamed in terror when she saw the snake.",
+     "t": "她看到蛇时惊恐地尖叫起来。"
+    }
    ]
   },
   {
@@ -43619,6 +44263,12 @@
    "phonetic": "test",
    "meanings": [
     "vt.& n. 测试, 考查，试验"
+   ],
+   "sentences": [
+    {
+     "s": "We have a math test tomorrow morning.",
+     "t": "我们明天早上有数学测验。"
+    }
    ]
   },
   {
@@ -43626,6 +44276,12 @@
    "phonetic": "tekst",
    "meanings": [
     "n. 文本，课文"
+   ],
+   "sentences": [
+    {
+     "s": "Please read the text on page 20.",
+     "t": "请阅读第20页的课文。"
+    }
    ]
   },
   {
@@ -43633,6 +44289,12 @@
    "phonetic": "'tɛkstbʊk",
    "meanings": [
     "n. 课本，教科书"
+   ],
+   "sentences": [
+    {
+     "s": "Don't forget to bring your textbook to class.",
+     "t": "别忘了带课本去上课。"
+    }
    ]
   },
   {
@@ -43640,6 +44302,12 @@
    "phonetic": "ðen, ðæn",
    "meanings": [
     "conj. 比"
+   ],
+   "sentences": [
+    {
+     "s": "She is taller than her brother.",
+     "t": "她比她弟弟高。"
+    }
    ]
   },
   {
@@ -43647,6 +44315,12 @@
    "phonetic": "θæŋk",
    "meanings": [
     "vt. 感谢，致谢，道谢 n. （复）感谢，谢意"
+   ],
+   "sentences": [
+    {
+     "s": "I want to thank you for your help.",
+     "t": "我想感谢你的帮助。"
+    }
    ]
   },
   {
@@ -43654,6 +44328,12 @@
    "phonetic": "ˈθæŋkfʊl",
    "meanings": [
     "a. 感谢的，感激的"
+   ],
+   "sentences": [
+    {
+     "s": "I am thankful for your support.",
+     "t": "我很感激你的支持。"
+    }
    ]
   },
   {
@@ -43661,6 +44341,12 @@
    "phonetic": "ðæt",
    "meanings": [
     "a.& pron.那，那个 conj. 那，那个（引导宾语从句等）ad. 那么，那样"
+   ],
+   "sentences": [
+    {
+     "s": "I think that he is right.",
+     "t": "我认为他是对的。"
+    }
    ]
   },
   {
@@ -43668,6 +44354,12 @@
    "phonetic": "ðə, ðɪ, ðiː",
    "meanings": [
     "art. 这（那）个,这（那）些（用于特定人或物，序数词，最高级，专有名词，世上独一 无二事物前）"
+   ],
+   "sentences": [
+    {
+     "s": "The book on the table is mine.",
+     "t": "桌子上的那本书是我的。"
+    }
    ]
   },
   {
@@ -43675,6 +44367,12 @@
    "phonetic": "ˈθiətə",
    "meanings": [
     "n. 剧场，戏院 【英】"
+   ],
+   "sentences": [
+    {
+     "s": "We went to the theatre to see a play.",
+     "t": "我们去剧院看了一场戏。"
+    }
    ]
   },
   {
@@ -43682,6 +44380,12 @@
    "phonetic": "ˈθiətə",
    "meanings": [
     "n. 剧场，戏院 【美】"
+   ],
+   "sentences": [
+    {
+     "s": "The movie theater is next to the mall.",
+     "t": "电影院在购物中心旁边。"
+    }
    ]
   },
   {
@@ -43689,6 +44393,12 @@
    "phonetic": "θeft",
    "meanings": [
     "n. 盗窃案"
+   ],
+   "sentences": [
+    {
+     "s": "The police are investigating the theft of a car.",
+     "t": "警方正在调查一起汽车盗窃案。"
+    }
    ]
   },
   {
@@ -43696,6 +44406,12 @@
    "phonetic": "ðeə(r)",
    "meanings": [
     "pron. 他(她,它)们的"
+   ],
+   "sentences": [
+    {
+     "s": "The children are playing with their toys.",
+     "t": "孩子们正在玩他们的玩具。"
+    }
    ]
   },
   {
@@ -43703,6 +44419,12 @@
    "phonetic": "ðeəz",
    "meanings": [
     "pron. 他（她,它）们的"
+   ],
+   "sentences": [
+    {
+     "s": "That house is theirs, not ours.",
+     "t": "那栋房子是他们的，不是我们的。"
+    }
    ]
   },
   {
@@ -43710,6 +44432,12 @@
    "phonetic": "ð(ə)m, ðem",
    "meanings": [
     "pron. 他/她/它们（宾格）"
+   ],
+   "sentences": [
+    {
+     "s": "I gave them some cookies.",
+     "t": "我给了他们一些饼干。"
+    }
    ]
   },
   {
@@ -43717,6 +44445,12 @@
    "phonetic": "θiːm",
    "meanings": [
     "n. 主题"
+   ],
+   "sentences": [
+    {
+     "s": "The theme of the party is the 1980s.",
+     "t": "派对的主题是20世纪80年代。"
+    }
    ]
   },
   {
@@ -43724,6 +44458,12 @@
    "phonetic": "ðəmˈselvz",
    "meanings": [
     "pron.他/她/它们自己"
+   ],
+   "sentences": [
+    {
+     "s": "The kids can dress themselves now.",
+     "t": "孩子们现在能自己穿衣服了。"
+    }
    ]
   },
   {
@@ -43731,6 +44471,12 @@
    "phonetic": "ðen",
    "meanings": [
     "ad. 当时,那时,然后,那么"
+   ],
+   "sentences": [
+    {
+     "s": "We had lunch and then went shopping.",
+     "t": "我们吃了午饭，然后去购物。"
+    }
    ]
   },
   {
@@ -43738,6 +44484,12 @@
    "phonetic": "θɪəˈretɪk(ə)l",
    "meanings": [
     "a. 理论的"
+   ],
+   "sentences": [
+    {
+     "s": "The theoretical part of the course is difficult.",
+     "t": "这门课程的理论部分很难。"
+    }
    ]
   },
   {
@@ -43745,6 +44497,12 @@
    "phonetic": "θɪəˈretɪk(ə)l",
    "meanings": [
     "n. 理论"
+   ],
+   "sentences": [
+    {
+     "s": "In theory, the plan should work.",
+     "t": "理论上，这个计划应该可行。"
+    }
    ]
   },
   {
@@ -43752,6 +44510,12 @@
    "phonetic": "ðeə(r)",
    "meanings": [
     "int. 那！你瞧（表示引起注意） n. 那里，那儿 ad. 在那里，往那里；（作引导词）表”存在\""
+   ],
+   "sentences": [
+    {
+     "s": "There is a cat under the table.",
+     "t": "桌子下面有一只猫。"
+    }
    ]
   },
   {
@@ -43759,6 +44523,12 @@
    "phonetic": "ˈðeəfɔː(r)",
    "meanings": [
     "ad. 因此，所以"
+   ],
+   "sentences": [
+    {
+     "s": "It was raining, therefore we stayed inside.",
+     "t": "下雨了，因此我们待在室内。"
+    }
    ]
   },
   {
@@ -43766,6 +44536,12 @@
    "phonetic": "ˈθɜːmɔs",
    "meanings": [
     "n. 热水瓶"
+   ],
+   "sentences": [
+    {
+     "s": "She poured hot tea from the thermos.",
+     "t": "她从热水瓶里倒了热茶。"
+    }
    ]
   },
   {
@@ -43773,6 +44549,12 @@
    "phonetic": "ˈθɜːmɔs",
    "meanings": [
     "a. & pron. 这些"
+   ],
+   "sentences": [
+    {
+     "s": "These apples are very sweet.",
+     "t": "这些苹果很甜。"
+    }
    ]
   },
   {
@@ -43780,6 +44562,12 @@
    "phonetic": "ðeɪ",
    "meanings": [
     "pron. 他（她）们；它们"
+   ],
+   "sentences": [
+    {
+     "s": "They are going to the beach tomorrow.",
+     "t": "他们明天要去海滩。"
+    }
    ]
   },
   {
@@ -43787,6 +44575,12 @@
    "phonetic": "θɪk",
    "meanings": [
     "a. 厚的"
+   ],
+   "sentences": [
+    {
+     "s": "The ice on the lake is very thick.",
+     "t": "湖上的冰很厚。"
+    }
    ]
   },
   {
@@ -43794,6 +44588,12 @@
    "phonetic": "θiːf",
    "meanings": [
     "n. 窃贼, 小偷【单数 复数】"
+   ],
+   "sentences": [
+    {
+     "s": "The thief stole my wallet on the bus.",
+     "t": "小偷在公交车上偷了我的钱包。"
+    }
    ]
   },
   {
@@ -43801,6 +44601,12 @@
    "phonetic": "θɪn",
    "meanings": [
     "a. 薄的；瘦的；稀的"
+   ],
+   "sentences": [
+    {
+     "s": "The book is thin, so it's easy to carry.",
+     "t": "这本书很薄，所以容易携带。"
+    }
    ]
   },
   {
@@ -43808,6 +44614,12 @@
    "phonetic": "θɪŋ",
    "meanings": [
     "n. 东西；(复)物品，用品；事情，事件"
+   ],
+   "sentences": [
+    {
+     "s": "I have many things to do today.",
+     "t": "我今天有很多事情要做。"
+    }
    ]
   },
   {
@@ -43815,6 +44627,12 @@
    "phonetic": "θɪŋk",
    "meanings": [
     "v. 想；认为；考虑 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "I think it will rain soon.",
+     "t": "我认为很快会下雨。"
+    }
    ]
   },
   {
@@ -43822,6 +44640,12 @@
    "phonetic": "ˈθɪŋkɪŋ",
    "meanings": [
     "n. 思索;见解;想法"
+   ],
+   "sentences": [
+    {
+     "s": "His thinking on the matter is clear.",
+     "t": "他对这件事的想法很清晰。"
+    }
    ]
   },
   {
@@ -43829,6 +44653,12 @@
    "phonetic": "θɜːd",
    "meanings": [
     "num. 第三"
+   ],
+   "sentences": [
+    {
+     "s": "She lives on the third floor.",
+     "t": "她住在三楼。"
+    }
    ]
   },
   {
@@ -43836,6 +44666,12 @@
    "phonetic": "θɜːd",
    "meanings": [
     "n. 渴； 口渴"
+   ],
+   "sentences": [
+    {
+     "s": "After running, I had a terrible thirst.",
+     "t": "跑步后，我渴得要命。"
+    }
    ]
   },
   {
@@ -43843,6 +44679,12 @@
    "phonetic": "ˈθɜːstɪ",
    "meanings": [
     "a. 渴"
+   ],
+   "sentences": [
+    {
+     "s": "I am thirsty; can I have some water?",
+     "t": "我渴了，能给我点水吗？"
+    }
    ]
   },
   {
@@ -43850,6 +44692,12 @@
    "phonetic": "θɜːˈtiːn",
    "meanings": [
     "num. 十三"
+   ],
+   "sentences": [
+    {
+     "s": "My sister is thirteen years old.",
+     "t": "我妹妹十三岁。"
+    }
    ]
   },
   {
@@ -43857,6 +44705,12 @@
    "phonetic": "ˈθɜːtɪ",
    "meanings": [
     "num. 三十"
+   ],
+   "sentences": [
+    {
+     "s": "The meeting starts at thirty minutes past nine.",
+     "t": "会议在九点三十分开始。"
+    }
    ]
   },
   {
@@ -43864,6 +44718,12 @@
    "phonetic": "ðɪs",
    "meanings": [
     "a.& pron.这，这个"
+   ],
+   "sentences": [
+    {
+     "s": "This is my favorite song.",
+     "t": "这是我最喜欢的歌。"
+    }
    ]
   },
   {
@@ -43871,6 +44731,12 @@
    "phonetic": "ˈθʌrə; (US) ˈθʌrəʊ",
    "meanings": [
     "a. 彻底的"
+   ],
+   "sentences": [
+    {
+     "s": "The doctor gave me a thorough check-up.",
+     "t": "医生给我做了彻底的检查。"
+    }
    ]
   },
   {
@@ -43878,6 +44744,12 @@
    "phonetic": "ðəʊz",
    "meanings": [
     "a.& pron.那些"
+   ],
+   "sentences": [
+    {
+     "s": "Those shoes are too expensive.",
+     "t": "那些鞋子太贵了。"
+    }
    ]
   },
   {
@@ -43885,6 +44757,12 @@
    "phonetic": "ðəʊ",
    "meanings": [
     "conj. 虽然，可是"
+   ],
+   "sentences": [
+    {
+     "s": "Though it was raining, we went out.",
+     "t": "虽然下雨，我们还是出去了。"
+    }
    ]
   },
   {
@@ -43892,6 +44770,12 @@
    "phonetic": "θɔːt",
    "meanings": [
     "n. 思考,思想;念头"
+   ],
+   "sentences": [
+    {
+     "s": "She was lost in thought.",
+     "t": "她陷入了沉思。"
+    }
    ]
   },
   {
@@ -43899,6 +44783,12 @@
    "phonetic": "ˈθaʊzənd",
    "meanings": [
     "num. 千"
+   ],
+   "sentences": [
+    {
+     "s": "The city has a thousand years of history.",
+     "t": "这座城市有一千年的历史。"
+    }
    ]
   },
   {
@@ -43906,6 +44796,12 @@
    "phonetic": "θred",
    "meanings": [
     "n. 线"
+   ],
+   "sentences": [
+    {
+     "s": "I need a needle and thread to fix this.",
+     "t": "我需要针和线来修这个。"
+    }
    ]
   },
   {
@@ -43913,6 +44809,12 @@
    "phonetic": "θriː",
    "meanings": [
     "num. 三"
+   ],
+   "sentences": [
+    {
+     "s": "I have three brothers.",
+     "t": "我有三个兄弟。"
+    }
    ]
   },
   {
@@ -43920,6 +44822,12 @@
    "phonetic": "θrɪl",
    "meanings": [
     "n./ v. 兴奋，激动"
+   ],
+   "sentences": [
+    {
+     "s": "The roller coaster gave me a big thrill.",
+     "t": "过山车让我非常兴奋。"
+    }
    ]
   },
   {
@@ -43927,6 +44835,12 @@
    "phonetic": "ˈθrɪlə(r)",
    "meanings": [
     "n. 惊险小说"
+   ],
+   "sentences": [
+    {
+     "s": "I love reading a good thriller.",
+     "t": "我喜欢读精彩的惊险小说。"
+    }
    ]
   },
   {
@@ -43934,6 +44848,12 @@
    "phonetic": "θrəʊt",
    "meanings": [
     "n. 喉咙"
+   ],
+   "sentences": [
+    {
+     "s": "I have a sore throat today.",
+     "t": "我今天喉咙痛。"
+    }
    ]
   },
   {
@@ -43941,6 +44861,12 @@
    "phonetic": "θruː",
    "meanings": [
     "prep.穿（通）过;从始至终 ad.穿(通)过;自始至终,全部"
+   ],
+   "sentences": [
+    {
+     "s": "We walked through the park to get home.",
+     "t": "我们穿过公园回家。"
+    }
    ]
   },
   {
@@ -43948,6 +44874,12 @@
    "phonetic": "θruːˈaʊt",
    "meanings": [
     "prep. 遍及，贯穿"
+   ],
+   "sentences": [
+    {
+     "s": "It rained throughout the night.",
+     "t": "雨下了一整夜。"
+    }
    ]
   },
   {
@@ -43955,6 +44887,12 @@
    "phonetic": "θrəʊ",
    "meanings": [
     "v.投,掷,扔 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "Please throw me the ball.",
+     "t": "请把球扔给我。"
+    }
    ]
   },
   {
@@ -43962,6 +44900,12 @@
    "phonetic": "ˈθʌndə(r)",
    "meanings": [
     "n.& v. 雷声，打雷"
+   ],
+   "sentences": [
+    {
+     "s": "The thunder was very loud last night.",
+     "t": "昨晚雷声很大。"
+    }
    ]
   },
   {
@@ -43969,6 +44913,12 @@
    "phonetic": "ˈθʌndəstɔːm",
    "meanings": [
     "n.雷电交加暴风雨"
+   ],
+   "sentences": [
+    {
+     "s": "A thunderstorm is coming this afternoon.",
+     "t": "今天下午会有雷暴。"
+    }
    ]
   },
   {
@@ -43976,6 +44926,12 @@
    "phonetic": "ˈθɜːzdeɪ",
    "meanings": [
     "n. 星期四"
+   ],
+   "sentences": [
+    {
+     "s": "We have a meeting on Thursday.",
+     "t": "我们星期四有个会议。"
+    }
    ]
   },
   {
@@ -43983,6 +44939,12 @@
    "phonetic": "ðʌs",
    "meanings": [
     "ad. 这样；因而"
+   ],
+   "sentences": [
+    {
+     "s": "He didn't study, thus he failed the test.",
+     "t": "他没学习，因此考试不及格。"
+    }
    ]
   },
   {
@@ -43990,6 +44952,12 @@
    "phonetic": "tiˈbet",
    "meanings": [
     "n. 西藏"
+   ],
+   "sentences": [
+    {
+     "s": "She traveled to Tibet last summer.",
+     "t": "去年夏天她去了西藏。"
+    }
    ]
   },
   {
@@ -43997,6 +44965,12 @@
    "phonetic": "tiˈbetən",
    "meanings": [
     "n. 西藏人；西藏语"
+   ],
+   "sentences": [
+    {
+     "s": "He is learning to speak Tibetan.",
+     "t": "他正在学讲藏语。"
+    }
    ]
   },
   {
@@ -44004,6 +44978,12 @@
    "phonetic": "tɪk",
    "meanings": [
     "vt. 作记号"
+   ],
+   "sentences": [
+    {
+     "s": "Please tick the correct answer.",
+     "t": "请勾选正确答案。"
+    }
    ]
   },
   {
@@ -44011,6 +44991,12 @@
    "phonetic": "ˈtɪkɪt",
    "meanings": [
     "n. 票；卷"
+   ],
+   "sentences": [
+    {
+     "s": "I bought a train ticket to Beijing.",
+     "t": "我买了一张去北京的火车票。"
+    }
    ]
   },
   {
@@ -44018,6 +45004,12 @@
    "phonetic": "ˈtɪkɪt",
    "meanings": [
     "a. 整洁的，干净的 vt. 弄整洁，弄干净"
+   ],
+   "sentences": [
+    {
+     "s": "Her room is always very tidy.",
+     "t": "她的房间总是很整洁。"
+    }
    ]
   },
   {
@@ -44025,6 +45017,12 @@
    "phonetic": "taɪ",
    "meanings": [
     "vt. （用绳，线）系，拴，扎 n. 领带，绳子，结；关系"
+   ],
+   "sentences": [
+    {
+     "s": "He wore a blue tie to the interview.",
+     "t": "他系了一条蓝色领带去面试。"
+    }
    ]
   },
   {
@@ -44032,6 +45030,12 @@
    "phonetic": "ˈtaɪɡə(r)",
    "meanings": [
     "n. 老虎"
+   ],
+   "sentences": [
+    {
+     "s": "The tiger is a fierce animal.",
+     "t": "老虎是一种凶猛的动物。"
+    }
    ]
   },
   {
@@ -44039,6 +45043,12 @@
    "phonetic": "taɪt",
    "meanings": [
     "a. 紧的"
+   ],
+   "sentences": [
+    {
+     "s": "These shoes are too tight for me.",
+     "t": "这双鞋对我来说太紧了。"
+    }
    ]
   },
   {
@@ -44046,6 +45056,12 @@
    "phonetic": "tɪl",
    "meanings": [
     "conj.& prep.直到,直到…为止"
+   ],
+   "sentences": [
+    {
+     "s": "Wait here till I come back.",
+     "t": "在这里等到我回来。"
+    }
    ]
   },
   {
@@ -44053,6 +45069,12 @@
    "phonetic": "taɪm",
    "meanings": [
     "n. 时间;时期;钟点,次,回 vt.测定…的时间,记录…的时间"
+   ],
+   "sentences": [
+    {
+     "s": "What time is it now?",
+     "t": "现在几点了？"
+    }
    ]
   },
   {
@@ -44060,6 +45082,12 @@
    "phonetic": "ˈtaɪmteɪb(ə)l",
    "meanings": [
     "n. （火车、公共汽车等）时间表；（学校）课表"
+   ],
+   "sentences": [
+    {
+     "s": "Check the timetable for the next train.",
+     "t": "查看一下下一班火车的时间表。"
+    }
    ]
   },
   {
@@ -44067,6 +45095,12 @@
    "phonetic": "tɪn",
    "meanings": [
     "n. （英）罐头，听头"
+   ],
+   "sentences": [
+    {
+     "s": "Open a tin of soup for lunch.",
+     "t": "午餐开一罐汤吧。"
+    }
    ]
   },
   {
@@ -44074,6 +45108,12 @@
    "phonetic": "ˈtaɪnɪ",
    "meanings": [
     "adj.  tinier, tiniest  a. 极小的，微小的"
+   ],
+   "sentences": [
+    {
+     "s": "She has a tiny dog.",
+     "t": "她有一只很小的狗。"
+    }
    ]
   },
   {
@@ -44081,6 +45121,12 @@
    "phonetic": "tɪp",
    "meanings": [
     "n.& v.顶端，尖端；告诫； 提示 (给)小费"
+   ],
+   "sentences": [
+    {
+     "s": "He gave the waiter a generous tip.",
+     "t": "他给了服务员一笔丰厚的小费。"
+    }
    ]
   },
   {
@@ -44088,6 +45134,12 @@
    "phonetic": "ˈtaɪə(r)",
    "meanings": [
     "vi. 使疲劳"
+   ],
+   "sentences": [
+    {
+     "s": "The long walk will tire you out.",
+     "t": "长途步行会使你疲劳。"
+    }
    ]
   },
   {
@@ -44095,6 +45147,12 @@
    "phonetic": "ˈtaɪəd",
    "meanings": [
     "a. 疲劳的，累的"
+   ],
+   "sentences": [
+    {
+     "s": "I feel tired after work.",
+     "t": "下班后我感到很累。"
+    }
    ]
   },
   {
@@ -44102,6 +45160,12 @@
    "phonetic": "",
    "meanings": [
     "a. 令人厌倦的"
+   ],
+   "sentences": [
+    {
+     "s": "His constant complaining is tiresome.",
+     "t": "他没完没了的抱怨令人厌倦。"
+    }
    ]
   },
   {
@@ -44109,6 +45173,12 @@
    "phonetic": "ˈtɪʃuː, ˈtɪsjuː",
    "meanings": [
     "n. （人，动植物的）组织，纸巾"
+   ],
+   "sentences": [
+    {
+     "s": "She wiped her nose with a tissue.",
+     "t": "她用纸巾擦了擦鼻子。"
+    }
    ]
   },
   {
@@ -44116,6 +45186,12 @@
    "phonetic": "ˈtɪʃuː, ˈtɪsjuː",
    "meanings": [
     "n. 标题，题目"
+   ],
+   "sentences": [
+    {
+     "s": "What is the title of the book?",
+     "t": "这本书的标题是什么？"
+    }
    ]
   },
   {
@@ -44123,6 +45199,12 @@
    "phonetic": "tʊ, tuː",
    "meanings": [
     "prep. （动词不定式符号，无词义）；（表示接受动作的人或物）给；对，向，到；在…之前"
+   ],
+   "sentences": [
+    {
+     "s": "I want to go to the store.",
+     "t": "我想去商店。"
+    }
    ]
   },
   {
@@ -44130,6 +45212,12 @@
    "phonetic": "təʊst",
    "meanings": [
     "v./ n. 烤"
+   ],
+   "sentences": [
+    {
+     "s": "I like to toast bread for breakfast.",
+     "t": "早餐我喜欢烤面包。"
+    }
    ]
   },
   {
@@ -44137,6 +45225,12 @@
    "phonetic": "təʊst",
    "meanings": [
     "n. 烟草，烟叶"
+   ],
+   "sentences": [
+    {
+     "s": "Tobacco is harmful to your health.",
+     "t": "烟草对健康有害。"
+    }
    ]
   },
   {
@@ -44144,6 +45238,12 @@
    "phonetic": "təʊst",
    "meanings": [
     "ad.& n.今天;现在,当前"
+   ],
+   "sentences": [
+    {
+     "s": "What are you doing today?",
+     "t": "你今天做什么？"
+    }
    ]
   },
   {
@@ -44151,6 +45251,12 @@
    "phonetic": "təʊst",
    "meanings": [
     "ad. 一起，共同"
+   ],
+   "sentences": [
+    {
+     "s": "Let's go to the movies together.",
+     "t": "我们一起去看电影吧。"
+    }
    ]
   },
   {
@@ -44158,6 +45264,12 @@
    "phonetic": "ˈtɔɪlɪt",
    "meanings": [
     "n. 厕所"
+   ],
+   "sentences": [
+    {
+     "s": "Excuse me, where is the toilet?",
+     "t": "打扰一下，厕所在哪里？"
+    }
    ]
   },
   {
@@ -44165,6 +45277,12 @@
    "phonetic": "ˈtəʊkjəʊ",
    "meanings": [
     "n. 东京"
+   ],
+   "sentences": [
+    {
+     "s": "Tokyo is the capital of Japan.",
+     "t": "东京是日本的首都。"
+    }
    ]
   },
   {
@@ -44172,6 +45290,12 @@
    "phonetic": "ˈtɔləreɪt",
    "meanings": [
     "v. 容许，允许，忍受"
+   ],
+   "sentences": [
+    {
+     "s": "I can't tolerate his rude behavior.",
+     "t": "我无法容忍他的粗鲁行为。"
+    }
    ]
   },
   {
@@ -44179,6 +45303,12 @@
    "phonetic": "təˈmɑːtəʊ; (US) təˈmeɪtəʊ",
    "meanings": [
     "n. 西红柿，番茄"
+   ],
+   "sentences": [
+    {
+     "s": "She put a slice of tomato in her sandwich.",
+     "t": "她在三明治里放了一片西红柿。"
+    }
    ]
   },
   {
@@ -44186,6 +45316,12 @@
    "phonetic": "tuːm",
    "meanings": [
     "n. 坟墓"
+   ],
+   "sentences": [
+    {
+     "s": "They visited the ancient tomb.",
+     "t": "他们参观了那座古墓。"
+    }
    ]
   },
   {
@@ -44193,6 +45329,12 @@
    "phonetic": "təˈmɔrəʊ",
    "meanings": [
     "ad. & n.明天"
+   ],
+   "sentences": [
+    {
+     "s": "See you tomorrow morning.",
+     "t": "明天早上见。"
+    }
    ]
   },
   {
@@ -44200,6 +45342,12 @@
    "phonetic": "təˈmɔrəʊ",
    "meanings": [
     "n. （重量单位）吨"
+   ],
+   "sentences": [
+    {
+     "s": "The truck can carry ten tons of goods.",
+     "t": "这辆卡车能运十吨货物。"
+    }
    ]
   },
   {
@@ -44207,6 +45355,12 @@
    "phonetic": "tʌŋ",
    "meanings": [
     "n. 舌，舌头"
+   ],
+   "sentences": [
+    {
+     "s": "He burned his tongue on the hot soup.",
+     "t": "他被热汤烫了舌头。"
+    }
    ]
   },
   {
@@ -44214,6 +45368,12 @@
    "phonetic": "təˈnaɪt",
    "meanings": [
     "ad.& n. 今晚，今夜"
+   ],
+   "sentences": [
+    {
+     "s": "Are you free tonight?",
+     "t": "你今晚有空吗？"
+    }
    ]
   },
   {
@@ -44221,6 +45381,12 @@
    "phonetic": "təˈnaɪt",
    "meanings": [
     "ad.也,还,又,太,过分,很,非常"
+   ],
+   "sentences": [
+    {
+     "s": "I like coffee too.",
+     "t": "我也喜欢咖啡。"
+    }
    ]
   },
   {
@@ -44228,6 +45394,12 @@
    "phonetic": "tuːl",
    "meanings": [
     "n. 工具，器具"
+   ],
+   "sentences": [
+    {
+     "s": "A hammer is a useful tool.",
+     "t": "锤子是一种有用的工具。"
+    }
    ]
   },
   {
@@ -44235,6 +45407,12 @@
    "phonetic": "tuːθ",
    "meanings": [
     "n. 牙齿【单数 复数】"
+   ],
+   "sentences": [
+    {
+     "s": "My tooth hurts a lot.",
+     "t": "我的牙很疼。"
+    }
    ]
   },
   {
@@ -44242,6 +45420,12 @@
    "phonetic": "ˈtuːθeɪk",
    "meanings": [
     "n. 牙痛"
+   ],
+   "sentences": [
+    {
+     "s": "I have a terrible toothache.",
+     "t": "我牙疼得厉害。"
+    }
    ]
   },
   {
@@ -44249,6 +45433,12 @@
    "phonetic": "ˈtuːθbrʌʃ",
    "meanings": [
     "n. 牙刷"
+   ],
+   "sentences": [
+    {
+     "s": "Don't forget to pack your toothbrush.",
+     "t": "别忘了带牙刷。"
+    }
    ]
   },
   {
@@ -44256,6 +45446,12 @@
    "phonetic": "ˈtuːθpeɪst",
    "meanings": [
     "n. 牙膏"
+   ],
+   "sentences": [
+    {
+     "s": "We are out of toothpaste.",
+     "t": "我们的牙膏用完了。"
+    }
    ]
   },
   {
@@ -44263,6 +45459,12 @@
    "phonetic": "tɔp",
    "meanings": [
     "n. 顶部,（物体的）上面"
+   ],
+   "sentences": [
+    {
+     "s": "The book is on the top shelf.",
+     "t": "书在书架的最上层。"
+    }
    ]
   },
   {
@@ -44270,6 +45472,12 @@
    "phonetic": "ˈtɔpɪk",
    "meanings": [
     "n. 题目，话题"
+   ],
+   "sentences": [
+    {
+     "s": "The topic of today's lecture is climate change.",
+     "t": "今天讲座的主题是气候变化。"
+    }
    ]
   },
   {
@@ -44277,6 +45485,12 @@
    "phonetic": "ˈtɔpɪk",
    "meanings": [
     "n. 乌龟"
+   ],
+   "sentences": [
+    {
+     "s": "The tortoise moves very slowly.",
+     "t": "乌龟移动得非常慢。"
+    }
    ]
   },
   {
@@ -44284,6 +45498,12 @@
    "phonetic": "ˈtəʊt(ə)l",
    "meanings": [
     "a. 总数的;总括的;完全的,全然的 n.合计,总计 v.合计为"
+   ],
+   "sentences": [
+    {
+     "s": "The total cost is fifty dollars.",
+     "t": "总费用是五十美元。"
+    }
    ]
   },
   {
@@ -44291,6 +45511,12 @@
    "phonetic": "ˈtɔt(ə)lɪ",
    "meanings": [
     "ad. 总合地，完全地"
+   ],
+   "sentences": [
+    {
+     "s": "I totally forgot about the meeting.",
+     "t": "我完全忘了会议的事。"
+    }
    ]
   },
   {
@@ -44298,6 +45524,12 @@
    "phonetic": "tʌtʃ",
    "meanings": [
     "vt. 触摸，接触"
+   ],
+   "sentences": [
+    {
+     "s": "Please don't touch the paintings.",
+     "t": "请不要触摸画作。"
+    }
    ]
   },
   {
@@ -44305,6 +45537,12 @@
    "phonetic": "ˈtɔt(ə)lɪ",
    "meanings": [
     "a. 坚硬的；结实的；棘手的，难解的"
+   ],
+   "sentences": [
+    {
+     "s": "This steak is too tough to eat.",
+     "t": "这块牛排太硬了，咬不动。"
+    }
    ]
   },
   {
@@ -44312,6 +45550,12 @@
    "phonetic": "tʊə(r)",
    "meanings": [
     "n. 参观, 观光, 旅行"
+   ],
+   "sentences": [
+    {
+     "s": "We went on a city tour yesterday.",
+     "t": "我们昨天参加了一个城市观光游。"
+    }
    ]
   },
   {
@@ -44319,6 +45563,12 @@
    "phonetic": "ˈtʊərɪz(ə)m",
    "meanings": [
     "n. 旅游业；观光"
+   ],
+   "sentences": [
+    {
+     "s": "Tourism is important for the local economy.",
+     "t": "旅游业对当地经济很重要。"
+    }
    ]
   },
   {
@@ -44326,6 +45576,12 @@
    "phonetic": "ˈtʊərɪst",
    "meanings": [
     "vn. 旅行者，观光者"
+   ],
+   "sentences": [
+    {
+     "s": "The tourist took many photos of the old town.",
+     "t": "这位游客拍了很多老城区的照片。"
+    }
    ]
   },
   {
@@ -44333,6 +45589,12 @@
    "phonetic": "ˈtʊənəmənt; (US) ˈtɜːrn-",
    "meanings": [
     "n. 锦标赛，联赛"
+   ],
+   "sentences": [
+    {
+     "s": "He won the tennis tournament last year.",
+     "t": "他去年赢得了那场网球锦标赛。"
+    }
    ]
   },
   {
@@ -44340,6 +45602,12 @@
    "phonetic": "təˈwɔːd",
    "meanings": [
     "prep. 向，朝，对于"
+   ],
+   "sentences": [
+    {
+     "s": "She walked toward the door slowly.",
+     "t": "她慢慢地朝门口走去。"
+    }
    ]
   },
   {
@@ -44347,6 +45615,12 @@
    "phonetic": "ˈtaʊəl",
    "meanings": [
     "n. 毛巾"
+   ],
+   "sentences": [
+    {
+     "s": "I need a clean towel for my shower.",
+     "t": "我需要一条干净的毛巾洗澡用。"
+    }
    ]
   },
   {
@@ -44354,6 +45628,12 @@
    "phonetic": "ˈtaʊə(r)",
    "meanings": [
     "n. 塔"
+   ],
+   "sentences": [
+    {
+     "s": "The clock tower is very tall.",
+     "t": "这座钟楼非常高。"
+    }
    ]
   },
   {
@@ -44361,6 +45641,12 @@
    "phonetic": "taʊn",
    "meanings": [
     "n. 城镇，城"
+   ],
+   "sentences": [
+    {
+     "s": "I grew up in a small town.",
+     "t": "我在一个小城镇长大。"
+    }
    ]
   },
   {
@@ -44368,6 +45654,12 @@
    "phonetic": "tɔɪ",
    "meanings": [
     "n. 玩具, 玩物"
+   ],
+   "sentences": [
+    {
+     "s": "The child is playing with a toy car.",
+     "t": "那个孩子正在玩玩具车。"
+    }
    ]
   },
   {
@@ -44375,6 +45667,12 @@
    "phonetic": "træk",
    "meanings": [
     "n. 轨道；田径"
+   ],
+   "sentences": [
+    {
+     "s": "The train runs on this track.",
+     "t": "火车在这条轨道上行驶。"
+    }
    ]
   },
   {
@@ -44382,6 +45680,12 @@
    "phonetic": "ˈtræktə(r)",
    "meanings": [
     "n. 拖拉机"
+   ],
+   "sentences": [
+    {
+     "s": "The farmer drove the tractor across the field.",
+     "t": "农民开着拖拉机穿过田野。"
+    }
    ]
   },
   {
@@ -44389,6 +45693,12 @@
    "phonetic": "treɪd",
    "meanings": [
     "n.贸易 vt.用…进行交换"
+   ],
+   "sentences": [
+    {
+     "s": "International trade helps many countries grow.",
+     "t": "国际贸易帮助许多国家发展。"
+    }
    ]
   },
   {
@@ -44396,6 +45706,12 @@
    "phonetic": "trəˈdɪʃ(ə)n",
    "meanings": [
     "n. 传统，风俗"
+   ],
+   "sentences": [
+    {
+     "s": "It's a tradition to eat turkey on Thanksgiving.",
+     "t": "感恩节吃火鸡是一个传统。"
+    }
    ]
   },
   {
@@ -44403,6 +45719,12 @@
    "phonetic": "trəˈdɪʃ(ə)n",
    "meanings": [
     "a. 传统的，风俗的"
+   ],
+   "sentences": [
+    {
+     "s": "She wore a traditional dress to the wedding.",
+     "t": "她穿了一件传统的裙子去参加婚礼。"
+    }
    ]
   },
   {
@@ -44410,6 +45732,12 @@
    "phonetic": "ˈtræfɪk",
    "meanings": [
     "n. 交通，来往车辆"
+   ],
+   "sentences": [
+    {
+     "s": "The traffic is heavy during rush hour.",
+     "t": "高峰时段交通很拥堵。"
+    }
    ]
   },
   {
@@ -44417,6 +45745,12 @@
    "phonetic": "ˈtræfɪk laɪts",
    "meanings": [
     "n.交通指挥灯红绿灯"
+   ],
+   "sentences": [
+    {
+     "s": "Turn left at the traffic lights.",
+     "t": "在红绿灯处左转。"
+    }
    ]
   },
   {
@@ -44424,6 +45758,12 @@
    "phonetic": "treɪn",
    "meanings": [
     "n. 火车 v. 培训,训练"
+   ],
+   "sentences": [
+    {
+     "s": "We took a train to the city.",
+     "t": "我们坐火车去城里。"
+    }
    ]
   },
   {
@@ -44431,6 +45771,12 @@
    "phonetic": "treɪˈnə(r)",
    "meanings": [
     "n. 训练人；教练"
+   ],
+   "sentences": [
+    {
+     "s": "My personal trainer helps me stay fit.",
+     "t": "我的私人教练帮助我保持健康。"
+    }
    ]
   },
   {
@@ -44438,6 +45784,12 @@
    "phonetic": "ˈtreɪnɪŋ",
    "meanings": [
     "n. 培训"
+   ],
+   "sentences": [
+    {
+     "s": "The new employees receive two weeks of training.",
+     "t": "新员工接受两周的培训。"
+    }
    ]
   },
   {
@@ -44445,6 +45797,12 @@
    "phonetic": "træm",
    "meanings": [
     "n. 有轨电车"
+   ],
+   "sentences": [
+    {
+     "s": "We rode the tram to the museum.",
+     "t": "我们乘坐有轨电车去博物馆。"
+    }
    ]
   },
   {
@@ -44452,6 +45810,12 @@
    "phonetic": "trænsˈfɔːm",
    "meanings": [
     "v.使改变形态,使改观"
+   ],
+   "sentences": [
+    {
+     "s": "The caterpillar will transform into a butterfly.",
+     "t": "毛毛虫会变成蝴蝶。"
+    }
    ]
   },
   {
@@ -44459,6 +45823,12 @@
    "phonetic": "trænsˈleɪt",
    "meanings": [
     "vt. 翻译"
+   ],
+   "sentences": [
+    {
+     "s": "Can you translate this sentence into English?",
+     "t": "你能把这个句子翻译成英语吗？"
+    }
    ]
   },
   {
@@ -44466,6 +45836,12 @@
    "phonetic": "trænsˈleɪʃ(ə)n",
    "meanings": [
     "n. 翻译；译文"
+   ],
+   "sentences": [
+    {
+     "s": "The translation of the poem is beautiful.",
+     "t": "这首诗的翻译很美。"
+    }
    ]
   },
   {
@@ -44473,6 +45849,12 @@
    "phonetic": "trænsˈpærənt",
    "meanings": [
     "a.透明的，清澈的"
+   ],
+   "sentences": [
+    {
+     "s": "The water in the lake is transparent.",
+     "t": "湖水清澈透明。"
+    }
    ]
   },
   {
@@ -44480,6 +45862,12 @@
    "phonetic": "trænsˈleitə",
    "meanings": [
     "n. 翻译家，译者"
+   ],
+   "sentences": [
+    {
+     "s": "She works as a translator for a company.",
+     "t": "她在一家公司做翻译。"
+    }
    ]
   },
   {
@@ -44487,6 +45875,12 @@
    "phonetic": "trænsˈpɔːt",
    "meanings": [
     "n.& vt.运输"
+   ],
+   "sentences": [
+    {
+     "s": "Public transport is convenient in this city.",
+     "t": "这个城市的公共交通很方便。"
+    }
    ]
   },
   {
@@ -44494,6 +45888,12 @@
    "phonetic": "træp",
    "meanings": [
     "n. 陷阱 vt. 使陷入困境"
+   ],
+   "sentences": [
+    {
+     "s": "The mouse was caught in a trap.",
+     "t": "老鼠被陷阱捉住了。"
+    }
    ]
   },
   {
@@ -44501,6 +45901,12 @@
    "phonetic": "ˈtræv(ə)l",
    "meanings": [
     "n.& vi.旅行"
+   ],
+   "sentences": [
+    {
+     "s": "I love to travel to new places.",
+     "t": "我喜欢去新的地方旅行。"
+    }
    ]
   },
   {
@@ -44508,6 +45914,12 @@
    "phonetic": "ˈtrævələ(r)",
    "meanings": [
     "n. 旅行者"
+   ],
+   "sentences": [
+    {
+     "s": "The traveler asked for directions.",
+     "t": "旅行者问路。"
+    }
    ]
   },
   {
@@ -44515,6 +45927,12 @@
    "phonetic": "ˈtreʒə(r)",
    "meanings": [
     "n. 金银财宝, 财富"
+   ],
+   "sentences": [
+    {
+     "s": "They found a treasure chest in the cave.",
+     "t": "他们在洞穴里发现了一个宝箱。"
+    }
    ]
   },
   {
@@ -44522,6 +45940,12 @@
    "phonetic": "triːt",
    "meanings": [
     "vt. 对待，看待"
+   ],
+   "sentences": [
+    {
+     "s": "We should treat others with kindness.",
+     "t": "我们应该友善地对待他人。"
+    }
    ]
   },
   {
@@ -44529,6 +45953,12 @@
    "phonetic": "ˈtriːtmənt",
    "meanings": [
     "n. 治疗,疗法"
+   ],
+   "sentences": [
+    {
+     "s": "The doctor recommended a new treatment.",
+     "t": "医生推荐了一种新疗法。"
+    }
    ]
   },
   {
@@ -44536,6 +45966,12 @@
    "phonetic": "triː",
    "meanings": [
     "n. 树"
+   ],
+   "sentences": [
+    {
+     "s": "The bird is singing in the tree.",
+     "t": "鸟儿在树上唱歌。"
+    }
    ]
   },
   {
@@ -44543,6 +45979,12 @@
    "phonetic": "ˈtremb(ə)l",
    "meanings": [
     "v. 颤抖"
+   ],
+   "sentences": [
+    {
+     "s": "Her hands tremble with cold.",
+     "t": "她的手冷得发抖。"
+    }
    ]
   },
   {
@@ -44550,6 +45992,12 @@
    "phonetic": "trend",
    "meanings": [
     "n. 趋势，倾向，动态"
+   ],
+   "sentences": [
+    {
+     "s": "The current trend is toward smaller phones.",
+     "t": "当前的趋势是更小的手机。"
+    }
    ]
   },
   {
@@ -44557,6 +46005,12 @@
    "phonetic": "ˈtraɪəl",
    "meanings": [
     "n. 审判；试验；试用"
+   ],
+   "sentences": [
+    {
+     "s": "The product is available for a free trial.",
+     "t": "该产品可以免费试用。"
+    }
    ]
   },
   {
@@ -44564,6 +46018,12 @@
    "phonetic": "ˈtraɪæŋɡ(ə)l",
    "meanings": [
     "n.& adj.三角形;三角形的"
+   ],
+   "sentences": [
+    {
+     "s": "A triangle has three sides.",
+     "t": "三角形有三条边。"
+    }
    ]
   },
   {
@@ -44571,6 +46031,12 @@
    "phonetic": "trɪk",
    "meanings": [
     "n. 诡计，把戏"
+   ],
+   "sentences": [
+    {
+     "s": "He played a trick on his friend.",
+     "t": "他对朋友耍了个把戏。"
+    }
    ]
   },
   {
@@ -44578,6 +46044,12 @@
    "phonetic": "trɪp",
    "meanings": [
     "n. 旅行，旅程"
+   ],
+   "sentences": [
+    {
+     "s": "We are planning a trip to the beach.",
+     "t": "我们正在计划去海滩旅行。"
+    }
    ]
   },
   {
@@ -44585,6 +46057,12 @@
    "phonetic": "ˈtrɔlɪ- bʌs",
    "meanings": [
     "n. 无轨电车"
+   ],
+   "sentences": [
+    {
+     "s": "The trolley-bus runs on electricity.",
+     "t": "无轨电车靠电力运行。"
+    }
    ]
   },
   {
@@ -44592,6 +46070,12 @@
    "phonetic": "",
    "meanings": [
     "vi. 成群结队地走"
+   ],
+   "sentences": [
+    {
+     "s": "The children were trooping into the classroom.",
+     "t": "孩子们正成群结队地走进教室。"
+    }
    ]
   },
   {
@@ -44599,6 +46083,12 @@
    "phonetic": "truːp",
    "meanings": [
     "n. 部队"
+   ],
+   "sentences": [
+    {
+     "s": "The troop marched through the town.",
+     "t": "部队穿过城镇行进。"
+    }
    ]
   },
   {
@@ -44606,6 +46096,12 @@
    "phonetic": "ˈtrʌb(ə)l",
    "meanings": [
     "vt. 使苦恼,使忧虑,使麻烦 n.问题,疾病,烦恼,麻烦"
+   ],
+   "sentences": [
+    {
+     "s": "The noise outside is starting to trouble me.",
+     "t": "外面的噪音开始让我烦恼。"
+    }
    ]
   },
   {
@@ -44613,6 +46109,12 @@
    "phonetic": "ˈtrʌb(ə)lsəm",
    "meanings": [
     "a.令人烦恼, 讨厌"
+   ],
+   "sentences": [
+    {
+     "s": "This cough is really troublesome at night.",
+     "t": "这咳嗽在晚上真烦人。"
+    }
    ]
   },
   {
@@ -44620,6 +46122,12 @@
    "phonetic": "ˈtraʊzəz",
    "meanings": [
     "n. 裤子，长裤"
+   ],
+   "sentences": [
+    {
+     "s": "He wore black trousers to the meeting.",
+     "t": "他穿黑裤子去开会。"
+    }
    ]
   },
   {
@@ -44627,6 +46135,12 @@
    "phonetic": "trʌk",
    "meanings": [
     "n. 卡车, 运货车；车皮 v. 装车；用货车运"
+   ],
+   "sentences": [
+    {
+     "s": "The truck delivered goods to the store.",
+     "t": "卡车把货物送到了商店。"
+    }
    ]
   },
   {
@@ -44634,6 +46148,12 @@
    "phonetic": "truː",
    "meanings": [
     "a. 真的，真实的；忠诚的"
+   ],
+   "sentences": [
+    {
+     "s": "Is it true that you are moving?",
+     "t": "你要搬家是真的吗？"
+    }
    ]
   },
   {
@@ -44641,6 +46161,12 @@
    "phonetic": "ˈtruːlɪ",
    "meanings": [
     "ad. 真正地，真实地"
+   ],
+   "sentences": [
+    {
+     "s": "I am truly sorry for the mistake.",
+     "t": "我为这个错误真心感到抱歉。"
+    }
    ]
   },
   {
@@ -44648,6 +46174,12 @@
    "phonetic": "trʌŋk",
    "meanings": [
     "n. 树干；大箱子"
+   ],
+   "sentences": [
+    {
+     "s": "The elephant has a long trunk.",
+     "t": "大象有长长的鼻子。"
+    }
    ]
   },
   {
@@ -44655,6 +46187,12 @@
    "phonetic": "trʌst",
    "meanings": [
     "vt. 相信，信任，信赖"
+   ],
+   "sentences": [
+    {
+     "s": "You can trust him to keep a secret.",
+     "t": "你可以相信他会保守秘密。"
+    }
    ]
   },
   {
@@ -44662,6 +46200,12 @@
    "phonetic": "truːθ",
    "meanings": [
     "n. 真理,事实,真相,实际"
+   ],
+   "sentences": [
+    {
+     "s": "Please tell me the truth about what happened.",
+     "t": "请告诉我发生了什么事的真相。"
+    }
    ]
   },
   {
@@ -44669,6 +46213,12 @@
    "phonetic": "truːθ",
    "meanings": [
     "v. 试，试图，努力"
+   ],
+   "sentences": [
+    {
+     "s": "I will try to finish the work today.",
+     "t": "我会努力今天完成工作。"
+    }
    ]
   },
   {
@@ -44676,6 +46226,12 @@
    "phonetic": "tiː- ʃɜːt",
    "meanings": [
     "n. T恤衫"
+   ],
+   "sentences": [
+    {
+     "s": "He wore a blue T-shirt and jeans.",
+     "t": "他穿了一件蓝色T恤和牛仔裤。"
+    }
    ]
   },
   {
@@ -44683,6 +46239,12 @@
    "phonetic": "tjuːb; (US) tuːb",
    "meanings": [
     "n. 管，管状物"
+   ],
+   "sentences": [
+    {
+     "s": "Squeeze the tube to get the toothpaste out.",
+     "t": "挤管子把牙膏弄出来。"
+    }
    ]
   },
   {
@@ -44690,6 +46252,12 @@
    "phonetic": "tjuːn; (US) tuːn",
    "meanings": [
     "n. 曲调，曲子"
+   ],
+   "sentences": [
+    {
+     "s": "She hummed a happy tune while cooking.",
+     "t": "她做饭时哼着欢快的曲子。"
+    }
    ]
   },
   {
@@ -44697,6 +46265,12 @@
    "phonetic": "ˈtjuːzdeɪ",
    "meanings": [
     "n. 星期二"
+   ],
+   "sentences": [
+    {
+     "s": "We have a meeting next Tuesday.",
+     "t": "我们下周二有个会议。"
+    }
    ]
   },
   {
@@ -44704,6 +46278,12 @@
    "phonetic": "ˈtɜːkɪ",
    "meanings": [
     "n. 火鸡"
+   ],
+   "sentences": [
+    {
+     "s": "We eat turkey on Thanksgiving Day.",
+     "t": "我们在感恩节吃火鸡。"
+    }
    ]
   },
   {
@@ -44711,6 +46291,12 @@
    "phonetic": "tɜːn",
    "meanings": [
     "v. 旋转，翻转，转变，转弯 n. 轮流，（轮流的）顺序"
+   ],
+   "sentences": [
+    {
+     "s": "Turn left at the next corner.",
+     "t": "在下一个拐角向左转。"
+    }
    ]
   },
   {
@@ -44718,6 +46304,12 @@
    "phonetic": "ˈtɜːnɪŋ",
    "meanings": [
     ". 拐弯处，拐角处"
+   ],
+   "sentences": [
+    {
+     "s": "Take the first turning on the right.",
+     "t": "在第一个拐弯处向右转。"
+    }
    ]
   },
   {
@@ -44725,6 +46317,12 @@
    "phonetic": "ˈtjuːtə(r)",
    "meanings": [
     "n. 家庭教师，私人教师，导师"
+   ],
+   "sentences": [
+    {
+     "s": "My tutor helps me with math every week.",
+     "t": "我的家庭教师每周帮我学数学。"
+    }
    ]
   },
   {
@@ -44732,6 +46330,12 @@
    "phonetic": "‚tiːˈviː",
    "meanings": [
     "n. 电视机 television的缩写"
+   ],
+   "sentences": [
+    {
+     "s": "I watch TV after dinner.",
+     "t": "我晚饭后看电视。"
+    }
    ]
   },
   {
@@ -44739,6 +46343,12 @@
    "phonetic": "twelfθ",
    "meanings": [
     "num. 第十二"
+   ],
+   "sentences": [
+    {
+     "s": "Her birthday is on the twelfth of May.",
+     "t": "她的生日是五月十二日。"
+    }
    ]
   },
   {
@@ -44746,6 +46356,12 @@
    "phonetic": "twelv",
    "meanings": [
     "num. 十二"
+   ],
+   "sentences": [
+    {
+     "s": "There are twelve months in a year.",
+     "t": "一年有十二个月。"
+    }
    ]
   },
   {
@@ -44753,6 +46369,12 @@
    "phonetic": "ˈtwɛntɪɪθ",
    "meanings": [
     "vnum.第二十"
+   ],
+   "sentences": [
+    {
+     "s": "This is his twentieth year in the company.",
+     "t": "这是他在公司的第二十年。"
+    }
    ]
   },
   {
@@ -44760,6 +46382,12 @@
    "phonetic": "ˈtwentɪ",
    "meanings": [
     "num. 二十"
+   ],
+   "sentences": [
+    {
+     "s": "She is twenty years old today.",
+     "t": "她今天二十岁了。"
+    }
    ]
   },
   {
@@ -44767,6 +46395,12 @@
    "phonetic": "ˈtwentɪ- fɜːst",
    "meanings": [
     "num. 第二十一"
+   ],
+   "sentences": [
+    {
+     "s": "My brother's birthday is on the twenty-first of June.",
+     "t": "我哥哥的生日是六月二十一日。"
+    }
    ]
   },
   {
@@ -44774,6 +46408,12 @@
    "phonetic": "ˈtwentɪ- wʌn",
    "meanings": [
     "num. 二十一"
+   ],
+   "sentences": [
+    {
+     "s": "There are twenty-one students in the class.",
+     "t": "班上有二十一个学生。"
+    }
    ]
   },
   {
@@ -44781,6 +46421,12 @@
    "phonetic": "twaɪs",
    "meanings": [
     "ad. 两次；两倍"
+   ],
+   "sentences": [
+    {
+     "s": "I brush my teeth twice a day.",
+     "t": "我一天刷两次牙。"
+    }
    ]
   },
   {
@@ -44788,6 +46434,12 @@
    "phonetic": "twɪst",
    "meanings": [
     "n. 双胞胎之一"
+   ],
+   "sentences": [
+    {
+     "s": "She is the older twin by five minutes.",
+     "t": "她是双胞胎中早出生五分钟的那个。"
+    }
    ]
   },
   {
@@ -44795,6 +46447,12 @@
    "phonetic": "twɪst",
    "meanings": [
     "v./ n. 使弯曲，转动"
+   ],
+   "sentences": [
+    {
+     "s": "Twist the cap to open the bottle.",
+     "t": "拧开瓶盖打开瓶子。"
+    }
    ]
   },
   {
@@ -44802,6 +46460,12 @@
    "phonetic": "tuː",
    "meanings": [
     "num. 二"
+   ],
+   "sentences": [
+    {
+     "s": "I have two brothers and one sister.",
+     "t": "我有两个兄弟和一个姐妹。"
+    }
    ]
   },
   {
@@ -44809,6 +46473,12 @@
    "phonetic": "ˈtaɪp",
    "meanings": [
     "vt. 打字"
+   ],
+   "sentences": [
+    {
+     "s": "I need to type this report by tomorrow.",
+     "t": "我需要在明天之前打出来这份报告。"
+    }
    ]
   },
   {
@@ -44816,6 +46486,12 @@
    "phonetic": "ˈtaɪpraɪtə(r)",
    "meanings": [
     "n. 打字机"
+   ],
+   "sentences": [
+    {
+     "s": "My grandfather still uses an old typewriter.",
+     "t": "我爷爷还在用一台旧打字机。"
+    }
    ]
   },
   {
@@ -44823,6 +46499,12 @@
    "phonetic": "ˈtɪpɪk(ə)l",
    "meanings": [
     "a. 典型的，有代表性的，特有的"
+   ],
+   "sentences": [
+    {
+     "s": "This is a typical example of his work.",
+     "t": "这是他工作的典型例子。"
+    }
    ]
   },
   {
@@ -44830,6 +46512,12 @@
    "phonetic": "taɪˈfuːn",
    "meanings": [
     "n. 台风"
+   ],
+   "sentences": [
+    {
+     "s": "The typhoon caused a lot of damage.",
+     "t": "台风造成了很大的破坏。"
+    }
    ]
   },
   {
@@ -44837,6 +46525,12 @@
    "phonetic": "ˈtaɪpɪst",
    "meanings": [
     "n. 打字员"
+   ],
+   "sentences": [
+    {
+     "s": "She works as a typist in an office.",
+     "t": "她在办公室做打字员。"
+    }
    ]
   },
   {
@@ -44844,6 +46538,12 @@
    "phonetic": "taɪə",
    "meanings": [
     "n. 轮胎【英】"
+   ],
+   "sentences": [
+    {
+     "s": "I need to change the front tyre.",
+     "t": "我需要换前轮胎。"
+    }
    ]
   },
   {
@@ -44851,6 +46551,12 @@
    "phonetic": "ˈʌɡlɪ",
    "meanings": [
     "a. 丑陋的；难看的"
+   ],
+   "sentences": [
+    {
+     "s": "That building is really ugly.",
+     "t": "那栋楼真难看。"
+    }
    ]
   },
   {
@@ -44858,6 +46564,12 @@
    "phonetic": "juː ˈkeɪ",
    "meanings": [
     "n.英国，联合王国（缩写）"
+   ],
+   "sentences": [
+    {
+     "s": "She is studying in the U.K. this year.",
+     "t": "她今年在英国学习。"
+    }
    ]
   },
   {
@@ -44865,6 +46577,12 @@
    "phonetic": "ʌmˈbrelə",
    "meanings": [
     "n. 雨伞"
+   ],
+   "sentences": [
+    {
+     "s": "Take an umbrella with you; it might rain.",
+     "t": "带把伞吧，可能会下雨。"
+    }
    ]
   },
   {
@@ -44872,6 +46590,12 @@
    "phonetic": "juː ˈən",
    "meanings": [
     "n. 联合国（缩写）"
+   ],
+   "sentences": [
+    {
+     "s": "The U.N. works for world peace.",
+     "t": "联合国为世界和平而努力。"
+    }
    ]
   },
   {
@@ -44879,6 +46603,12 @@
    "phonetic": "juː ˈən",
    "meanings": [
     "a.不能的，不能胜任的"
+   ],
+   "sentences": [
+    {
+     "s": "He was unable to attend the meeting.",
+     "t": "他无法参加会议。"
+    }
    ]
   },
   {
@@ -44886,6 +46616,12 @@
    "phonetic": "ʌnˈbeərəb(ə)l",
    "meanings": [
     "a.难耐得,无法接受的"
+   ],
+   "sentences": [
+    {
+     "s": "The heat is unbearable without air conditioning.",
+     "t": "没有空调，热得让人受不了。"
+    }
    ]
   },
   {
@@ -44893,6 +46629,12 @@
    "phonetic": "ʌnbɪˈliːvəb(ə)l",
    "meanings": [
     "a.难以置信的"
+   ],
+   "sentences": [
+    {
+     "s": "The view from the top is unbelievable.",
+     "t": "从山顶看到的景色令人难以置信。"
+    }
    ]
   },
   {
@@ -44900,6 +46642,12 @@
    "phonetic": "ˈsɜːt(ə)n",
    "meanings": [
     "a.不确定的"
+   ],
+   "sentences": [
+    {
+     "s": "I am uncertain about the exact time.",
+     "t": "我不确定具体时间。"
+    }
    ]
   },
   {
@@ -44907,6 +46655,12 @@
    "phonetic": "ˈʌŋk(ə)l",
    "meanings": [
     "n. 叔,伯,舅,姑夫,姨父"
+   ],
+   "sentences": [
+    {
+     "s": "My uncle lives in the countryside.",
+     "t": "我叔叔住在乡下。"
+    }
    ]
   },
   {
@@ -44914,6 +46668,12 @@
    "phonetic": "ʌnˈkʌmftəb(ə)l",
    "meanings": [
     "a. 令人不舒服的"
+   ],
+   "sentences": [
+    {
+     "s": "This chair is very uncomfortable to sit on.",
+     "t": "这把椅子坐着很不舒服。"
+    }
    ]
   },
   {
@@ -44921,6 +46681,12 @@
    "phonetic": "ʌnkənˈdɪʃən(ə)l",
    "meanings": [
     "a.无条件，绝对的"
+   ],
+   "sentences": [
+    {
+     "s": "Parents give their children unconditional love.",
+     "t": "父母给孩子无条件的爱。"
+    }
    ]
   },
   {
@@ -44928,6 +46694,12 @@
    "phonetic": "ʌnˈkɔnʃəs",
    "meanings": [
     "a.昏迷,不省人事的"
+   ],
+   "sentences": [
+    {
+     "s": "The patient was unconscious after the accident.",
+     "t": "事故后病人不省人事。"
+    }
    ]
   },
   {
@@ -44935,6 +46707,12 @@
    "phonetic": "ˈʌndə(r)",
    "meanings": [
     "ad.& prep.在…下面，向…下面"
+   ],
+   "sentences": [
+    {
+     "s": "The cat is sleeping under the table.",
+     "t": "猫在桌子下面睡觉。"
+    }
    ]
   },
   {
@@ -44942,6 +46720,12 @@
    "phonetic": "ʌndəˈɡraʊnd",
    "meanings": [
     "a.地下的 n. 地铁"
+   ],
+   "sentences": [
+    {
+     "s": "We took the underground to the museum.",
+     "t": "我们乘地铁去博物馆。"
+    }
    ]
   },
   {
@@ -44949,6 +46733,12 @@
    "phonetic": "ʌndəˈlaɪn",
    "meanings": [
     "v. 在…下划线"
+   ],
+   "sentences": [
+    {
+     "s": "Please underline the correct answer.",
+     "t": "请在正确答案下划线。"
+    }
    ]
   },
   {
@@ -44956,6 +46746,12 @@
    "phonetic": "ʌndəˈstænd",
    "meanings": [
     "v. 懂得;明白;理解 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "I don't understand this question.",
+     "t": "我不明白这个问题。"
+    }
    ]
   },
   {
@@ -44963,6 +46759,12 @@
    "phonetic": "ʌndəˈstændɪŋ",
    "meanings": [
     "n. 领会;理解"
+   ],
+   "sentences": [
+    {
+     "s": "She has a good understanding of math.",
+     "t": "她对数学有很好的理解。"
+    }
    ]
   },
   {
@@ -44970,6 +46772,12 @@
    "phonetic": "ʌndəˈteɪk",
    "meanings": [
     "v. 承担，从事，负责 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "He agreed to undertake the project.",
+     "t": "他同意承担这个项目。"
+    }
    ]
   },
   {
@@ -44977,6 +46785,12 @@
    "phonetic": "ˈʌndəweə(r)",
    "meanings": [
     "n. 内衣"
+   ],
+   "sentences": [
+    {
+     "s": "I need to buy some new underwear.",
+     "t": "我需要买一些新内衣。"
+    }
    ]
   },
   {
@@ -44984,6 +46798,12 @@
    "phonetic": "ʌndɪˈvaɪdɪd",
    "meanings": [
     "a. 没分开的；专一的； 专心的"
+   ],
+   "sentences": [
+    {
+     "s": "Please give me your undivided attention.",
+     "t": "请专心听我说。"
+    }
    ]
   },
   {
@@ -44991,6 +46811,12 @@
    "phonetic": "ʌnˈduː",
    "meanings": [
     "v. 解开，松开"
+   ],
+   "sentences": [
+    {
+     "s": "Can you undo this knot for me?",
+     "t": "你能帮我解开这个结吗？"
+    }
    ]
   },
   {
@@ -44998,6 +46824,12 @@
    "phonetic": "ʌnɪmˈplɔɪmənt",
    "meanings": [
     "n.失业,失业状态"
+   ],
+   "sentences": [
+    {
+     "s": "Unemployment is a serious problem.",
+     "t": "失业是一个严重的问题。"
+    }
    ]
   },
   {
@@ -45005,6 +46837,12 @@
    "phonetic": "ʌnˈfeə(r)",
    "meanings": [
     "a. 不公平的，不公正的"
+   ],
+   "sentences": [
+    {
+     "s": "It's unfair to blame him.",
+     "t": "责怪他是不公平的。"
+    }
    ]
   },
   {
@@ -45012,6 +46850,12 @@
    "phonetic": "ʌnˈfɪt",
    "meanings": [
     "a. 不合宜的，不相宜的"
+   ],
+   "sentences": [
+    {
+     "s": "This water is unfit to drink.",
+     "t": "这水不适合饮用。"
+    }
    ]
   },
   {
@@ -45019,6 +46863,12 @@
    "phonetic": "ʌnˈfəʊld",
    "meanings": [
     "vt. 展开，打开"
+   ],
+   "sentences": [
+    {
+     "s": "She began to unfold the map.",
+     "t": "她开始展开地图。"
+    }
    ]
   },
   {
@@ -45026,6 +46876,12 @@
    "phonetic": "ʌnˈfəʊld",
    "meanings": [
     "a. 不幸的"
+   ],
+   "sentences": [
+    {
+     "s": "It was an unfortunate accident.",
+     "t": "那是一次不幸的事故。"
+    }
    ]
   },
   {
@@ -45033,6 +46889,12 @@
    "phonetic": "ʌnˈfɔːtjʊnətlɪ",
    "meanings": [
     "ad. 不幸地"
+   ],
+   "sentences": [
+    {
+     "s": "Unfortunately, I missed the bus.",
+     "t": "不幸的是，我错过了公交车。"
+    }
    ]
   },
   {
@@ -45040,6 +46902,12 @@
    "phonetic": "ʌnˈfɔːtjʊnətlɪ",
    "meanings": [
     "a. 不高兴的,伤心的"
+   ],
+   "sentences": [
+    {
+     "s": "He looks unhappy today.",
+     "t": "他今天看起来不高兴。"
+    }
    ]
   },
   {
@@ -45047,6 +46915,12 @@
    "phonetic": "ʌnˈhelθɪ",
    "meanings": [
     "a.不健康的,不卫生的"
+   ],
+   "sentences": [
+    {
+     "s": "Eating too much sugar is unhealthy.",
+     "t": "吃太多糖是不健康的。"
+    }
    ]
   },
   {
@@ -45054,6 +46928,12 @@
    "phonetic": "ˈjuːnɪfɔːm",
    "meanings": [
     "n. 制服"
+   ],
+   "sentences": [
+    {
+     "s": "The students wear a school uniform.",
+     "t": "学生们穿校服。"
+    }
    ]
   },
   {
@@ -45061,6 +46941,12 @@
    "phonetic": "ʌnɪmˈpɔːt(e)nt",
    "meanings": [
     "a.不重要的,无意义"
+   ],
+   "sentences": [
+    {
+     "s": "Don't worry about unimportant details.",
+     "t": "别担心不重要的细节。"
+    }
    ]
   },
   {
@@ -45068,6 +46954,12 @@
    "phonetic": "ˈjuːnjən",
    "meanings": [
     "n. 联合,联盟；工会"
+   ],
+   "sentences": [
+    {
+     "s": "The workers formed a union.",
+     "t": "工人们成立了一个工会。"
+    }
    ]
   },
   {
@@ -45075,6 +46967,12 @@
    "phonetic": "jʊˈniːk",
    "meanings": [
     "a. 惟一的,独一无二的"
+   ],
+   "sentences": [
+    {
+     "s": "Her style is unique.",
+     "t": "她的风格是独一无二的。"
+    }
    ]
   },
   {
@@ -45082,6 +46980,12 @@
    "phonetic": "ˈjuːnɪt",
    "meanings": [
     "n. 单元，单位"
+   ],
+   "sentences": [
+    {
+     "s": "We are studying Unit 5.",
+     "t": "我们正在学习第五单元。"
+    }
    ]
   },
   {
@@ -45089,6 +46993,12 @@
    "phonetic": "jʊˈnaɪt",
    "meanings": [
     "v. 联合，团结"
+   ],
+   "sentences": [
+    {
+     "s": "We must unite to solve this problem.",
+     "t": "我们必须团结起来解决这个问题。"
+    }
    ]
   },
   {
@@ -45096,6 +47006,12 @@
    "phonetic": "juːnɪˈvɜːs(ə)l",
    "meanings": [
     "a. 普遍的，全体的"
+   ],
+   "sentences": [
+    {
+     "s": "Music is a universal language.",
+     "t": "音乐是一种普遍的语言。"
+    }
    ]
   },
   {
@@ -45103,6 +47019,12 @@
    "phonetic": "ˈjuːnɪvɜːs",
    "meanings": [
     "n. 宇宙"
+   ],
+   "sentences": [
+    {
+     "s": "The universe is vast and mysterious.",
+     "t": "宇宙广阔而神秘。"
+    }
    ]
   },
   {
@@ -45110,6 +47032,12 @@
    "phonetic": "juːnɪˈvɜːsɪtɪ",
    "meanings": [
     "n. 大学"
+   ],
+   "sentences": [
+    {
+     "s": "She goes to a university in Beijing.",
+     "t": "她在北京的一所大学上学。"
+    }
    ]
   },
   {
@@ -45117,6 +47045,12 @@
    "phonetic": "juːnɪˈvɜːsɪtɪ",
    "meanings": [
     "a. 不知道的"
+   ],
+   "sentences": [
+    {
+     "s": "The cause of the fire is unknown.",
+     "t": "火灾的原因未知。"
+    }
    ]
   },
   {
@@ -45124,6 +47058,12 @@
    "phonetic": "ʌnˈles",
    "meanings": [
     "conj. 如果不，除非"
+   ],
+   "sentences": [
+    {
+     "s": "You can't go unless you finish your homework.",
+     "t": "除非你完成作业，否则你不能去。"
+    }
    ]
   },
   {
@@ -45131,6 +47071,12 @@
    "phonetic": "ʌnˈlaɪk",
    "meanings": [
     "prep. 不像，和…不同"
+   ],
+   "sentences": [
+    {
+     "s": "Unlike his brother, he is very quiet.",
+     "t": "与他兄弟不同，他很安静。"
+    }
    ]
   },
   {
@@ -45138,6 +47084,12 @@
    "phonetic": "ʌnˈmærɪd",
    "meanings": [
     "a. 未婚的，独身的"
+   ],
+   "sentences": [
+    {
+     "s": "He is still unmarried.",
+     "t": "他仍然未婚。"
+    }
    ]
   },
   {
@@ -45145,6 +47097,12 @@
    "phonetic": "ʌnˈplez(ə)nt",
    "meanings": [
     "a. 使人不愉快的"
+   ],
+   "sentences": [
+    {
+     "s": "The weather is unpleasant today.",
+     "t": "今天的天气令人不愉快。"
+    }
    ]
   },
   {
@@ -45152,6 +47110,12 @@
    "phonetic": "ʌnˈrest",
    "meanings": [
     "n. 不安；骚动"
+   ],
+   "sentences": [
+    {
+     "s": "There is political unrest in the country.",
+     "t": "这个国家有政治动荡。"
+    }
    ]
   },
   {
@@ -45159,6 +47123,12 @@
    "phonetic": "ʌnˈseɪf",
    "meanings": [
     "a. 不安全的；危险的"
+   ],
+   "sentences": [
+    {
+     "s": "This bridge is unsafe to cross.",
+     "t": "这座桥过起来不安全。"
+    }
    ]
   },
   {
@@ -45166,6 +47136,12 @@
    "phonetic": "ʌnsəkˈsesfʊl",
    "meanings": [
     "a. 不成功,失败的"
+   ],
+   "sentences": [
+    {
+     "s": "The attempt was unsuccessful.",
+     "t": "尝试失败了。"
+    }
    ]
   },
   {
@@ -45173,6 +47149,12 @@
    "phonetic": "ʌnˈtɪl",
    "meanings": [
     "prep.& conj.直到…为止"
+   ],
+   "sentences": [
+    {
+     "s": "Wait here until I come back.",
+     "t": "在这里等到我回来。"
+    }
    ]
   },
   {
@@ -45180,6 +47162,12 @@
    "phonetic": "ʌnˈtruː",
    "meanings": [
     "a. 不真实的，假的"
+   ],
+   "sentences": [
+    {
+     "s": "That story is completely untrue.",
+     "t": "那个故事完全不真实。"
+    }
    ]
   },
   {
@@ -45187,6 +47175,12 @@
    "phonetic": "ʌnˈjuːʒʊəl",
    "meanings": [
     "a. 不平常的，异常的"
+   ],
+   "sentences": [
+    {
+     "s": "It's unusual to see snow here.",
+     "t": "在这里看到雪是不寻常的。"
+    }
    ]
   },
   {
@@ -45194,6 +47188,12 @@
    "phonetic": "ʌnˈwɪlɪŋ",
    "meanings": [
     "a. 不愿意的，勉强的"
+   ],
+   "sentences": [
+    {
+     "s": "He was unwilling to help us.",
+     "t": "他不愿意帮助我们。"
+    }
    ]
   },
   {
@@ -45201,6 +47201,12 @@
    "phonetic": "ʌp",
    "meanings": [
     "ad. 向上；在上方；起来；在…以上 a. 上面的，向上的，上行的 n. 上升；上坡；上行；繁荣 v. 举起；拿起；提高 prep. 向(高处)；向(在)……上(面)游"
+   ],
+   "sentences": [
+    {
+     "s": "Please stand up.",
+     "t": "请站起来。"
+    }
    ]
   },
   {
@@ -45208,6 +47214,12 @@
    "phonetic": "əˈpɔn",
    "meanings": [
     "prep. 在……上面"
+   ],
+   "sentences": [
+    {
+     "s": "The book is upon the table.",
+     "t": "书在桌子上。"
+    }
    ]
   },
   {
@@ -45215,6 +47227,12 @@
    "phonetic": "ˈʌpə(r)",
    "meanings": [
     "a. 较高的，较上的"
+   ],
+   "sentences": [
+    {
+     "s": "The upper shelf is too high.",
+     "t": "上面的架子太高了。"
+    }
    ]
   },
   {
@@ -45222,6 +47240,12 @@
    "phonetic": "ʌpˈset",
    "meanings": [
     "a. 心烦的，苦恼的"
+   ],
+   "sentences": [
+    {
+     "s": "She was upset about the news.",
+     "t": "她对这个消息感到心烦。"
+    }
    ]
   },
   {
@@ -45229,6 +47253,12 @@
    "phonetic": "ʌpˈsteəz",
    "meanings": [
     "ad. 在楼上，到楼上"
+   ],
+   "sentences": [
+    {
+     "s": "The bedrooms are upstairs.",
+     "t": "卧室在楼上。"
+    }
    ]
   },
   {
@@ -45236,6 +47266,12 @@
    "phonetic": "ˈʌpwəd",
    "meanings": [
     "ad. 向上；往上"
+   ],
+   "sentences": [
+    {
+     "s": "The balloon floated upward.",
+     "t": "气球向上飘去。"
+    }
    ]
   },
   {
@@ -45243,6 +47279,12 @@
    "phonetic": "ˈɜːbən",
    "meanings": [
     "a. 城市的，都市的"
+   ],
+   "sentences": [
+    {
+     "s": "Urban life is busy and noisy.",
+     "t": "城市生活忙碌而嘈杂。"
+    }
    ]
   },
   {
@@ -45250,6 +47292,12 @@
    "phonetic": "ɜːdʒ",
    "meanings": [
     "v. 敦促，催促，力劝"
+   ],
+   "sentences": [
+    {
+     "s": "I urge you to see a doctor.",
+     "t": "我敦促你去看医生。"
+    }
    ]
   },
   {
@@ -45257,6 +47305,12 @@
    "phonetic": "ˈɜːdʒənt",
    "meanings": [
     "a. 紧急的，紧迫的"
+   ],
+   "sentences": [
+    {
+     "s": "This is an urgent matter.",
+     "t": "这是一件紧急的事。"
+    }
    ]
   },
   {
@@ -45264,6 +47318,12 @@
    "phonetic": "juː es ˈeɪ",
    "meanings": [
     "n. 美国（美利坚合众国）"
+   ],
+   "sentences": [
+    {
+     "s": "She is from the U.S.A.",
+     "t": "她来自美国。"
+    }
    ]
   },
   {
@@ -45271,6 +47331,12 @@
    "phonetic": "juːz",
    "meanings": [
     "n.& vt.利用,使用,应用"
+   ],
+   "sentences": [
+    {
+     "s": "May I use your phone?",
+     "t": "我可以使用你的电话吗？"
+    }
    ]
   },
   {
@@ -45278,6 +47344,12 @@
    "phonetic": "juzd",
    "meanings": [
     "a. 用过的;旧的;二手的"
+   ],
+   "sentences": [
+    {
+     "s": "I bought a used car.",
+     "t": "我买了一辆二手车。"
+    }
    ]
   },
   {
@@ -45285,6 +47357,12 @@
    "phonetic": "ˈjuːsfʊl",
    "meanings": [
     "a. 有用的，有益的"
+   ],
+   "sentences": [
+    {
+     "s": "This dictionary is very useful.",
+     "t": "这本词典非常有用。"
+    }
    ]
   },
   {
@@ -45292,6 +47370,12 @@
    "phonetic": "ˈjuːslɪs",
    "meanings": [
     "a. 无用的"
+   ],
+   "sentences": [
+    {
+     "s": "This old phone is useless.",
+     "t": "这部旧手机没用了。"
+    }
    ]
   },
   {
@@ -45299,6 +47383,12 @@
    "phonetic": "ˈjuːzə",
    "meanings": [
     "n. 使用者；用户"
+   ],
+   "sentences": [
+    {
+     "s": "The user must log in first.",
+     "t": "用户必须先登录。"
+    }
    ]
   },
   {
@@ -45306,6 +47396,12 @@
    "phonetic": "ˈjuːʒʊəl",
    "meanings": [
     "a. 通常的，平常的"
+   ],
+   "sentences": [
+    {
+     "s": "I'll take my usual route to work today.",
+     "t": "我今天会走平常的路线去上班。"
+    }
    ]
   },
   {
@@ -45313,6 +47409,12 @@
    "phonetic": "ˈjuːʒʊəlɪ",
    "meanings": [
     "ad. 通常，经常"
+   ],
+   "sentences": [
+    {
+     "s": "She usually walks her dog after dinner.",
+     "t": "她通常晚饭后遛狗。"
+    }
    ]
   },
   {
@@ -45320,6 +47422,12 @@
    "phonetic": "vəˈkeɪʃ(ə)n",
    "meanings": [
     "n. 假期，休假"
+   ],
+   "sentences": [
+    {
+     "s": "We're planning a vacation to the beach next month.",
+     "t": "我们计划下个月去海滩度假。"
+    }
    ]
   },
   {
@@ -45327,6 +47435,12 @@
    "phonetic": "ˈveɪkənt",
    "meanings": [
     "a. 空缺的，未被占用的"
+   ],
+   "sentences": [
+    {
+     "s": "The hotel has a vacant room on the third floor.",
+     "t": "酒店三楼有一间空房。"
+    }
    ]
   },
   {
@@ -45334,6 +47448,12 @@
    "phonetic": "veɪɡ",
    "meanings": [
     "a. 含糊的，紧迫的"
+   ],
+   "sentences": [
+    {
+     "s": "His answer was vague, so I asked again.",
+     "t": "他的回答含糊不清，所以我又问了一遍。"
+    }
    ]
   },
   {
@@ -45341,6 +47461,12 @@
    "phonetic": "veɪn",
    "meanings": [
     "n. 自负的，自视过高的，徒劳的，无效的"
+   ],
+   "sentences": [
+    {
+     "s": "All our efforts to save the tree were in vain.",
+     "t": "我们拯救那棵树的所有努力都徒劳了。"
+    }
    ]
   },
   {
@@ -45348,6 +47474,12 @@
    "phonetic": "ˈvælɪd",
    "meanings": [
     "a.有效的,合理的,有根据的"
+   ],
+   "sentences": [
+    {
+     "s": "Your ticket is valid for one month.",
+     "t": "你的票有效期为一个月。"
+    }
    ]
   },
   {
@@ -45355,6 +47487,12 @@
    "phonetic": "ˈvælɪ",
    "meanings": [
     "n. 山谷, 溪谷"
+   ],
+   "sentences": [
+    {
+     "s": "The river flows through a deep valley.",
+     "t": "河流穿过一个深谷。"
+    }
    ]
   },
   {
@@ -45362,6 +47500,12 @@
    "phonetic": "ˈvæljʊəb(ə)l",
    "meanings": [
     "a. 值钱的，贵重的"
+   ],
+   "sentences": [
+    {
+     "s": "This ring is very valuable to my family.",
+     "t": "这枚戒指对我家来说非常贵重。"
+    }
    ]
   },
   {
@@ -45369,6 +47513,12 @@
    "phonetic": "ˈvæljuː",
    "meanings": [
     "n. 价值，益处"
+   ],
+   "sentences": [
+    {
+     "s": "The value of this old painting has increased.",
+     "t": "这幅旧画的价值已经增加了。"
+    }
    ]
   },
   {
@@ -45376,6 +47526,12 @@
    "phonetic": "vəˈnɪlə",
    "meanings": [
     "n. 香草"
+   ],
+   "sentences": [
+    {
+     "s": "I'd like a vanilla ice cream, please.",
+     "t": "请给我一个香草冰淇淋。"
+    }
    ]
   },
   {
@@ -45383,6 +47539,12 @@
    "phonetic": "vəˈraɪətɪ",
    "meanings": [
     "n. 种种，种类"
+   ],
+   "sentences": [
+    {
+     "s": "The store sells a variety of fresh fruits.",
+     "t": "这家店出售各种新鲜水果。"
+    }
    ]
   },
   {
@@ -45390,6 +47552,12 @@
    "phonetic": "ˈveərɪəs",
    "meanings": [
     "a. 各种各样的，不同的"
+   ],
+   "sentences": [
+    {
+     "s": "We discussed various options for the trip.",
+     "t": "我们讨论了旅行的各种选择。"
+    }
    ]
   },
   {
@@ -45397,6 +47565,12 @@
    "phonetic": "vɑːz; (US) veɪs",
    "meanings": [
     "n. （花）瓶；瓶饰"
+   ],
+   "sentences": [
+    {
+     "s": "She put the flowers in a glass vase.",
+     "t": "她把花插在一个玻璃花瓶里。"
+    }
    ]
   },
   {
@@ -45404,6 +47578,12 @@
    "phonetic": "vɑːst; (US) væst",
    "meanings": [
     "a. 巨大的，广阔的"
+   ],
+   "sentences": [
+    {
+     "s": "The desert is a vast and empty place.",
+     "t": "沙漠是一片广阔而空旷的地方。"
+    }
    ]
   },
   {
@@ -45411,6 +47591,12 @@
    "phonetic": "",
    "meanings": [
     "n. 影碟光盘"
+   ],
+   "sentences": [
+    {
+     "s": "We watched a movie on an old VCD last night.",
+     "t": "昨晚我们用旧影碟光盘看了一部电影。"
+    }
    ]
   },
   {
@@ -45418,6 +47604,12 @@
    "phonetic": "viːl",
    "meanings": [
     "n. （食用）小牛肉"
+   ],
+   "sentences": [
+    {
+     "s": "The restaurant serves veal with mushrooms.",
+     "t": "这家餐厅提供蘑菇小牛肉。"
+    }
    ]
   },
   {
@@ -45425,6 +47617,12 @@
    "phonetic": "ˈvedʒɪtəb(ə)l",
    "meanings": [
     "n. 蔬菜"
+   ],
+   "sentences": [
+    {
+     "s": "Eat more vegetables to stay healthy.",
+     "t": "多吃蔬菜以保持健康。"
+    }
    ]
   },
   {
@@ -45432,6 +47630,12 @@
    "phonetic": "ˈviːɪk(ə)l; (US) ˈviːhɪkl",
    "meanings": [
     "n. 交通工具，车辆"
+   ],
+   "sentences": [
+    {
+     "s": "No vehicles are allowed in the park.",
+     "t": "公园内禁止车辆通行。"
+    }
    ]
   },
   {
@@ -45439,6 +47643,12 @@
    "phonetic": "ˈvɜːʃ(ə)n; (US) ˈvərʒn",
    "meanings": [
     "n. 变体，变种，改写本"
+   ],
+   "sentences": [
+    {
+     "s": "This is the latest version of the software.",
+     "t": "这是该软件的最新版本。"
+    }
    ]
   },
   {
@@ -45446,6 +47656,12 @@
    "phonetic": "ˈvɜːtɪk(ə)l",
    "meanings": [
     "a. 垂直的，纵向的"
+   ],
+   "sentences": [
+    {
+     "s": "Draw a vertical line down the center.",
+     "t": "在中间画一条垂直线。"
+    }
    ]
   },
   {
@@ -45453,6 +47669,12 @@
    "phonetic": "ˈverɪ",
    "meanings": [
     "vad. 很，非常"
+   ],
+   "sentences": [
+    {
+     "s": "I'm very happy to see you again.",
+     "t": "我很高兴再次见到你。"
+    }
    ]
   },
   {
@@ -45460,6 +47682,12 @@
    "phonetic": "vest",
    "meanings": [
     "n. 背心，内衣"
+   ],
+   "sentences": [
+    {
+     "s": "He wore a vest under his jacket.",
+     "t": "他在夹克里面穿了一件背心。"
+    }
    ]
   },
   {
@@ -45467,6 +47695,12 @@
    "phonetic": "ˈvaɪə",
    "meanings": [
     "prep. 经过（某地），通过"
+   ],
+   "sentences": [
+    {
+     "s": "We flew to Paris via London.",
+     "t": "我们经伦敦飞往巴黎。"
+    }
    ]
   },
   {
@@ -45474,6 +47708,12 @@
    "phonetic": "vaɪs",
    "meanings": [
     "n. 罪行，不道德行为"
+   ],
+   "sentences": [
+    {
+     "s": "Gambling is often considered a vice.",
+     "t": "赌博常被视为一种恶习。"
+    }
    ]
   },
   {
@@ -45481,6 +47721,12 @@
    "phonetic": "ˈvɪktɪm",
    "meanings": [
     "n. 受害者，牺牲品"
+   ],
+   "sentences": [
+    {
+     "s": "The victim was taken to the hospital.",
+     "t": "受害者被送往医院。"
+    }
    ]
   },
   {
@@ -45488,6 +47734,12 @@
    "phonetic": "ˈvɪktərɪ",
    "meanings": [
     "n. 胜利"
+   ],
+   "sentences": [
+    {
+     "s": "The team celebrated their victory last night.",
+     "t": "球队昨晚庆祝了他们的胜利。"
+    }
    ]
   },
   {
@@ -45495,6 +47747,12 @@
    "phonetic": "ˈvɪdɪəʊ",
    "meanings": [
     "n. 录像，视频"
+   ],
+   "sentences": [
+    {
+     "s": "She shared a funny video online.",
+     "t": "她在网上分享了一段有趣的视频。"
+    }
    ]
   },
   {
@@ -45502,6 +47760,12 @@
    "phonetic": "ˈvidiəʊfəʊn",
    "meanings": [
     "n. 可视电话"
+   ],
+   "sentences": [
+    {
+     "s": "A videophone lets you see the person you're talking to.",
+     "t": "可视电话让你能看到与你通话的人。"
+    }
    ]
   },
   {
@@ -45509,6 +47773,12 @@
    "phonetic": "vjuː",
    "meanings": [
     "n. 看法,见解;风景,景色"
+   ],
+   "sentences": [
+    {
+     "s": "The view from the hill is beautiful.",
+     "t": "从山上看到的景色很美。"
+    }
    ]
   },
   {
@@ -45516,6 +47786,12 @@
    "phonetic": "ˈvjuːə(r)",
    "meanings": [
     "n. 观看者"
+   ],
+   "sentences": [
+    {
+     "s": "The show attracted millions of viewers.",
+     "t": "这个节目吸引了数百万观众。"
+    }
    ]
   },
   {
@@ -45523,6 +47799,12 @@
    "phonetic": "ˈvɪlɪdʒ",
    "meanings": [
     "n. 村庄，乡村"
+   ],
+   "sentences": [
+    {
+     "s": "They live in a small village by the river.",
+     "t": "他们住在河边的一个小村庄里。"
+    }
    ]
   },
   {
@@ -45530,6 +47812,12 @@
    "phonetic": "ˈvilidʒə",
    "meanings": [
     "n. 村民"
+   ],
+   "sentences": [
+    {
+     "s": "The villagers gathered to watch the parade.",
+     "t": "村民们聚集起来观看游行。"
+    }
    ]
   },
   {
@@ -45537,6 +47825,12 @@
    "phonetic": "ˈvilidʒə",
    "meanings": [
     "n. 醋"
+   ],
+   "sentences": [
+    {
+     "s": "Add a little vinegar to the salad dressing.",
+     "t": "在沙拉酱里加一点醋。"
+    }
    ]
   },
   {
@@ -45544,6 +47838,12 @@
    "phonetic": "ˈvaɪəleɪt",
    "meanings": [
     "v. 违反（法律、协议等），侵犯"
+   ],
+   "sentences": [
+    {
+     "s": "You must not violate the traffic rules.",
+     "t": "你不得违反交通规则。"
+    }
    ]
   },
   {
@@ -45551,6 +47851,12 @@
    "phonetic": "ˈvaɪələns",
    "meanings": [
     "n. 暴力行为"
+   ],
+   "sentences": [
+    {
+     "s": "The film contains scenes of violence.",
+     "t": "这部电影包含暴力场景。"
+    }
    ]
   },
   {
@@ -45558,6 +47864,12 @@
    "phonetic": "ˈvaɪələnt",
    "meanings": [
     "a. 暴力的"
+   ],
+   "sentences": [
+    {
+     "s": "A violent storm hit the coast last night.",
+     "t": "昨晚一场猛烈的风暴袭击了海岸。"
+    }
    ]
   },
   {
@@ -45565,6 +47877,12 @@
    "phonetic": "vaɪəˈlɪn",
    "meanings": [
     "n. 小提琴"
+   ],
+   "sentences": [
+    {
+     "s": "She plays the violin in an orchestra.",
+     "t": "她在管弦乐队里拉小提琴。"
+    }
    ]
   },
   {
@@ -45572,6 +47890,12 @@
    "phonetic": "vaɪəˈlɪnɪst",
    "meanings": [
     "n. 提琴家，提琴手"
+   ],
+   "sentences": [
+    {
+     "s": "The violinist performed a beautiful solo.",
+     "t": "小提琴手演奏了一首优美的独奏曲。"
+    }
    ]
   },
   {
@@ -45579,6 +47903,12 @@
    "phonetic": "ˈvɜːtjuː",
    "meanings": [
     "n. 美德,正直的品行,德行"
+   ],
+   "sentences": [
+    {
+     "s": "Honesty is a great virtue.",
+     "t": "诚实是一种伟大的美德。"
+    }
    ]
   },
   {
@@ -45586,6 +47916,12 @@
    "phonetic": "ˈvaɪərəs",
    "meanings": [
     "n.病毒"
+   ],
+   "sentences": [
+    {
+     "s": "My computer caught a virus from an email.",
+     "t": "我的电脑从一封电子邮件感染了病毒。"
+    }
    ]
   },
   {
@@ -45593,6 +47929,12 @@
    "phonetic": "ˈviːzə",
    "meanings": [
     "n. 签证，背签"
+   ],
+   "sentences": [
+    {
+     "s": "I need to apply for a visa to visit China.",
+     "t": "我需要申请签证去中国。"
+    }
    ]
   },
   {
@@ -45600,6 +47942,12 @@
    "phonetic": "ˈviːzə",
    "meanings": [
     "n.& vt. 参观，访问，拜访"
+   ],
+   "sentences": [
+    {
+     "s": "We plan to visit our grandparents this weekend.",
+     "t": "我们计划这个周末去看望祖父母。"
+    }
    ]
   },
   {
@@ -45607,6 +47955,12 @@
    "phonetic": "ˈvɪzɪtə(r)",
    "meanings": [
     "n. 访问者，参观者"
+   ],
+   "sentences": [
+    {
+     "s": "The museum welcomes visitors from all over the world.",
+     "t": "博物馆欢迎来自世界各地的游客。"
+    }
    ]
   },
   {
@@ -45614,6 +47968,12 @@
    "phonetic": "ˈvɪʒjʊəl",
    "meanings": [
     "a. 视力的，视觉的"
+   ],
+   "sentences": [
+    {
+     "s": "The presentation included visual aids like charts.",
+     "t": "演示包括图表等视觉辅助工具。"
+    }
    ]
   },
   {
@@ -45621,6 +47981,12 @@
    "phonetic": "ˈvaɪt(ə)l",
    "meanings": [
     "a. 必不可少的，对…极重要的"
+   ],
+   "sentences": [
+    {
+     "s": "Water is vital for all living things.",
+     "t": "水对所有生物都至关重要。"
+    }
    ]
   },
   {
@@ -45628,6 +47994,12 @@
    "phonetic": "ˈvɪvɪd",
    "meanings": [
     "a. 生动，逼真的，鲜明的"
+   ],
+   "sentences": [
+    {
+     "s": "She has a vivid memory of her childhood.",
+     "t": "她对童年有着生动的记忆。"
+    }
    ]
   },
   {
@@ -45635,6 +48007,12 @@
    "phonetic": "vəˈkæbjʊlərɪ",
    "meanings": [
     "n. 词汇, 词汇表"
+   ],
+   "sentences": [
+    {
+     "s": "Reading helps improve your vocabulary.",
+     "t": "阅读有助于提高你的词汇量。"
+    }
    ]
   },
   {
@@ -45642,6 +48020,12 @@
    "phonetic": "vɔɪs",
    "meanings": [
     "n. 说话声; 语态"
+   ],
+   "sentences": [
+    {
+     "s": "She has a beautiful singing voice.",
+     "t": "她有一副美妙的歌喉。"
+    }
    ]
   },
   {
@@ -45649,6 +48033,12 @@
    "phonetic": "vɔlˈkeɪnəʊ",
    "meanings": [
     "n. 火山"
+   ],
+   "sentences": [
+    {
+     "s": "The volcano erupted after years of silence.",
+     "t": "火山在沉寂多年后喷发了。"
+    }
    ]
   },
   {
@@ -45656,6 +48046,12 @@
    "phonetic": "vɔlˈkeɪnəʊ",
    "meanings": [
     "n. 排球"
+   ],
+   "sentences": [
+    {
+     "s": "We play volleyball on the beach every summer.",
+     "t": "我们每年夏天在沙滩上打排球。"
+    }
    ]
   },
   {
@@ -45663,6 +48059,12 @@
    "phonetic": "ˈvɔləntərɪ",
    "meanings": [
     "a. 自愿的，主动的"
+   ],
+   "sentences": [
+    {
+     "s": "Her help was completely voluntary.",
+     "t": "她的帮助完全是自愿的。"
+    }
    ]
   },
   {
@@ -45670,6 +48072,12 @@
    "phonetic": "vɔlənˈtɪə(r)",
    "meanings": [
     "n./ v. 义工，自愿者，无偿做"
+   ],
+   "sentences": [
+    {
+     "s": "She works as a volunteer at the hospital.",
+     "t": "她在医院做志愿者。"
+    }
    ]
   },
   {
@@ -45677,6 +48085,12 @@
    "phonetic": "vəʊt",
    "meanings": [
     "vi. 选举，投票"
+   ],
+   "sentences": [
+    {
+     "s": "I will vote for the best candidate.",
+     "t": "我会投票给最好的候选人。"
+    }
    ]
   },
   {
@@ -45684,6 +48098,12 @@
    "phonetic": "ˈvɔɪɪdʒ",
    "meanings": [
     "n. 航行，旅行"
+   ],
+   "sentences": [
+    {
+     "s": "The voyage across the ocean took three weeks.",
+     "t": "横渡大洋的航行花了三周时间。"
+    }
    ]
   },
   {
@@ -45691,6 +48111,12 @@
    "phonetic": "ˈvɔɪɪdʒ",
    "meanings": [
     "v. 摇动；摆动"
+   ],
+   "sentences": [
+    {
+     "s": "The dog's tail began to wag happily.",
+     "t": "狗的尾巴开始高兴地摇摆。"
+    }
    ]
   },
   {
@@ -45698,6 +48124,12 @@
    "phonetic": "weɪdʒ",
    "meanings": [
     "n. 工资，工钱，报酬"
+   ],
+   "sentences": [
+    {
+     "s": "He earns a good wage at the factory.",
+     "t": "他在工厂挣得不错的工资。"
+    }
    ]
   },
   {
@@ -45705,6 +48137,12 @@
    "phonetic": "weɪst",
    "meanings": [
     "n. 腰，腰部，腰围"
+   ],
+   "sentences": [
+    {
+     "s": "She tied a belt around her waist.",
+     "t": "她在腰上系了一条腰带。"
+    }
    ]
   },
   {
@@ -45712,6 +48150,12 @@
    "phonetic": "weɪt",
    "meanings": [
     "vi. 等，等候"
+   ],
+   "sentences": [
+    {
+     "s": "Please wait here for a moment.",
+     "t": "请在这里等一会儿。"
+    }
    ]
   },
   {
@@ -45719,6 +48163,12 @@
    "phonetic": "ˈweɪtə(r)",
    "meanings": [
     "n. （餐厅）男服务员"
+   ],
+   "sentences": [
+    {
+     "s": "The waiter brought us the menu.",
+     "t": "服务员给我们拿来了菜单。"
+    }
    ]
   },
   {
@@ -45726,6 +48176,12 @@
    "phonetic": "ˈweɪtɪŋ- rʊm",
    "meanings": [
     "n.候诊室,候车室"
+   ],
+   "sentences": [
+    {
+     "s": "We sat in the waiting-room until the doctor called.",
+     "t": "我们坐在候诊室直到医生叫我们。"
+    }
    ]
   },
   {
@@ -45733,6 +48189,12 @@
    "phonetic": "tres",
    "meanings": [
     "n. 女服务员"
+   ],
+   "sentences": [
+    {
+     "s": "The waitress took our order with a smile.",
+     "t": "女服务员微笑着为我们点菜。"
+    }
    ]
   },
   {
@@ -45740,6 +48202,12 @@
    "phonetic": "weɪk",
    "meanings": [
     "v.醒来,叫醒"
+   ],
+   "sentences": [
+    {
+     "s": "I usually wake up at seven o'clock.",
+     "t": "我通常七点醒来。"
+    }
    ]
   },
   {
@@ -45747,6 +48215,12 @@
    "phonetic": "wɔːk",
    "meanings": [
     "n.& v. 步行；散步"
+   ],
+   "sentences": [
+    {
+     "s": "Let's take a walk after dinner.",
+     "t": "晚饭后我们去散步吧。"
+    }
    ]
   },
   {
@@ -45754,6 +48228,12 @@
    "phonetic": "ˈwɔːkmən",
    "meanings": [
     "n. 随身听"
+   ],
+   "sentences": [
+    {
+     "s": "He listened to music on his walkman.",
+     "t": "他用随身听听音乐。"
+    }
    ]
   },
   {
@@ -45761,6 +48241,12 @@
    "phonetic": "wɔːl",
    "meanings": [
     "n. 墙"
+   ],
+   "sentences": [
+    {
+     "s": "There is a picture on the wall.",
+     "t": "墙上有一幅画。"
+    }
    ]
   },
   {
@@ -45768,6 +48254,12 @@
    "phonetic": "ˈwɔlɪt",
    "meanings": [
     "n. (放钱,证件等的)皮夹"
+   ],
+   "sentences": [
+    {
+     "s": "I left my wallet at home.",
+     "t": "我把钱包忘在家里了。"
+    }
    ]
   },
   {
@@ -45775,6 +48267,12 @@
    "phonetic": "ˈwɔːlnʌt",
    "meanings": [
     "n. 核桃，胡桃"
+   ],
+   "sentences": [
+    {
+     "s": "She added some walnuts to the salad.",
+     "t": "她在沙拉里加了一些核桃。"
+    }
    ]
   },
   {
@@ -45782,6 +48280,12 @@
    "phonetic": "ˈwɔndə(r)",
    "meanings": [
     "vi.漫游,游荡,漫步,流浪"
+   ],
+   "sentences": [
+    {
+     "s": "We wandered around the old town all afternoon.",
+     "t": "我们整个下午都在老城区漫步。"
+    }
    ]
   },
   {
@@ -45789,6 +48293,12 @@
    "phonetic": "wɔnt; (US) wɔːnt",
    "meanings": [
     "vt. 想,想要,需要,必要"
+   ],
+   "sentences": [
+    {
+     "s": "I want a cup of coffee.",
+     "t": "我想要一杯咖啡。"
+    }
    ]
   },
   {
@@ -45796,6 +48306,12 @@
    "phonetic": "wɔː(r)",
    "meanings": [
     "n. 战争"
+   ],
+   "sentences": [
+    {
+     "s": "The war lasted for many years.",
+     "t": "战争持续了很多年。"
+    }
    ]
   },
   {
@@ -45803,6 +48319,12 @@
    "phonetic": "wɔːd",
    "meanings": [
     "n. 保卫,看护,病房,收容所"
+   ],
+   "sentences": [
+    {
+     "s": "The patient was moved to a private ward.",
+     "t": "病人被转移到了私人病房。"
+    }
    ]
   },
   {
@@ -45810,6 +48332,12 @@
    "phonetic": "ˈweəhaʊs",
    "meanings": [
     "n. 仓库，货栈"
+   ],
+   "sentences": [
+    {
+     "s": "The goods are stored in a warehouse.",
+     "t": "货物存放在仓库里。"
+    }
    ]
   },
   {
@@ -45817,6 +48345,12 @@
    "phonetic": "wɔːm",
    "meanings": [
     "a. 暖和的,温暖的;热情的"
+   ],
+   "sentences": [
+    {
+     "s": "It's warm and sunny today.",
+     "t": "今天温暖晴朗。"
+    }
    ]
   },
   {
@@ -45824,6 +48358,12 @@
    "phonetic": "wɔːm- hɑːt",
    "meanings": [
     "a. 热心的"
+   ],
+   "sentences": [
+    {
+     "s": "She is a warm-hearted person who helps everyone.",
+     "t": "她是个热心人，帮助每个人。"
+    }
    ]
   },
   {
@@ -45831,6 +48371,12 @@
    "phonetic": "wɔːmθ",
    "meanings": [
     "n. 暖和，温暖"
+   ],
+   "sentences": [
+    {
+     "s": "I felt the warmth of the fire.",
+     "t": "我感受到了火的温暖。"
+    }
    ]
   },
   {
@@ -45838,6 +48384,12 @@
    "phonetic": "ˈwɔːnɪŋ",
    "meanings": [
     "n. 警报"
+   ],
+   "sentences": [
+    {
+     "s": "The police gave a warning about the storm.",
+     "t": "警方发布了风暴警告。"
+    }
    ]
   },
   {
@@ -45845,6 +48397,12 @@
    "phonetic": "ˈwɔːnɪŋ",
    "meanings": [
     "n.洗(涤)冲洗,洗剂,泼溅,洗的衣服 v.洗(涤),冲洗,流过,弄湿"
+   ],
+   "sentences": [
+    {
+     "s": "I need to wash my hands before eating.",
+     "t": "吃饭前我需要洗手。"
+    }
    ]
   },
   {
@@ -45852,6 +48410,12 @@
    "phonetic": "ˈwɔʃɪŋ- məˈʃiːn",
    "meanings": [
     "n. 洗衣机【连字符】"
+   ],
+   "sentences": [
+    {
+     "s": "Our washing-machine broke down yesterday.",
+     "t": "我们的洗衣机昨天坏了。"
+    }
    ]
   },
   {
@@ -45859,6 +48423,12 @@
    "phonetic": "ˈwɔʃrʊm, ˈwɔʃruːm",
    "meanings": [
     "n. 盥洗室"
+   ],
+   "sentences": [
+    {
+     "s": "Excuse me, where is the washroom?",
+     "t": "打扰一下，洗手间在哪里？"
+    }
    ]
   },
   {
@@ -45866,6 +48436,12 @@
    "phonetic": "weɪst",
    "meanings": [
     "n.& vt. 浪费"
+   ],
+   "sentences": [
+    {
+     "s": "Don't waste water while brushing your teeth.",
+     "t": "刷牙时不要浪费水。"
+    }
    ]
   },
   {
@@ -45873,6 +48449,12 @@
    "phonetic": "wɔtʃ",
    "meanings": [
     "vt. 观看，注视；当心，注意 n. 手表，表"
+   ],
+   "sentences": [
+    {
+     "s": "We watched a movie last night.",
+     "t": "我们昨晚看了一部电影。"
+    }
    ]
   },
   {
@@ -45880,6 +48462,12 @@
    "phonetic": "ˈwɔːtə(r)",
    "meanings": [
     "n. 水v. 浇水"
+   ],
+   "sentences": [
+    {
+     "s": "Please give me a glass of water.",
+     "t": "请给我一杯水。"
+    }
    ]
   },
   {
@@ -45887,6 +48475,12 @@
    "phonetic": "ˈwɔːtəmelən",
    "meanings": [
     "n. 西瓜"
+   ],
+   "sentences": [
+    {
+     "s": "We ate watermelon at the picnic.",
+     "t": "我们在野餐时吃了西瓜。"
+    }
    ]
   },
   {
@@ -45894,6 +48488,12 @@
    "phonetic": "weɪv",
    "meanings": [
     "n. （热、光、声等的）波，波浪 v. 挥手，挥动，波动"
+   ],
+   "sentences": [
+    {
+     "s": "She waved goodbye to her friends.",
+     "t": "她向朋友们挥手告别。"
+    }
    ]
   },
   {
@@ -45901,6 +48501,12 @@
    "phonetic": "wæks",
    "meanings": [
     "n. 蜡"
+   ],
+   "sentences": [
+    {
+     "s": "The candle is made of wax.",
+     "t": "蜡烛是由蜡制成的。"
+    }
    ]
   },
   {
@@ -45908,6 +48514,12 @@
    "phonetic": "weɪ",
    "meanings": [
     "n. 路，路线；方式，手段"
+   ],
+   "sentences": [
+    {
+     "s": "Can you show me the way to the station?",
+     "t": "你能告诉我去车站的路吗？"
+    }
    ]
   },
   {
@@ -45915,6 +48527,12 @@
    "phonetic": "weɪ",
    "meanings": [
     "a. 路边的"
+   ],
+   "sentences": [
+    {
+     "s": "We stopped at a wayside inn for lunch.",
+     "t": "我们在路边的小旅馆停下来吃午饭。"
+    }
    ]
   },
   {
@@ -45922,6 +48540,12 @@
    "phonetic": "wiː, wɪ",
    "meanings": [
     "pron. 我们"
+   ],
+   "sentences": [
+    {
+     "s": "We are going to the park.",
+     "t": "我们要去公园。"
+    }
    ]
   },
   {
@@ -45929,6 +48553,12 @@
    "phonetic": "web",
    "meanings": [
     "n. 网，网状物"
+   ],
+   "sentences": [
+    {
+     "s": "The spider spun a web in the corner.",
+     "t": "蜘蛛在角落里结了一张网。"
+    }
    ]
   },
   {
@@ -45936,6 +48566,12 @@
    "phonetic": "websaɪt",
    "meanings": [
     "n. 网络"
+   ],
+   "sentences": [
+    {
+     "s": "You can find more information on our website.",
+     "t": "你可以在我们的网站上找到更多信息。"
+    }
    ]
   },
   {
@@ -45943,6 +48579,12 @@
    "phonetic": "wiːk",
    "meanings": [
     "a. 差的，弱的，淡的"
+   ],
+   "sentences": [
+    {
+     "s": "He felt weak after the long illness.",
+     "t": "久病之后他感到虚弱。"
+    }
    ]
   },
   {
@@ -45950,6 +48592,12 @@
    "phonetic": "ˈwiːknɪs",
    "meanings": [
     "n. 软弱"
+   ],
+   "sentences": [
+    {
+     "s": "Everyone has a weakness for something.",
+     "t": "每个人都会对某事物有弱点。"
+    }
    ]
   },
   {
@@ -45957,6 +48605,12 @@
    "phonetic": "welθ",
    "meanings": [
     "n. 财产，财富"
+   ],
+   "sentences": [
+    {
+     "s": "He used his wealth to help others.",
+     "t": "他用他的财富帮助别人。"
+    }
    ]
   },
   {
@@ -45964,6 +48618,12 @@
    "phonetic": "ˈwelθɪ",
    "meanings": [
     "a. 富的"
+   ],
+   "sentences": [
+    {
+     "s": "She comes from a wealthy family.",
+     "t": "她来自一个富裕的家庭。"
+    }
    ]
   },
   {
@@ -45971,6 +48631,12 @@
    "phonetic": "weə(r)",
    "meanings": [
     "v. 穿，戴 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "She wears glasses every day.",
+     "t": "她每天都戴眼镜。"
+    }
    ]
   },
   {
@@ -45978,6 +48644,12 @@
    "phonetic": "weə(r)",
    "meanings": [
     "n. 天气"
+   ],
+   "sentences": [
+    {
+     "s": "The weather is nice today.",
+     "t": "今天天气很好。"
+    }
    ]
   },
   {
@@ -45985,6 +48657,12 @@
    "phonetic": "ˈweath·er·man",
    "meanings": [
     "n.气象员,预报天气的人"
+   ],
+   "sentences": [
+    {
+     "s": "The weatherman said it will rain tomorrow.",
+     "t": "气象员说明天会下雨。"
+    }
    ]
   },
   {
@@ -45992,6 +48670,12 @@
    "phonetic": "ˈwedɪŋ",
    "meanings": [
     "n. 婚礼,结婚"
+   ],
+   "sentences": [
+    {
+     "s": "They had a beautiful wedding in the garden.",
+     "t": "他们在花园里举行了一场美丽的婚礼。"
+    }
    ]
   },
   {
@@ -45999,6 +48683,12 @@
    "phonetic": "ˈwenzdeɪ",
    "meanings": [
     "n. 星期三"
+   ],
+   "sentences": [
+    {
+     "s": "We have a meeting on Wednesday.",
+     "t": "我们星期三有一个会议。"
+    }
    ]
   },
   {
@@ -46006,6 +48696,12 @@
    "phonetic": "wiːd",
    "meanings": [
     "n. 杂草，野草"
+   ],
+   "sentences": [
+    {
+     "s": "The garden is full of weeds.",
+     "t": "花园里长满了杂草。"
+    }
    ]
   },
   {
@@ -46013,6 +48709,12 @@
    "phonetic": "wiːk",
    "meanings": [
     "n. 星期，周"
+   ],
+   "sentences": [
+    {
+     "s": "I'll see you next week.",
+     "t": "下周见。"
+    }
    ]
   },
   {
@@ -46020,6 +48722,12 @@
    "phonetic": "ˈwiːkdeɪ",
    "meanings": [
     "n. 平日"
+   ],
+   "sentences": [
+    {
+     "s": "I usually get up early on weekdays.",
+     "t": "平日我通常早起。"
+    }
    ]
   },
   {
@@ -46027,6 +48735,12 @@
    "phonetic": "wiːkˈend, ˈwiːkend",
    "meanings": [
     "n. 周末"
+   ],
+   "sentences": [
+    {
+     "s": "We're going hiking this weekend.",
+     "t": "这个周末我们要去远足。"
+    }
    ]
   },
   {
@@ -46034,6 +48748,12 @@
    "phonetic": "ˈwiːklɪ",
    "meanings": [
     "a. 每周的"
+   ],
+   "sentences": [
+    {
+     "s": "She writes a weekly blog post.",
+     "t": "她每周写一篇博客文章。"
+    }
    ]
   },
   {
@@ -46041,6 +48761,12 @@
    "phonetic": "wiːp",
    "meanings": [
     "v. 哭泣，流泪"
+   ],
+   "sentences": [
+    {
+     "s": "She began to weep when she heard the news.",
+     "t": "她听到这个消息时开始哭泣。"
+    }
    ]
   },
   {
@@ -46048,6 +48774,12 @@
    "phonetic": "weɪ",
    "meanings": [
     "vt. 称…的重量，重（若干）"
+   ],
+   "sentences": [
+    {
+     "s": "Could you weigh this package for me?",
+     "t": "你能帮我称一下这个包裹吗？"
+    }
    ]
   },
   {
@@ -46055,6 +48787,12 @@
    "phonetic": "weɪt",
    "meanings": [
     "n. 重，重量"
+   ],
+   "sentences": [
+    {
+     "s": "I'm trying to lose weight.",
+     "t": "我正在努力减肥。"
+    }
    ]
   },
   {
@@ -46062,6 +48800,12 @@
    "phonetic": "ˈwelkəm",
    "meanings": [
     "int.n. & v.欢迎 a. 受欢迎的"
+   ],
+   "sentences": [
+    {
+     "s": "Welcome to our home!",
+     "t": "欢迎来我们家！"
+    }
    ]
   },
   {
@@ -46069,6 +48813,12 @@
    "phonetic": "ˈwelfeə(r)",
    "meanings": [
     "n. 幸福，福利"
+   ],
+   "sentences": [
+    {
+     "s": "The government should care about the welfare of its citizens.",
+     "t": "政府应该关心公民的福利。"
+    }
    ]
   },
   {
@@ -46076,6 +48826,12 @@
    "phonetic": "wel",
    "meanings": [
     "(better, best) ad. 好,令人满意地,完全地 a.好的,,健康的int. 表示惊讶同意或犹豫等,亦用于接话语;好吧,那么,哎呀 n. 井"
+   ],
+   "sentences": [
+    {
+     "s": "She sings very well.",
+     "t": "她唱得很好。"
+    }
    ]
   },
   {
@@ -46083,6 +48839,12 @@
    "phonetic": "wel- nəʊn",
    "meanings": [
     "a.出名,众所周知的"
+   ],
+   "sentences": [
+    {
+     "s": "He is a well-known actor.",
+     "t": "他是一位著名的演员。"
+    }
    ]
   },
   {
@@ -46090,6 +48852,12 @@
    "phonetic": "west",
    "meanings": [
     "a. (在)西；向西,从西来的 ad. 在西方,向西方 n.西部；西方"
+   ],
+   "sentences": [
+    {
+     "s": "The sun sets in the west.",
+     "t": "太阳在西方落下。"
+    }
    ]
   },
   {
@@ -46097,6 +48865,12 @@
    "phonetic": "ˈwest(ə)n",
    "meanings": [
     "a. 西方的，西部的"
+   ],
+   "sentences": [
+    {
+     "s": "I like western movies.",
+     "t": "我喜欢西部电影。"
+    }
    ]
   },
   {
@@ -46104,6 +48878,12 @@
    "phonetic": "ˈwestənə",
    "meanings": [
     "n. 西方人"
+   ],
+   "sentences": [
+    {
+     "s": "As a westerner, he found the customs strange.",
+     "t": "作为西方人，他觉得这些习俗很奇怪。"
+    }
    ]
   },
   {
@@ -46111,6 +48891,12 @@
    "phonetic": "ˈwestwədz",
    "meanings": [
     "ad. 向西"
+   ],
+   "sentences": [
+    {
+     "s": "The birds flew westwards.",
+     "t": "鸟儿向西飞去。"
+    }
    ]
   },
   {
@@ -46118,6 +48904,12 @@
    "phonetic": "wet",
    "meanings": [
     "a. 湿的,潮的,多雨的"
+   ],
+   "sentences": [
+    {
+     "s": "My shoes are wet from the rain.",
+     "t": "我的鞋子被雨淋湿了。"
+    }
    ]
   },
   {
@@ -46125,6 +48917,12 @@
    "phonetic": "weɪl; (US) hweɪl",
    "meanings": [
     "n. 鲸"
+   ],
+   "sentences": [
+    {
+     "s": "We saw a whale in the ocean.",
+     "t": "我们在海洋里看到了一头鲸鱼。"
+    }
    ]
   },
   {
@@ -46132,6 +48930,12 @@
    "phonetic": "wɔt; (US) hwɑt",
    "meanings": [
     "pron. 什么,怎么样 a. 多么，何等；什么"
+   ],
+   "sentences": [
+    {
+     "s": "What is your name?",
+     "t": "你叫什么名字？"
+    }
    ]
   },
   {
@@ -46139,6 +48943,12 @@
    "phonetic": "wɔtˈevə(r)",
    "meanings": [
     "conj. & pron.无论什么，不管什么"
+   ],
+   "sentences": [
+    {
+     "s": "You can order whatever you like.",
+     "t": "你可以点任何你喜欢的东西。"
+    }
    ]
   },
   {
@@ -46146,6 +48956,12 @@
    "phonetic": "wiːt; (US) hwiːt",
    "meanings": [
     "n. 小麦"
+   ],
+   "sentences": [
+    {
+     "s": "The farmer grows wheat in his field.",
+     "t": "农民在他的田里种小麦。"
+    }
    ]
   },
   {
@@ -46153,6 +48969,12 @@
    "phonetic": "wiːl; (US) hwiːl",
    "meanings": [
     "n. 轮，机轮"
+   ],
+   "sentences": [
+    {
+     "s": "The wheel of the car was broken.",
+     "t": "汽车的轮子坏了。"
+    }
    ]
   },
   {
@@ -46160,6 +48982,12 @@
    "phonetic": "wen",
    "meanings": [
     "conj. 当…的时候 ad. 什么时候，何时"
+   ],
+   "sentences": [
+    {
+     "s": "When did you arrive?",
+     "t": "你什么时候到达的？"
+    }
    ]
   },
   {
@@ -46167,6 +48995,12 @@
    "phonetic": "wenˈevə(r)",
    "meanings": [
     "conj. 每当，无论何时"
+   ],
+   "sentences": [
+    {
+     "s": "Call me whenever you need help.",
+     "t": "每当你需要帮助时，随时打电话给我。"
+    }
    ]
   },
   {
@@ -46174,6 +49008,12 @@
    "phonetic": "weə(r); (US) hweər",
    "meanings": [
     "ad. 在哪里；往哪里"
+   ],
+   "sentences": [
+    {
+     "s": "Where do you live?",
+     "t": "你住在哪里？"
+    }
    ]
   },
   {
@@ -46181,6 +49021,12 @@
    "phonetic": "weərˈevə(r)",
    "meanings": [
     "conj. 无论在哪里"
+   ],
+   "sentences": [
+    {
+     "s": "You can sit wherever you like.",
+     "t": "你可以坐在任何你喜欢的地方。"
+    }
    ]
   },
   {
@@ -46188,6 +49034,12 @@
    "phonetic": "ˈweðə(r); (US) ˈhweðər",
    "meanings": [
     "conj. 是否"
+   ],
+   "sentences": [
+    {
+     "s": "I don't know whether he will come.",
+     "t": "我不知道他是否会来。"
+    }
    ]
   },
   {
@@ -46195,6 +49047,12 @@
    "phonetic": "wɪtʃ; (US) hwɪtʃ",
    "meanings": [
     "pron. 那(哪)一个；那(哪)一些 a.这(哪)个；这(哪)些；无论哪个(些)"
+   ],
+   "sentences": [
+    {
+     "s": "Which book do you want?",
+     "t": "你想要哪本书？"
+    }
    ]
   },
   {
@@ -46202,6 +49060,12 @@
    "phonetic": "wɪtʃˈevə(r)",
    "meanings": [
     "pron. 无论哪个;无论哪些"
+   ],
+   "sentences": [
+    {
+     "s": "Choose whichever you like.",
+     "t": "选择你喜欢的任何一个。"
+    }
    ]
   },
   {
@@ -46209,6 +49073,12 @@
    "phonetic": "waɪl; (US) hwaɪl",
    "meanings": [
     "conj.在…的时候,和…同时 n. 一会儿，一段时间"
+   ],
+   "sentences": [
+    {
+     "s": "I read a book while she cooked dinner.",
+     "t": "她做晚饭的时候我读了一本书。"
+    }
    ]
   },
   {
@@ -46216,6 +49086,12 @@
    "phonetic": "ˈwɪspə(r)",
    "meanings": [
     "v. 低语，私下说"
+   ],
+   "sentences": [
+    {
+     "s": "She whispered a secret in my ear.",
+     "t": "她在我耳边低声说了一个秘密。"
+    }
    ]
   },
   {
@@ -46223,6 +49099,12 @@
    "phonetic": "waɪt; (US) hwaɪt",
    "meanings": [
     "n. 口哨，口哨声"
+   ],
+   "sentences": [
+    {
+     "s": "The referee blew his whistle.",
+     "t": "裁判吹响了他的口哨。"
+    }
    ]
   },
   {
@@ -46230,6 +49112,12 @@
    "phonetic": "waɪt; (US) hwaɪt",
    "meanings": [
     "a. 白色的 n. 白色"
+   ],
+   "sentences": [
+    {
+     "s": "She wore a white dress.",
+     "t": "她穿了一条白色的裙子。"
+    }
    ]
   },
   {
@@ -46237,6 +49125,12 @@
    "phonetic": "huː",
    "meanings": [
     "pron. 谁"
+   ],
+   "sentences": [
+    {
+     "s": "Who is that man?",
+     "t": "那个男人是谁？"
+    }
    ]
   },
   {
@@ -46244,6 +49138,12 @@
    "phonetic": "həʊl",
    "meanings": [
     "a. 整个的"
+   ],
+   "sentences": [
+    {
+     "s": "I ate the whole cake.",
+     "t": "我吃了整个蛋糕。"
+    }
    ]
   },
   {
@@ -46251,6 +49151,12 @@
    "phonetic": "huːm",
    "meanings": [
     "pron. (who的宾格 )"
+   ],
+   "sentences": [
+    {
+     "s": "To whom did you speak?",
+     "t": "你和谁说话了？"
+    }
    ]
   },
   {
@@ -46258,6 +49164,12 @@
    "phonetic": "huːz",
    "meanings": [
     "pron. 谁的"
+   ],
+   "sentences": [
+    {
+     "s": "Whose bag is this?",
+     "t": "这是谁的包？"
+    }
    ]
   },
   {
@@ -46265,6 +49177,12 @@
    "phonetic": "waɪ; (US) hwaɪ",
    "meanings": [
     "ad./ int. 为什么, 你难道不知道（表示反驳、不耐烦等）"
+   ],
+   "sentences": [
+    {
+     "s": "Why are you late?",
+     "t": "你为什么迟到？"
+    }
    ]
   },
   {
@@ -46272,6 +49190,12 @@
    "phonetic": "weə(r); (US) hweər",
    "meanings": [
     "a. 宽阔的"
+   ],
+   "sentences": [
+    {
+     "s": "The river is very wide here.",
+     "t": "这里的河很宽。"
+    }
    ]
   },
   {
@@ -46279,6 +49203,12 @@
    "phonetic": "ˈwaɪdspred, -ˈspred",
    "meanings": [
     "a.分布广的,普遍的"
+   ],
+   "sentences": [
+    {
+     "s": "The disease is widespread in that area.",
+     "t": "这种疾病在那个地区很普遍。"
+    }
    ]
   },
   {
@@ -46286,6 +49216,12 @@
    "phonetic": "waɪf",
    "meanings": [
     "n. 妻子"
+   ],
+   "sentences": [
+    {
+     "s": "My wife is a teacher.",
+     "t": "我的妻子是一名教师。"
+    }
    ]
   },
   {
@@ -46293,6 +49229,12 @@
    "phonetic": "waɪld",
    "meanings": [
     "a. 未开发的，荒凉的；野生的，野的"
+   ],
+   "sentences": [
+    {
+     "s": "We saw wild animals in the forest.",
+     "t": "我们在森林里看到了野生动物。"
+    }
    ]
   },
   {
@@ -46300,6 +49242,12 @@
    "phonetic": "ˈwaɪldlaɪf",
    "meanings": [
     "n. 野生动物"
+   ],
+   "sentences": [
+    {
+     "s": "We should protect wildlife.",
+     "t": "我们应该保护野生动物。"
+    }
    ]
   },
   {
@@ -46307,6 +49255,12 @@
    "phonetic": "wɪl",
    "meanings": [
     "n. 意志, 遗嘱"
+   ],
+   "sentences": [
+    {
+     "s": "He has a strong will.",
+     "t": "他有坚强的意志。"
+    }
    ]
   },
   {
@@ -46314,6 +49268,12 @@
    "phonetic": "ˈwɪlɪŋ",
    "meanings": [
     "a. 乐意的； 愿意的"
+   ],
+   "sentences": [
+    {
+     "s": "Are you willing to help me?",
+     "t": "你愿意帮我吗？"
+    }
    ]
   },
   {
@@ -46321,6 +49281,12 @@
    "phonetic": "ˈwiliŋli",
    "meanings": [
     "ad. 乐意地"
+   ],
+   "sentences": [
+    {
+     "s": "She willingly agreed to help.",
+     "t": "她乐意地同意帮忙。"
+    }
    ]
   },
   {
@@ -46328,6 +49294,12 @@
    "phonetic": "ˈwiliŋnis",
    "meanings": [
     "n. 意愿； 愿望"
+   ],
+   "sentences": [
+    {
+     "s": "His willingness to learn impressed us.",
+     "t": "他学习的意愿给我们留下了深刻印象。"
+    }
    ]
   },
   {
@@ -46335,6 +49307,12 @@
    "phonetic": "wɪn",
    "meanings": [
     "n. 获胜，赢得 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "I hope our team will win the game.",
+     "t": "我希望我们队能赢得比赛。"
+    }
    ]
   },
   {
@@ -46342,6 +49320,12 @@
    "phonetic": "wɪnd",
    "meanings": [
     "n. 风 "
+   ],
+   "sentences": [
+    {
+     "s": "The wind is blowing hard.",
+     "t": "风刮得很大。"
+    }
    ]
   },
   {
@@ -46349,6 +49333,12 @@
    "phonetic": "wɪnd",
    "meanings": [
     "vt. 缠，连带；蜿蜒，弯曲 【一般现在 过去式 过去分词】"
+   ],
+   "sentences": [
+    {
+     "s": "She wound the string around the stick.",
+     "t": "她把绳子缠在棍子上。"
+    }
    ]
   },
   {
@@ -46356,6 +49346,12 @@
    "phonetic": "ˈwind,breikә",
    "meanings": [
     "n.风衣,防风(皮)夹克"
+   ],
+   "sentences": [
+    {
+     "s": "He wore a blue windbreaker on the windy day.",
+     "t": "他在大风天穿了一件蓝色风衣。"
+    }
    ]
   },
   {
@@ -46363,6 +49359,12 @@
    "phonetic": "ˈwɪndəʊ",
    "meanings": [
     "n. 窗户；计算机的窗"
+   ],
+   "sentences": [
+    {
+     "s": "Please open the window to let in some fresh air.",
+     "t": "请打开窗户，让新鲜空气进来。"
+    }
    ]
   },
   {
@@ -46370,6 +49372,12 @@
    "phonetic": "ˈwɪndɪ",
    "meanings": [
     "a. 有风的，多风的"
+   ],
+   "sentences": [
+    {
+     "s": "It's very windy today, so hold onto your hat.",
+     "t": "今天风很大，所以抓住你的帽子。"
+    }
    ]
   },
   {
@@ -46377,6 +49385,12 @@
    "phonetic": "waɪn",
    "meanings": [
     "n. 酒"
+   ],
+   "sentences": [
+    {
+     "s": "They shared a bottle of red wine at dinner.",
+     "t": "他们在晚餐时分享了一瓶红葡萄酒。"
+    }
    ]
   },
   {
@@ -46384,6 +49398,12 @@
    "phonetic": "wɪŋ",
    "meanings": [
     "n. 机翼，翅膀"
+   ],
+   "sentences": [
+    {
+     "s": "The bird hurt its wing and couldn't fly.",
+     "t": "那只鸟伤了翅膀，飞不起来了。"
+    }
    ]
   },
   {
@@ -46391,6 +49411,12 @@
    "phonetic": "ˈwɪnə(r)",
    "meanings": [
     "n. 获胜者"
+   ],
+   "sentences": [
+    {
+     "s": "She was the winner of the singing competition.",
+     "t": "她是歌唱比赛的获胜者。"
+    }
    ]
   },
   {
@@ -46398,6 +49424,12 @@
    "phonetic": "ˈwɪntə(r)",
    "meanings": [
     "n. 冬天，冬季"
+   ],
+   "sentences": [
+    {
+     "s": "We often go skiing in winter.",
+     "t": "我们冬天经常去滑雪。"
+    }
    ]
   },
   {
@@ -46405,6 +49437,12 @@
    "phonetic": "waɪp",
    "meanings": [
     "v. 擦；擦净；擦干"
+   ],
+   "sentences": [
+    {
+     "s": "Please wipe the table after dinner.",
+     "t": "晚饭后请擦一下桌子。"
+    }
    ]
   },
   {
@@ -46412,6 +49450,12 @@
    "phonetic": "ˈwaɪə(r)",
    "meanings": [
     "n. 电线"
+   ],
+   "sentences": [
+    {
+     "s": "Be careful not to touch that live wire.",
+     "t": "小心不要碰那根带电的电线。"
+    }
    ]
   },
   {
@@ -46419,6 +49463,12 @@
    "phonetic": "ˈwɪzdəm",
    "meanings": [
     "n. 智慧"
+   ],
+   "sentences": [
+    {
+     "s": "With age comes wisdom.",
+     "t": "智慧随着年龄增长。"
+    }
    ]
   },
   {
@@ -46426,6 +49476,12 @@
    "phonetic": "waɪz",
    "meanings": [
     "a. 聪明,英明的,有见识的"
+   ],
+   "sentences": [
+    {
+     "s": "It was a wise decision to save money early.",
+     "t": "早点存钱是个明智的决定。"
+    }
    ]
   },
   {
@@ -46433,6 +49489,12 @@
    "phonetic": "wɪʃ",
    "meanings": [
     "n. 愿望，祝愿 vt. 希望，想要，祝愿"
+   ],
+   "sentences": [
+    {
+     "s": "I wish you good luck in your exam.",
+     "t": "我祝你考试好运。"
+    }
    ]
   },
   {
@@ -46440,6 +49502,12 @@
    "phonetic": "wɪʃ",
    "meanings": [
     "prep.关于,带有,以,和,用,有"
+   ],
+   "sentences": [
+    {
+     "s": "She went to the movies with her friends.",
+     "t": "她和朋友们一起去看电影了。"
+    }
    ]
   },
   {
@@ -46447,6 +49515,12 @@
    "phonetic": "wɪðˈdrɔː",
    "meanings": [
     "v. 撤回，撤离"
+   ],
+   "sentences": [
+    {
+     "s": "He decided to withdraw from the race due to injury.",
+     "t": "由于受伤，他决定退出比赛。"
+    }
    ]
   },
   {
@@ -46454,6 +49528,12 @@
    "phonetic": "wɪˈðɪn",
    "meanings": [
     "prep. 在……里面"
+   ],
+   "sentences": [
+    {
+     "s": "Please reply within three days.",
+     "t": "请在三天内回复。"
+    }
    ]
   },
   {
@@ -46461,6 +49541,12 @@
    "phonetic": "wɪˈðaʊt",
    "meanings": [
     "prep. 没有"
+   ],
+   "sentences": [
+    {
+     "s": "I can't start my day without coffee.",
+     "t": "没有咖啡我无法开始新的一天。"
+    }
    ]
   },
   {
@@ -46468,6 +49554,12 @@
    "phonetic": "ˈwɪtnɪs",
    "meanings": [
     "v./ n. 目击者，见证人"
+   ],
+   "sentences": [
+    {
+     "s": "She was a witness to the accident.",
+     "t": "她是那起事故的目击者。"
+    }
    ]
   },
   {
@@ -46475,6 +49567,12 @@
    "phonetic": "wʊlf",
    "meanings": [
     "n. 狼【单数 复数】"
+   ],
+   "sentences": [
+    {
+     "s": "The wolf howled at the moon.",
+     "t": "狼对着月亮嚎叫。"
+    }
    ]
   },
   {
@@ -46482,6 +49580,12 @@
    "phonetic": "ˈwʊmən",
    "meanings": [
     "n.妇女女人【单数 复数】"
+   ],
+   "sentences": [
+    {
+     "s": "The woman next door is a doctor.",
+     "t": "隔壁的女人是一名医生。"
+    }
    ]
   },
   {
@@ -46489,6 +49593,12 @@
    "phonetic": "ˈwʌndə(r)",
    "meanings": [
     "v. 对…疑惑，感到惊奇,想知道 n. 惊讶,惊叹;奇迹"
+   ],
+   "sentences": [
+    {
+     "s": "I wonder if it will rain tomorrow.",
+     "t": "我想知道明天是否会下雨。"
+    }
    ]
   },
   {
@@ -46496,6 +49606,12 @@
    "phonetic": "ˈwʌndəfʊl",
    "meanings": [
     "a. 美妙的，精彩的；了不起的；太好了"
+   ],
+   "sentences": [
+    {
+     "s": "We had a wonderful time at the beach.",
+     "t": "我们在海滩度过了美好的时光。"
+    }
    ]
   },
   {
@@ -46503,6 +49619,12 @@
    "phonetic": "ˈwʌndəfʊl",
    "meanings": [
     "n.木头,木材,(复)树木,森林"
+   ],
+   "sentences": [
+    {
+     "s": "The table is made of wood.",
+     "t": "这张桌子是木头做的。"
+    }
    ]
   },
   {
@@ -46510,6 +49632,12 @@
    "phonetic": "ˈwʊd(ə)n",
    "meanings": [
     "a. 木制的"
+   ],
+   "sentences": [
+    {
+     "s": "She sat on a wooden chair.",
+     "t": "她坐在一把木椅上。"
+    }
    ]
   },
   {
@@ -46517,6 +49645,12 @@
    "phonetic": "wʊl",
    "meanings": [
     "l n. 羊毛，羊绒"
+   ],
+   "sentences": [
+    {
+     "s": "This sweater is made of wool.",
+     "t": "这件毛衣是羊毛做的。"
+    }
    ]
   },
   {
@@ -46524,6 +49658,12 @@
    "phonetic": "ˈwulin",
    "meanings": [
     "a. 羊毛的，羊毛制的"
+   ],
+   "sentences": [
+    {
+     "s": "He wore a woollen hat to keep warm.",
+     "t": "他戴了一顶羊毛帽子保暖。"
+    }
    ]
   },
   {
@@ -46531,6 +49671,12 @@
    "phonetic": "wɜːd",
    "meanings": [
     "n. 词，单词；话"
+   ],
+   "sentences": [
+    {
+     "s": "I don't understand this word.",
+     "t": "我不懂这个单词。"
+    }
    ]
   },
   {
@@ -46538,6 +49684,12 @@
    "phonetic": "wɜːk",
    "meanings": [
     "n. 工作,劳动,事情 vi. 工作;(机器、器官等)运转,活动"
+   ],
+   "sentences": [
+    {
+     "s": "I have a lot of work to do today.",
+     "t": "我今天有很多工作要做。"
+    }
    ]
   },
   {
@@ -46545,6 +49697,12 @@
    "phonetic": "ˈwə:kdei",
    "meanings": [
     "n. 工作日"
+   ],
+   "sentences": [
+    {
+     "s": "My workday starts at nine.",
+     "t": "我的工作日从九点开始。"
+    }
    ]
   },
   {
@@ -46552,6 +49710,12 @@
    "phonetic": "ˈwɜːkə(r)",
    "meanings": [
     "n. 工人；工作者"
+   ],
+   "sentences": [
+    {
+     "s": "The worker fixed the pipe quickly.",
+     "t": "工人很快修好了管道。"
+    }
    ]
   },
   {
@@ -46559,6 +49723,12 @@
    "phonetic": "ˈwə:kfɔ:s",
    "meanings": [
     "n. 劳动力"
+   ],
+   "sentences": [
+    {
+     "s": "The company has a workforce of 500.",
+     "t": "这家公司有500名劳动力。"
+    }
    ]
   },
   {
@@ -46566,6 +49736,12 @@
    "phonetic": "ˈwə:kfɔ:s",
    "meanings": [
     "n. 同事；工友"
+   ],
+   "sentences": [
+    {
+     "s": "My workmate helped me with the report.",
+     "t": "我的同事帮我完成了报告。"
+    }
    ]
   },
   {
@@ -46573,6 +49749,12 @@
    "phonetic": "wɜːkpleɪs",
    "meanings": [
     "n.工作场所，车间"
+   ],
+   "sentences": [
+    {
+     "s": "Safety is important in the workplace.",
+     "t": "在工作场所，安全很重要。"
+    }
    ]
   },
   {
@@ -46580,6 +49762,12 @@
    "phonetic": "wɜːks",
    "meanings": [
     "n. 著作，作品"
+   ],
+   "sentences": [
+    {
+     "s": "I enjoy reading the works of Shakespeare.",
+     "t": "我喜欢读莎士比亚的作品。"
+    }
    ]
   },
   {
@@ -46587,6 +49775,12 @@
    "phonetic": "wɜːld",
    "meanings": [
     "n. 世界"
+   ],
+   "sentences": [
+    {
+     "s": "She wants to travel around the world.",
+     "t": "她想环游世界。"
+    }
    ]
   },
   {
@@ -46594,6 +49788,12 @@
    "phonetic": "wɜːld- ˈfeɪməs",
    "meanings": [
     "a. 世界闻名的"
+   ],
+   "sentences": [
+    {
+     "s": "The city is world-famous for its cuisine.",
+     "t": "这座城市因其美食而世界闻名。"
+    }
    ]
   },
   {
@@ -46601,6 +49801,12 @@
    "phonetic": "ˈwɜːldwaɪd, -ˈwaɪd",
    "meanings": [
     "a. 遍及全球的，世界范围的"
+   ],
+   "sentences": [
+    {
+     "s": "The product is sold worldwide.",
+     "t": "该产品销往全球。"
+    }
    ]
   },
   {
@@ -46608,6 +49814,12 @@
    "phonetic": "wɜːm",
    "meanings": [
     "n. 软体虫,蠕虫(尤指蚯蚓)"
+   ],
+   "sentences": [
+    {
+     "s": "The early bird catches the worm.",
+     "t": "早起的鸟儿有虫吃。"
+    }
    ]
   },
   {
@@ -46615,6 +49827,12 @@
    "phonetic": "wɜrn wɜːm",
    "meanings": [
     "a. 用坏,用旧的,疲惫的"
+   ],
+   "sentences": [
+    {
+     "s": "These shoes are worn out.",
+     "t": "这双鞋穿坏了。"
+    }
    ]
   },
   {
@@ -46622,6 +49840,12 @@
    "phonetic": "ˈwɜrɪd ˈwʌ-",
    "meanings": [
     "a. 担心的，烦恼的"
+   ],
+   "sentences": [
+    {
+     "s": "She looks worried about the exam.",
+     "t": "她看起来担心考试。"
+    }
    ]
   },
   {
@@ -46629,6 +49853,12 @@
    "phonetic": "ˈwʌrɪ",
    "meanings": [
     "n.& v.烦恼,担忧,发怒,困扰"
+   ],
+   "sentences": [
+    {
+     "s": "Don't worry, everything will be fine.",
+     "t": "别担心，一切都会好的。"
+    }
    ]
   },
   {
@@ -46636,6 +49866,12 @@
    "phonetic": "wɜːs",
    "meanings": [
     "a. (bad的比较级)更坏的"
+   ],
+   "sentences": [
+    {
+     "s": "The weather is worse than yesterday.",
+     "t": "天气比昨天更糟。"
+    }
    ]
   },
   {
@@ -46643,6 +49879,12 @@
    "phonetic": "wɜːst",
    "meanings": [
     "a. (bad的最高级)最坏的"
+   ],
+   "sentences": [
+    {
+     "s": "This is the worst movie I've ever seen.",
+     "t": "这是我看过的最糟糕的电影。"
+    }
    ]
   },
   {
@@ -46650,6 +49892,12 @@
    "phonetic": "wɜːθ",
    "meanings": [
     "a. 有…的价值,值得…的"
+   ],
+   "sentences": [
+    {
+     "s": "This book is worth reading.",
+     "t": "这本书值得一读。"
+    }
    ]
   },
   {
@@ -46657,6 +49905,12 @@
    "phonetic": "ˈwɜːθlɪs",
    "meanings": [
     "a.没有价值,没有用的"
+   ],
+   "sentences": [
+    {
+     "s": "The old coins turned out to be worthless.",
+     "t": "那些旧硬币结果毫无价值。"
+    }
    ]
   },
   {
@@ -46664,6 +49918,12 @@
    "phonetic": "wɜːθˈwaɪl",
    "meanings": [
     "a. 值得做的"
+   ],
+   "sentences": [
+    {
+     "s": "Volunteering is a worthwhile experience.",
+     "t": "做志愿者是值得的经历。"
+    }
    ]
   },
   {
@@ -46671,6 +49931,12 @@
    "phonetic": "wɜːθˈwaɪl",
    "meanings": [
     "a. 值得的"
+   ],
+   "sentences": [
+    {
+     "s": "She is worthy of our respect.",
+     "t": "她值得我们尊敬。"
+    }
    ]
   },
   {
@@ -46678,6 +49944,12 @@
    "phonetic": "wəd, wʊd",
    "meanings": [
     "modal v.（will的过去时）将会，打算，想要，过去常常"
+   ],
+   "sentences": [
+    {
+     "s": "I would like a cup of tea, please.",
+     "t": "我想要一杯茶，谢谢。"
+    }
    ]
   },
   {
@@ -46685,6 +49957,12 @@
    "phonetic": "wuːnd",
    "meanings": [
     "vt.伤,伤害 n.创伤,伤口"
+   ],
+   "sentences": [
+    {
+     "s": "The soldier had a wound on his leg.",
+     "t": "那个士兵腿上有个伤口。"
+    }
    ]
   },
   {
@@ -46692,6 +49970,12 @@
    "phonetic": "wuːndɪd",
    "meanings": [
     "a. 受伤的"
+   ],
+   "sentences": [
+    {
+     "s": "The wounded bird was taken to a vet.",
+     "t": "受伤的鸟被带到了兽医那里。"
+    }
    ]
   },
   {
@@ -46699,6 +49983,12 @@
    "phonetic": "ˈres(ə)l",
    "meanings": [
     "v. 摔跤"
+   ],
+   "sentences": [
+    {
+     "s": "The two boys like to wrestle on the grass.",
+     "t": "两个男孩喜欢在草地上摔跤。"
+    }
    ]
   },
   {
@@ -46706,6 +49996,12 @@
    "phonetic": "ˈrɪŋk(ə)l",
    "meanings": [
     "n. 皱纹"
+   ],
+   "sentences": [
+    {
+     "s": "She has a small wrinkle near her eye.",
+     "t": "她眼角有一道小皱纹。"
+    }
    ]
   },
   {
@@ -46713,6 +50009,12 @@
    "phonetic": "rɪst",
    "meanings": [
     "n. 手腕，腕关节"
+   ],
+   "sentences": [
+    {
+     "s": "I hurt my wrist playing tennis.",
+     "t": "我打网球时伤了手腕。"
+    }
    ]
   },
   {
@@ -46720,6 +50022,12 @@
    "phonetic": "raɪt",
    "meanings": [
     "(wrote, written) v. 写，书写；写作，著述"
+   ],
+   "sentences": [
+    {
+     "s": "Please write your name on the paper.",
+     "t": "请在纸上写下你的名字。"
+    }
    ]
   },
   {
@@ -46727,6 +50035,12 @@
    "phonetic": "raɪt",
    "meanings": [
     "n. 书写，写"
+   ],
+   "sentences": [
+    {
+     "s": "Her writing is very clear and neat.",
+     "t": "她的书写非常清晰工整。"
+    }
    ]
   },
   {
@@ -46734,6 +50048,12 @@
    "phonetic": "rɔŋ; (US) rɔːŋ",
    "meanings": [
     "a.错误,不正常,有毛病的"
+   ],
+   "sentences": [
+    {
+     "s": "I think you have the wrong number.",
+     "t": "我想你打错号码了。"
+    }
    ]
   },
   {
@@ -46741,6 +50061,12 @@
    "phonetic": "eks-reɪ",
    "meanings": [
     "n. X射线；X光"
+   ],
+   "sentences": [
+    {
+     "s": "The doctor took an X-ray of my arm.",
+     "t": "医生给我的手臂拍了X光。"
+    }
    ]
   },
   {
@@ -46748,6 +50074,12 @@
    "phonetic": "jɑːd",
    "meanings": [
     "n. 码；院子；场地"
+   ],
+   "sentences": [
+    {
+     "s": "The kids are playing in the yard.",
+     "t": "孩子们正在院子里玩。"
+    }
    ]
   },
   {
@@ -46755,6 +50087,12 @@
    "phonetic": "jɔːn",
    "meanings": [
     "v. 打哈欠"
+   ],
+   "sentences": [
+    {
+     "s": "He yawned and stretched after waking up.",
+     "t": "他醒来后打了个哈欠，伸了伸懒腰。"
+    }
    ]
   },
   {
@@ -46762,6 +50100,12 @@
    "phonetic": "jɪə(r), jəː(r)",
    "meanings": [
     "n. 年"
+   ],
+   "sentences": [
+    {
+     "s": "We moved here last year.",
+     "t": "我们去年搬到这里。"
+    }
    ]
   },
   {
@@ -46769,6 +50113,12 @@
    "phonetic": "jel",
    "meanings": [
     "v. 叫喊，吼叫"
+   ],
+   "sentences": [
+    {
+     "s": "Don't yell at me, I can hear you.",
+     "t": "别对我吼，我能听见。"
+    }
    ]
   },
   {
@@ -46776,6 +50126,12 @@
    "phonetic": "ˈjeləʊ",
    "meanings": [
     "a. 黄色的"
+   ],
+   "sentences": [
+    {
+     "s": "She wore a yellow dress to the party.",
+     "t": "她穿了一条黄色的裙子去参加聚会。"
+    }
    ]
   },
   {
@@ -46783,6 +50139,12 @@
    "phonetic": "jes",
    "meanings": [
     "ad. 是，好，同意"
+   ],
+   "sentences": [
+    {
+     "s": "Yes, I would love to come.",
+     "t": "是的，我很愿意来。"
+    }
    ]
   },
   {
@@ -46790,6 +50152,12 @@
    "phonetic": "ˈjestədeɪ",
    "meanings": [
     "n.& ad. 昨天"
+   ],
+   "sentences": [
+    {
+     "s": "I saw him yesterday at the store.",
+     "t": "我昨天在商店里见到他了。"
+    }
    ]
   },
   {
@@ -46797,6 +50165,12 @@
    "phonetic": "jet",
    "meanings": [
     "ad. 尚，还，仍然"
+   ],
+   "sentences": [
+    {
+     "s": "I haven't finished my homework yet.",
+     "t": "我还没完成作业。"
+    }
    ]
   },
   {
@@ -46804,6 +50178,12 @@
    "phonetic": "ˈjɔgət,ˈjəʊ-",
    "meanings": [
     "n. 酸奶"
+   ],
+   "sentences": [
+    {
+     "s": "I eat yoghurt with fruit for breakfast.",
+     "t": "我早餐吃酸奶配水果。"
+    }
    ]
   },
   {
@@ -46811,6 +50191,12 @@
    "phonetic": "juː, jʊ",
    "meanings": [
     "pron. 你；你们"
+   ],
+   "sentences": [
+    {
+     "s": "You are my best friend.",
+     "t": "你是我最好的朋友。"
+    }
    ]
   },
   {
@@ -46818,6 +50204,12 @@
    "phonetic": "jʌŋ",
    "meanings": [
     "a. 年轻的"
+   ],
+   "sentences": [
+    {
+     "s": "She looks young for her age.",
+     "t": "她看起来比实际年龄年轻。"
+    }
    ]
   },
   {
@@ -46825,6 +50217,12 @@
    "phonetic": "jʌŋ",
    "meanings": [
     "pron. 你的；你们的"
+   ],
+   "sentences": [
+    {
+     "s": "Is this your book?",
+     "t": "这是你的书吗？"
+    }
    ]
   },
   {
@@ -46832,6 +50230,12 @@
    "phonetic": "jɔːz, jʊəz",
    "meanings": [
     "pron. 你的；你们的"
+   ],
+   "sentences": [
+    {
+     "s": "This pen is yours, not mine.",
+     "t": "这支笔是你的，不是我的。"
+    }
    ]
   },
   {
@@ -46839,6 +50243,12 @@
    "phonetic": "jɔːˈself; (US) jʊərˈself",
    "meanings": [
     "pron. 你自己"
+   ],
+   "sentences": [
+    {
+     "s": "You should be proud of yourself.",
+     "t": "你应该为自己感到骄傲。"
+    }
    ]
   },
   {
@@ -46846,6 +50256,12 @@
    "phonetic": "jɔːˈself; (US) jʊərˈself",
    "meanings": [
     "pron. 你们自己"
+   ],
+   "sentences": [
+    {
+     "s": "Please help yourselves to some snacks.",
+     "t": "请你们随便吃些点心。"
+    }
    ]
   },
   {
@@ -46853,6 +50269,12 @@
    "phonetic": "juːθ",
    "meanings": [
     "n. 青春；青年"
+   ],
+   "sentences": [
+    {
+     "s": "He spent his youth traveling around the world.",
+     "t": "他的青春时光都在环游世界中度过。"
+    }
    ]
   },
   {
@@ -46860,6 +50282,12 @@
    "phonetic": "ˈjʌmɪ",
    "meanings": [
     "a. 很好吃的"
+   ],
+   "sentences": [
+    {
+     "s": "This cake is really yummy!",
+     "t": "这个蛋糕真好吃！"
+    }
    ]
   },
   {
@@ -46867,6 +50295,12 @@
    "phonetic": "ˈzebrə, ˈziːbrə",
    "meanings": [
     "n. 斑马"
+   ],
+   "sentences": [
+    {
+     "s": "We saw a zebra at the zoo.",
+     "t": "我们在动物园看到了一只斑马。"
+    }
    ]
   },
   {
@@ -46874,6 +50308,12 @@
    "phonetic": "ˈzebrə-ˈkrɔsɪŋ",
    "meanings": [
     "人行横道线（斑马线）【连字符】"
+   ],
+   "sentences": [
+    {
+     "s": "Always walk on the zebra-crossing when crossing the road.",
+     "t": "过马路时一定要走斑马线。"
+    }
    ]
   },
   {
@@ -46881,6 +50321,12 @@
    "phonetic": "ˈzɪərəʊ",
    "meanings": [
     "n. & num.零,零度,零点"
+   ],
+   "sentences": [
+    {
+     "s": "The temperature dropped to zero degrees last night.",
+     "t": "昨晚气温降到了零度。"
+    }
    ]
   },
   {
@@ -46888,6 +50334,12 @@
    "phonetic": "zɪp",
    "meanings": [
     "v.& n.拉开(或扣上)……的拉链；拉链"
+   ],
+   "sentences": [
+    {
+     "s": "Please zip up your jacket, it's cold outside.",
+     "t": "请拉上你的夹克拉链，外面很冷。"
+    }
    ]
   },
   {
@@ -46895,6 +50347,12 @@
    "phonetic": "zɪp kəʊd",
    "meanings": [
     "(英)邮政区号，也可写作 postcode"
+   ],
+   "sentences": [
+    {
+     "s": "Please write your zipcode on the envelope.",
+     "t": "请在信封上写上你的邮政编码。"
+    }
    ]
   },
   {
@@ -46902,6 +50360,12 @@
    "phonetic": "ˈzɪpə(r)",
    "meanings": [
     "n. 拉链"
+   ],
+   "sentences": [
+    {
+     "s": "The zipper on my bag is broken.",
+     "t": "我包上的拉链坏了。"
+    }
    ]
   },
   {
@@ -46909,6 +50373,12 @@
    "phonetic": "zuː",
    "meanings": [
     "n. 区域；范围"
+   ],
+   "sentences": [
+    {
+     "s": "This is a no-parking zone.",
+     "t": "这里是禁止停车区。"
+    }
    ]
   },
   {
@@ -46916,6 +50386,12 @@
    "phonetic": "zuː",
    "meanings": [
     "n. 动物园"
+   ],
+   "sentences": [
+    {
+     "s": "The children love going to the zoo.",
+     "t": "孩子们喜欢去动物园。"
+    }
    ]
   },
   {
@@ -46923,6 +50399,12 @@
    "phonetic": "zuːm",
    "meanings": [
     "v. 快速移动，迅速前往，猛涨"
+   ],
+   "sentences": [
+    {
+     "s": "The car zoomed past us on the highway.",
+     "t": "那辆车在高速公路上从我们身边飞驰而过。"
+    }
    ]
   }
  ]
