@@ -1,10 +1,11 @@
-/* 语感单词 · 深色主题 */
+/* 语感单词 · 深色主题(配色取自原站截图提取: 深藏青+奶油金+珊瑚渐变) */
 :root {
-  --bg: #0c111d; --bg-soft: #131b2e; --card: #151d30; --border: #26324c;
-  --text: #e8edf7; --text-soft: #a9b6cd; --text-faint: #6b7891;
-  --accent: #5eead4; --accent-soft: rgba(94, 234, 212, .12);
-  --pink: #f0abfc; --gold: #fcd34d;
-  --radius: 16px; --grad: linear-gradient(135deg, #22d3ee, #5eead4);
+  --bg: #0e1529; --bg-soft: #131b2e; --card: #1b2132; --border: #2b3140;
+  --text: #fbedd0; --text-soft: #a8b3c7; --text-faint: #6b7891;
+  --accent: #f6be2d; --accent-soft: rgba(246, 190, 45, .12);
+  --pink: #fa408a; --gold: #f6be2d;
+  --radius: 16px; --grad: linear-gradient(135deg, #f6be2d, #f9d06a);
+  --grad-cta: linear-gradient(135deg, #fa408a, #e96526);
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
@@ -61,7 +62,7 @@ button { font-family: inherit; }
 .sen-trans summary { cursor: pointer; list-style: none; color: var(--text-faint); }
 .sen-trans summary::-webkit-details-marker { display: none; }
 .sen-trans[open] summary { margin-bottom: 2px; }
-.play-btn { margin: 18px auto 0; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--grad); color: #06251f; border: none; border-radius: 999px; font-size: 17px; font-weight: 800; padding: 15px 30px; cursor: pointer; }
+.play-btn { margin: 18px auto 0; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--grad-cta); color: #fff; border: none; border-radius: 999px; font-size: 17px; font-weight: 800; padding: 15px 30px; cursor: pointer; }
 .play-btn:active { transform: scale(.96); }
 .mini-play { background: none; border: none; font-size: 18px; cursor: pointer; vertical-align: middle; padding: 0 4px; }
 .mic-btn { margin: 10px auto 0; display: block; background: var(--bg-soft); border: 1px dashed var(--border); color: var(--text-soft); border-radius: 999px; font-size: 13.5px; padding: 10px 22px; cursor: pointer; }
@@ -71,7 +72,7 @@ button { font-family: inherit; }
 .mastery-line .bar { flex: 1; height: 6px; background: var(--bg-soft); border-radius: 4px; overflow: hidden; }
 .mastery-line .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--pink)); border-radius: 4px; }
 .learn-actions { margin-top: auto; padding-top: 22px; display: flex; gap: 10px; }
-.btn-main { flex: 2.2; background: var(--grad); color: #06251f; border: none; border-radius: 16px; font-size: 16.5px; font-weight: 800; padding: 16px; cursor: pointer; }
+.btn-main { flex: 2.2; background: var(--grad-cta); color: #fff; border: none; border-radius: 16px; font-size: 16.5px; font-weight: 800; padding: 16px; cursor: pointer; }
 .btn-ghost { flex: 1; background: var(--bg-soft); border: 1px solid var(--border); color: var(--text-soft); border-radius: 16px; font-size: 15px; padding: 16px; cursor: pointer; }
 .btn-main:active, .btn-ghost:active { transform: scale(.97); }
 .done-screen { text-align: center; padding: 70px 10px; }
